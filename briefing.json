@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-29T13:55:25.420735+00:00",
+  "generated_at": "2026-11-29T21:08:25.893260+00:00",
   "generated_date": "Sunday, 29 November 2026",
-  "briefing": "Sales intelligence tracked 229 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks.",
+  "briefing": "Sales intelligence tracked 205 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com.",
   "signals": {
-    "usa": "Functional trending. (37 items)",
-    "germany": "Carbonated trending. (50 items)",
-    "france": "Functional trending. (31 items)",
-    "spain": "Carbonated trending. (31 items)",
-    "italy": "Functional trending. (30 items)",
-    "austria": "Carbonated trending. (50 items)"
+    "usa": "Functional trending. (32 items)",
+    "germany": "Alcohol Free trending. (40 items)",
+    "france": "Alcohol Free trending. (32 items)",
+    "spain": "Alcohol Free trending. (31 items)",
+    "italy": "Alcohol Free trending. (31 items)",
+    "austria": "Alcohol Free trending. (39 items)"
   },
   "meta": {
-    "total_articles_analyzed": 229,
+    "total_articles_analyzed": 205,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 170,
+      "trend": 120,
+      "launch": 31,
       "innovation": 24,
-      "functional": 23,
-      "carbonated": 21,
-      "launch": 14,
+      "functional": 19,
+      "alcohol_free": 18,
+      "carbonated": 14,
+      "rtd": 12,
+      "premium": 12,
       "pricing": 12,
-      "alcohol_free": 12,
-      "energy": 11,
-      "supply_chain": 7,
-      "rtd": 6
+      "regulatory": 11
     }
   }
 }
