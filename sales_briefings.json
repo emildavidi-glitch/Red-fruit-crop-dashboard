@@ -1,75 +1,998 @@
 {
-  "generated_at": "2026-11-28T20:46:19.135107+00:00",
+  "generated_at": "2026-11-29T13:55:25.420735+00:00",
   "window_days": 28,
   "regions": {
     "usa": {
       "executive_summary": [
+        {
+          "headline": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "detail": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "detail": "Rémy looks \"to make Cognac relevant again\" in US with new product Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks",
+          "detail": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUVacW5uWnM2aE5HZTBjbFF2NjhITDgxd2N1S21jUXVrTnFYUmtSU0NTM2gtMW5DRFd2V0xWUDZxQ0NWbXl4bDhmZUxUMUw1WFRpeGE4NXFOUVlyUEtKNi1oTURtczJXdC1YQ2tVWTBYaEE4RlVOLXBUeGlDMUtVWmRGcXpjaWNQV3hkQzdiVUg0QTFEcFpfX1VfRmk3ek8xaUhYRXpqMmMxTkxySDBTRDFSUQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
         {
           "headline": "PepsiCo called out for animal abuse by PETA, shareholders",
           "detail": "The activist group is urging the food and beverage giant to be more transparent about the treatment of animals across its supply chain.",
           "evidence_urls": [
             "https://www.fooddive.com/news/pepsico-shareholders-peta-call-out-animal-abuse-across-beverage-makers-supply-chain/875653/"
           ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "How El Niño is reshaping global coffee supply risks - Just Drinks",
+          "detail": "How El Niño is reshaping global coffee supply risks Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlpUUHNCQ2xTbXRxbXBPN0RtTTVVMGxFR3lQZnpvSVh5YTF1dm5JYmpCY2NXdFQwenY1X29ieENFTnJDSTc0VmtBQ1FGMVliZEhveWJmNVNDaUJ4VlA5WUdvRkdheXl0OFJRWGVDamxkOUFOa0xFVFBLTHJuZTVjVjFoRUJaVkdhUldqeXhES0Nha1c3TlRIZS1taUM?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+          "date": "2026-11-25T12:44:48+00:00"
+        },
+        {
+          "title": "Rare Beauty For The Holidays: Cachasol Tequila Launches New Limited-Edition, Single-Barrel Rare Beauty Reposados - BevNET.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR3N6Y3FnMDFnbVBGbzg5amNmZXA5WkVFUGtBWGV2OXltbXVGanJjR1IxcEI2YU80cUZmeTlwdDdjZDlaa0NwSVRYaF8yS3FWdFpMNHdIWkh3WDd1RU9jLUZ2ZVo3YlJEUEFUU1Y2YmpObWlWUkM3SU45TXNfTkJlVDVObU1RQUppdU9teXpCNVduaGtPeDJYUURab2VrOE5GTzdJVVBlY1l1a3ZyQ2FtTEtCaGoybWNKczRXR1BJblRmWEVxMmtlRm96RjQydm42TkE0VUpEMkQ3UlVSZXc?oc=5",
+          "date": "2026-11-16T16:58:46+00:00"
+        },
+        {
+          "title": "Noteworthy Launches: Poppi Founders Launch New Hydration Drink Jetty - Beverage-Digest",
+          "company": "Unknown",
+          "product": "hydration",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE02WEREZWt1a1NmNW1kb3JQbG9LZzZ1Ym9mNWZHUkV2SXQ1Q0NrSXRHZGpuZmdRNHFyQ05pWlhERjhobUUzdTBNd2ZXT1BMSVpHeTZWc0RNUDdVMl9QYXVPVzREMGdVcnk2bjRwaUpYRVYweGZDN0ZabWg0MGMxMEI5ZFZMRTlxd09tRkI3ZzVSeXBEMExXSFZCQjJzQWVaTlhzRTZ1cE9WRW9KekdBT2FqTQ?oc=5",
+          "date": "2026-11-10T08:00:00+00:00"
+        },
+        {
+          "title": "New beverage launches: Functional innovation, bold flavours and a whisky twist - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5",
+          "date": "2026-11-06T08:00:00+00:00"
+        }
+      ],
+      "competitor_moves": [],
+      "regulatory_watch": [],
+      "pricing_promotions": [
+        {
+          "title": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "what_changed": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5",
+          "date": "2026-11-26T14:09:11+00:00"
+        },
+        {
+          "title": "Cocoa prices could surge by over 50% in six months as supply risks mount - FoodNavigator.com",
+          "what_changed": "Cocoa prices could surge by over 50% in six months as supply risks mount FoodNavigator.com",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUs0bE5MSWY5ZlZ2bmpZVUZjbk5hSEhfZ3BvOGJJMU96dTZtQ2NuS2JGOWYyNnZKSDQ5a1VSR3gtTFNwNElkektRV0h4bWNpRjJHbFNyU2tWa18xQ2RZZkM2bElBNXZYUDhFc3hUZjlUcHp5V2FJZHdFRlFRVHFwdkVpeTBmZDYtUko1MjBGR1VLY1dhVFpoRXhTZ1lvY0duSTVyQm1pbFUyZXVycnhGNjdsNmFxdUZBeHJrajVn?oc=5",
+          "date": "2026-11-23T12:47:07+00:00"
+        }
+      ],
+      "signals": [
+        {
+          "signal": "Functional trending in United States",
+          "explanation": "4 articles mention functional in the last 28 days",
+          "support_count": 4,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Carbonated trending in United States",
+          "explanation": "3 articles mention carbonated in the last 28 days",
+          "support_count": 3,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in United States",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Rtd trending in United States",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Energy trending in United States",
+          "explanation": "1 articles mention energy in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "energy"
+          ],
           "confidence": "low"
         }
       ],
-      "key_launches": [],
-      "competitor_moves": [],
-      "regulatory_watch": [],
-      "pricing_promotions": [],
-      "signals": [],
-      "talking_points": [],
-      "recommended_actions": []
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "4 new product launches in United States — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR3N6Y3FnMDFnbVBGbzg5amNmZXA5WkVFUGtBWGV2OXltbXVGanJjR1IxcEI2YU80cUZmeTlwdDdjZDlaa0NwSVRYaF8yS3FWdFpMNHdIWkh3WDd1RU9jLUZ2ZVo3YlJEUEFUU1Y2YmpObWlWUkM3SU45TXNfTkJlVDVObU1RQUppdU9teXpCNVduaGtPeDJYUURab2VrOE5GTzdJVVBlY1l1a3ZyQ2FtTEtCaGoybWNKczRXR1BJblRmWEVxMmtlRm96RjQydm42TkE0VUpEMkQ3UlVSZXc?oc=5",
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE02WEREZWt1a1NmNW1kb3JQbG9LZzZ1Ym9mNWZHUkV2SXQ1Q0NrSXRHZGpuZmdRNHFyQ05pWlhERjhobUUzdTBNd2ZXT1BMSVpHeTZWc0RNUDdVMl9QYXVPVzREMGdVcnk2bjRwaUpYRVYweGZDN0ZabWg0MGMxMEI5ZFZMRTlxd09tRkI3ZzVSeXBEMExXSFZCQjJzQWVaTlhzRTZ1cE9WRW9KekdBT2FqTQ?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in United States — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDRlZmJIR09Lb2NlZzJWaTNMajNyNTBxdUdFTHJrWERJWF9lVDRCeFFSZXJfQnZvSF9CUm0zVXY4cmQ2Ri01d1Q4cUZ6UTZOMTZ0NTRJR1ozNWF4TVpBQ3ZQbHhfLWlvWjZFVW4tbDFNS3dydUM2TFYxR184aXBlaGJiaVNSX0RwdG11VHVkN29yQ2tUZ2hyNnhlb3kwT2s?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJreGdfN051a3MxTFhvWm5Db0hZMGxwWXVqcXZvdnMxQl9pWGpBWnRzbmtfSl9Tdlg2NUdaNDQ1Y2NRZHVNWFFSX3JLcHpXMnBjMWJHZWpwVXRpSDVpZ3BqNE9jMF9kVG54ZTV4TTZVOW9kRjFrSFhfU3hxUWUtdkhIdm1XVENSdExBb0dtUzBWWU5hSkEtYlBUcHBYalV2NlE?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 4 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR3N6Y3FnMDFnbVBGbzg5amNmZXA5WkVFUGtBWGV2OXltbXVGanJjR1IxcEI2YU80cUZmeTlwdDdjZDlaa0NwSVRYaF8yS3FWdFpMNHdIWkh3WDd1RU9jLUZ2ZVo3YlJEUEFUU1Y2YmpObWlWUkM3SU45TXNfTkJlVDVObU1RQUppdU9teXpCNVduaGtPeDJYUURab2VrOE5GTzdJVVBlY1l1a3ZyQ2FtTEtCaGoybWNKczRXR1BJblRmWEVxMmtlRm96RjQydm42TkE0VUpEMkQ3UlVSZXc?oc=5",
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE02WEREZWt1a1NmNW1kb3JQbG9LZzZ1Ym9mNWZHUkV2SXQ1Q0NrSXRHZGpuZmdRNHFyQ05pWlhERjhobUUzdTBNd2ZXT1BMSVpHeTZWc0RNUDdVMl9QYXVPVzREMGdVcnk2bjRwaUpYRVYweGZDN0ZabWg0MGMxMEI5ZFZMRTlxd09tRkI3ZzVSeXBEMExXSFZCQjJzQWVaTlhzRTZ1cE9WRW9KekdBT2FqTQ?oc=5"
+          ]
+        }
+      ]
     },
     "germany": {
-      "executive_summary": [],
-      "key_launches": [],
+      "executive_summary": [
+        {
+          "headline": "Geschäftsführerin Julia Busse wechselt vom Brauer-Bund zum Lebensmittelverband - about-drinks.com",
+          "detail": "Geschäftsführerin Julia Busse wechselt vom Brauer-Bund zum Lebensmittelverband about-drinks.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lwTHV0dEhLY3pTa01Kb19IY0xuZ3lGWmtrR194ZTgtcW9YazJYUjRab1pTWEdhNF9RZkFKUm5BTjAwVFhORVlEam4tOVMzQkdCZUVvazZXTXlfN2tYQ28xUXVFR0F0UHp6YVZ5UE9MR1hhejdFYmg0ZjJmZEdUel8tUDhzWkc2MDc1WjdYZ0tyb2c4elBnUjNXcDVwRU12Mi1BX2E2SDh1a2E0NTlF?oc=5"
+          ],
+          "confidence": "high"
+        },
+        {
+          "headline": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "detail": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Germany ‘delays implementation of sugar tax’ - Just Drinks",
+          "detail": "Germany ‘delays implementation of sugar tax’ Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUlPRFlBT0Utakg3SGN1U0Zkamg5TVQ5cFVIeU5OdEcxN19GWW5rRmNEUkQyRmplQmYxSl83SkwtTFNzNFJvUU1ha0xKZWlURDJYYlllcy00RlIzQ2dYYVQwMUZ5MHJjX0tBTGxqWG1EdEFhNU5mUzlZZ1RQOFRiMTlB?oc=5"
+          ],
+          "confidence": "high"
+        },
+        {
+          "headline": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "detail": "Rémy looks \"to make Cognac relevant again\" in US with new product Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks",
+          "detail": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUVacW5uWnM2aE5HZTBjbFF2NjhITDgxd2N1S21jUXVrTnFYUmtSU0NTM2gtMW5DRFd2V0xWUDZxQ0NWbXl4bDhmZUxUMUw1WFRpeGE4NXFOUVlyUEtKNi1oTURtczJXdC1YQ2tVWTBYaEE4RlVOLXBUeGlDMUtVWmRGcXpjaWNQV3hkQzdiVUg0QTFEcFpfX1VfRmk3ek8xaUhYRXpqMmMxTkxySDBTRDFSUQ?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+          "date": "2026-11-25T12:44:48+00:00"
+        },
+        {
+          "title": "New beverage launches: Functional innovation, bold flavours and a whisky twist - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5",
+          "date": "2026-11-06T08:00:00+00:00"
+        }
+      ],
       "competitor_moves": [],
-      "regulatory_watch": [],
-      "pricing_promotions": [],
-      "signals": [],
-      "talking_points": [],
-      "recommended_actions": []
+      "regulatory_watch": [
+        {
+          "title": "Geschäftsführerin Julia Busse wechselt vom Brauer-Bund zum Lebensmittelverband - about-drinks.com",
+          "topic": "regulation",
+          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lwTHV0dEhLY3pTa01Kb19IY0xuZ3lGWmtrR194ZTgtcW9YazJYUjRab1pTWEdhNF9RZkFKUm5BTjAwVFhORVlEam4tOVMzQkdCZUVvazZXTXlfN2tYQ28xUXVFR0F0UHp6YVZ5UE9MR1hhejdFYmg0ZjJmZEdUel8tUDhzWkc2MDc1WjdYZ0tyb2c4elBnUjNXcDVwRU12Mi1BX2E2SDh1a2E0NTlF?oc=5",
+          "date": "2026-11-25T10:53:33+00:00"
+        },
+        {
+          "title": "Germany ‘delays implementation of sugar tax’ - Just Drinks",
+          "topic": "regulation",
+          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUlPRFlBT0Utakg3SGN1U0Zkamg5TVQ5cFVIeU5OdEcxN19GWW5rRmNEUkQyRmplQmYxSl83SkwtTFNzNFJvUU1ha0xKZWlURDJYYlllcy00RlIzQ2dYYVQwMUZ5MHJjX0tBTGxqWG1EdEFhNU5mUzlZZ1RQOFRiMTlB?oc=5",
+          "date": "2026-11-12T08:00:00+00:00"
+        }
+      ],
+      "pricing_promotions": [
+        {
+          "title": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "what_changed": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5",
+          "date": "2026-11-26T14:09:11+00:00"
+        },
+        {
+          "title": "Cocoa prices could surge by over 50% in six months as supply risks mount - FoodNavigator.com",
+          "what_changed": "Cocoa prices could surge by over 50% in six months as supply risks mount FoodNavigator.com",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUs0bE5MSWY5ZlZ2bmpZVUZjbk5hSEhfZ3BvOGJJMU96dTZtQ2NuS2JGOWYyNnZKSDQ5a1VSR3gtTFNwNElkektRV0h4bWNpRjJHbFNyU2tWa18xQ2RZZkM2bElBNXZYUDhFc3hUZjlUcHp5V2FJZHdFRlFRVHFwdkVpeTBmZDYtUko1MjBGR1VLY1dhVFpoRXhTZ1lvY0duSTVyQm1pbFUyZXVycnhGNjdsNmFxdUZBeHJrajVn?oc=5",
+          "date": "2026-11-23T12:47:07+00:00"
+        }
+      ],
+      "signals": [
+        {
+          "signal": "Carbonated trending in Germany",
+          "explanation": "3 articles mention carbonated in the last 28 days",
+          "support_count": 3,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Functional trending in Germany",
+          "explanation": "3 articles mention functional in the last 28 days",
+          "support_count": 3,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in Germany",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Energy trending in Germany",
+          "explanation": "2 articles mention energy in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "energy"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Rtd trending in Germany",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        }
+      ],
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "2 new product launches in Germany — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        },
+        {
+          "customer_type": "key_account",
+          "pitch": "Regulatory changes in Germany may affect product specs — position as proactive compliance partner",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lwTHV0dEhLY3pTa01Kb19IY0xuZ3lGWmtrR194ZTgtcW9YazJYUjRab1pTWEdhNF9RZkFKUm5BTjAwVFhORVlEam4tOVMzQkdCZUVvazZXTXlfN2tYQ28xUXVFR0F0UHp6YVZ5UE9MR1hhejdFYmg0ZjJmZEdUel8tUDhzWkc2MDc1WjdYZ0tyb2c4elBnUjNXcDVwRU12Mi1BX2E2SDh1a2E0NTlF?oc=5",
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUlPRFlBT0Utakg3SGN1U0Zkamg5TVQ5cFVIeU5OdEcxN19GWW5rRmNEUkQyRmplQmYxSl83SkwtTFNzNFJvUU1ha0xKZWlURDJYYlllcy00RlIzQ2dYYVQwMUZ5MHJjX0tBTGxqWG1EdEFhNU5mUzlZZ1RQOFRiMTlB?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in Germany — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDRlZmJIR09Lb2NlZzJWaTNMajNyNTBxdUdFTHJrWERJWF9lVDRCeFFSZXJfQnZvSF9CUm0zVXY4cmQ2Ri01d1Q4cUZ6UTZOMTZ0NTRJR1ozNWF4TVpBQ3ZQbHhfLWlvWjZFVW4tbDFNS3dydUM2TFYxR184aXBlaGJiaVNSX0RwdG11VHVkN29yQ2tUZ2hyNnhlb3kwT2s?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJreGdfN051a3MxTFhvWm5Db0hZMGxwWXVqcXZvdnMxQl9pWGpBWnRzbmtfSl9Tdlg2NUdaNDQ1Y2NRZHVNWFFSX3JLcHpXMnBjMWJHZWpwVXRpSDVpZ3BqNE9jMF9kVG54ZTV4TTZVOW9kRjFrSFhfU3hxUWUtdkhIdm1XVENSdExBb0dtUzBWWU5hSkEtYlBUcHBYalV2NlE?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 2 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        },
+        {
+          "owner": "sales",
+          "action": "Brief quality team on regulatory developments",
+          "why_now": "Compliance deadlines may affect product specifications",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lwTHV0dEhLY3pTa01Kb19IY0xuZ3lGWmtrR194ZTgtcW9YazJYUjRab1pTWEdhNF9RZkFKUm5BTjAwVFhORVlEam4tOVMzQkdCZUVvazZXTXlfN2tYQ28xUXVFR0F0UHp6YVZ5UE9MR1hhejdFYmg0ZjJmZEdUel8tUDhzWkc2MDc1WjdYZ0tyb2c4elBnUjNXcDVwRU12Mi1BX2E2SDh1a2E0NTlF?oc=5",
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUlPRFlBT0Utakg3SGN1U0Zkamg5TVQ5cFVIeU5OdEcxN19GWW5rRmNEUkQyRmplQmYxSl83SkwtTFNzNFJvUU1ha0xKZWlURDJYYlllcy00RlIzQ2dYYVQwMUZ5MHJjX0tBTGxqWG1EdEFhNU5mUzlZZ1RQOFRiMTlB?oc=5"
+          ]
+        }
+      ]
     },
     "france": {
-      "executive_summary": [],
-      "key_launches": [],
+      "executive_summary": [
+        {
+          "headline": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "detail": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "detail": "Rémy looks \"to make Cognac relevant again\" in US with new product Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks",
+          "detail": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUVacW5uWnM2aE5HZTBjbFF2NjhITDgxd2N1S21jUXVrTnFYUmtSU0NTM2gtMW5DRFd2V0xWUDZxQ0NWbXl4bDhmZUxUMUw1WFRpeGE4NXFOUVlyUEtKNi1oTURtczJXdC1YQ2tVWTBYaEE4RlVOLXBUeGlDMUtVWmRGcXpjaWNQV3hkQzdiVUg0QTFEcFpfX1VfRmk3ek8xaUhYRXpqMmMxTkxySDBTRDFSUQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "How El Niño is reshaping global coffee supply risks - Just Drinks",
+          "detail": "How El Niño is reshaping global coffee supply risks Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlpUUHNCQ2xTbXRxbXBPN0RtTTVVMGxFR3lQZnpvSVh5YTF1dm5JYmpCY2NXdFQwenY1X29ieENFTnJDSTc0VmtBQ1FGMVliZEhveWJmNVNDaUJ4VlA5WUdvRkdheXl0OFJRWGVDamxkOUFOa0xFVFBLTHJuZTVjVjFoRUJaVkdhUldqeXhES0Nha1c3TlRIZS1taUM?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
+          "detail": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+          "date": "2026-11-25T12:44:48+00:00"
+        },
+        {
+          "title": "New beverage launches: Functional innovation, bold flavours and a whisky twist - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5",
+          "date": "2026-11-06T08:00:00+00:00"
+        }
+      ],
       "competitor_moves": [],
       "regulatory_watch": [],
-      "pricing_promotions": [],
-      "signals": [],
-      "talking_points": [],
-      "recommended_actions": []
+      "pricing_promotions": [
+        {
+          "title": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "what_changed": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5",
+          "date": "2026-11-26T14:09:11+00:00"
+        },
+        {
+          "title": "Cocoa prices could surge by over 50% in six months as supply risks mount - FoodNavigator.com",
+          "what_changed": "Cocoa prices could surge by over 50% in six months as supply risks mount FoodNavigator.com",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUs0bE5MSWY5ZlZ2bmpZVUZjbk5hSEhfZ3BvOGJJMU96dTZtQ2NuS2JGOWYyNnZKSDQ5a1VSR3gtTFNwNElkektRV0h4bWNpRjJHbFNyU2tWa18xQ2RZZkM2bElBNXZYUDhFc3hUZjlUcHp5V2FJZHdFRlFRVHFwdkVpeTBmZDYtUko1MjBGR1VLY1dhVFpoRXhTZ1lvY0duSTVyQm1pbFUyZXVycnhGNjdsNmFxdUZBeHJrajVn?oc=5",
+          "date": "2026-11-23T12:47:07+00:00"
+        }
+      ],
+      "signals": [
+        {
+          "signal": "Functional trending in France",
+          "explanation": "4 articles mention functional in the last 28 days",
+          "support_count": 4,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Carbonated trending in France",
+          "explanation": "3 articles mention carbonated in the last 28 days",
+          "support_count": 3,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in France",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Energy trending in France",
+          "explanation": "2 articles mention energy in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "energy"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Rtd trending in France",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        }
+      ],
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "2 new product launches in France — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in France — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDRlZmJIR09Lb2NlZzJWaTNMajNyNTBxdUdFTHJrWERJWF9lVDRCeFFSZXJfQnZvSF9CUm0zVXY4cmQ2Ri01d1Q4cUZ6UTZOMTZ0NTRJR1ozNWF4TVpBQ3ZQbHhfLWlvWjZFVW4tbDFNS3dydUM2TFYxR184aXBlaGJiaVNSX0RwdG11VHVkN29yQ2tUZ2hyNnhlb3kwT2s?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJreGdfN051a3MxTFhvWm5Db0hZMGxwWXVqcXZvdnMxQl9pWGpBWnRzbmtfSl9Tdlg2NUdaNDQ1Y2NRZHVNWFFSX3JLcHpXMnBjMWJHZWpwVXRpSDVpZ3BqNE9jMF9kVG54ZTV4TTZVOW9kRjFrSFhfU3hxUWUtdkhIdm1XVENSdExBb0dtUzBWWU5hSkEtYlBUcHBYalV2NlE?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 2 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ]
     },
     "spain": {
-      "executive_summary": [],
-      "key_launches": [],
+      "executive_summary": [
+        {
+          "headline": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "detail": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "detail": "Rémy looks \"to make Cognac relevant again\" in US with new product Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks",
+          "detail": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUVacW5uWnM2aE5HZTBjbFF2NjhITDgxd2N1S21jUXVrTnFYUmtSU0NTM2gtMW5DRFd2V0xWUDZxQ0NWbXl4bDhmZUxUMUw1WFRpeGE4NXFOUVlyUEtKNi1oTURtczJXdC1YQ2tVWTBYaEE4RlVOLXBUeGlDMUtVWmRGcXpjaWNQV3hkQzdiVUg0QTFEcFpfX1VfRmk3ek8xaUhYRXpqMmMxTkxySDBTRDFSUQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "How El Niño is reshaping global coffee supply risks - Just Drinks",
+          "detail": "How El Niño is reshaping global coffee supply risks Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlpUUHNCQ2xTbXRxbXBPN0RtTTVVMGxFR3lQZnpvSVh5YTF1dm5JYmpCY2NXdFQwenY1X29ieENFTnJDSTc0VmtBQ1FGMVliZEhveWJmNVNDaUJ4VlA5WUdvRkdheXl0OFJRWGVDamxkOUFOa0xFVFBLTHJuZTVjVjFoRUJaVkdhUldqeXhES0Nha1c3TlRIZS1taUM?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
+          "detail": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+          "date": "2026-11-25T12:44:48+00:00"
+        },
+        {
+          "title": "New beverage launches: Functional innovation, bold flavours and a whisky twist - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5",
+          "date": "2026-11-06T08:00:00+00:00"
+        }
+      ],
       "competitor_moves": [],
       "regulatory_watch": [],
-      "pricing_promotions": [],
-      "signals": [],
-      "talking_points": [],
-      "recommended_actions": []
+      "pricing_promotions": [
+        {
+          "title": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "what_changed": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5",
+          "date": "2026-11-26T14:09:11+00:00"
+        },
+        {
+          "title": "Cocoa prices could surge by over 50% in six months as supply risks mount - FoodNavigator.com",
+          "what_changed": "Cocoa prices could surge by over 50% in six months as supply risks mount FoodNavigator.com",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUs0bE5MSWY5ZlZ2bmpZVUZjbk5hSEhfZ3BvOGJJMU96dTZtQ2NuS2JGOWYyNnZKSDQ5a1VSR3gtTFNwNElkektRV0h4bWNpRjJHbFNyU2tWa18xQ2RZZkM2bElBNXZYUDhFc3hUZjlUcHp5V2FJZHdFRlFRVHFwdkVpeTBmZDYtUko1MjBGR1VLY1dhVFpoRXhTZ1lvY0duSTVyQm1pbFUyZXVycnhGNjdsNmFxdUZBeHJrajVn?oc=5",
+          "date": "2026-11-23T12:47:07+00:00"
+        }
+      ],
+      "signals": [
+        {
+          "signal": "Carbonated trending in Spain",
+          "explanation": "4 articles mention carbonated in the last 28 days",
+          "support_count": 4,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Functional trending in Spain",
+          "explanation": "4 articles mention functional in the last 28 days",
+          "support_count": 4,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in Spain",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Energy trending in Spain",
+          "explanation": "2 articles mention energy in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "energy"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Rtd trending in Spain",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        }
+      ],
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "2 new product launches in Spain — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in Spain — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDRlZmJIR09Lb2NlZzJWaTNMajNyNTBxdUdFTHJrWERJWF9lVDRCeFFSZXJfQnZvSF9CUm0zVXY4cmQ2Ri01d1Q4cUZ6UTZOMTZ0NTRJR1ozNWF4TVpBQ3ZQbHhfLWlvWjZFVW4tbDFNS3dydUM2TFYxR184aXBlaGJiaVNSX0RwdG11VHVkN29yQ2tUZ2hyNnhlb3kwT2s?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJreGdfN051a3MxTFhvWm5Db0hZMGxwWXVqcXZvdnMxQl9pWGpBWnRzbmtfSl9Tdlg2NUdaNDQ1Y2NRZHVNWFFSX3JLcHpXMnBjMWJHZWpwVXRpSDVpZ3BqNE9jMF9kVG54ZTV4TTZVOW9kRjFrSFhfU3hxUWUtdkhIdm1XVENSdExBb0dtUzBWWU5hSkEtYlBUcHBYalV2NlE?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 2 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ]
     },
     "italy": {
-      "executive_summary": [],
-      "key_launches": [],
+      "executive_summary": [
+        {
+          "headline": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "detail": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "detail": "Rémy looks \"to make Cognac relevant again\" in US with new product Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks",
+          "detail": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUVacW5uWnM2aE5HZTBjbFF2NjhITDgxd2N1S21jUXVrTnFYUmtSU0NTM2gtMW5DRFd2V0xWUDZxQ0NWbXl4bDhmZUxUMUw1WFRpeGE4NXFOUVlyUEtKNi1oTURtczJXdC1YQ2tVWTBYaEE4RlVOLXBUeGlDMUtVWmRGcXpjaWNQV3hkQzdiVUg0QTFEcFpfX1VfRmk3ek8xaUhYRXpqMmMxTkxySDBTRDFSUQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "How El Niño is reshaping global coffee supply risks - Just Drinks",
+          "detail": "How El Niño is reshaping global coffee supply risks Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlpUUHNCQ2xTbXRxbXBPN0RtTTVVMGxFR3lQZnpvSVh5YTF1dm5JYmpCY2NXdFQwenY1X29ieENFTnJDSTc0VmtBQ1FGMVliZEhveWJmNVNDaUJ4VlA5WUdvRkdheXl0OFJRWGVDamxkOUFOa0xFVFBLTHJuZTVjVjFoRUJaVkdhUldqeXhES0Nha1c3TlRIZS1taUM?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
+          "detail": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+          "date": "2026-11-25T12:44:48+00:00"
+        },
+        {
+          "title": "New beverage launches: Functional innovation, bold flavours and a whisky twist - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5",
+          "date": "2026-11-06T08:00:00+00:00"
+        }
+      ],
       "competitor_moves": [],
       "regulatory_watch": [],
-      "pricing_promotions": [],
-      "signals": [],
-      "talking_points": [],
-      "recommended_actions": []
+      "pricing_promotions": [
+        {
+          "title": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "what_changed": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5",
+          "date": "2026-11-26T14:09:11+00:00"
+        },
+        {
+          "title": "Cocoa prices could surge by over 50% in six months as supply risks mount - FoodNavigator.com",
+          "what_changed": "Cocoa prices could surge by over 50% in six months as supply risks mount FoodNavigator.com",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUs0bE5MSWY5ZlZ2bmpZVUZjbk5hSEhfZ3BvOGJJMU96dTZtQ2NuS2JGOWYyNnZKSDQ5a1VSR3gtTFNwNElkektRV0h4bWNpRjJHbFNyU2tWa18xQ2RZZkM2bElBNXZYUDhFc3hUZjlUcHp5V2FJZHdFRlFRVHFwdkVpeTBmZDYtUko1MjBGR1VLY1dhVFpoRXhTZ1lvY0duSTVyQm1pbFUyZXVycnhGNjdsNmFxdUZBeHJrajVn?oc=5",
+          "date": "2026-11-23T12:47:07+00:00"
+        }
+      ],
+      "signals": [
+        {
+          "signal": "Functional trending in Italy",
+          "explanation": "4 articles mention functional in the last 28 days",
+          "support_count": 4,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Carbonated trending in Italy",
+          "explanation": "3 articles mention carbonated in the last 28 days",
+          "support_count": 3,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in Italy",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Energy trending in Italy",
+          "explanation": "2 articles mention energy in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "energy"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Rtd trending in Italy",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        }
+      ],
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "2 new product launches in Italy — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in Italy — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDRlZmJIR09Lb2NlZzJWaTNMajNyNTBxdUdFTHJrWERJWF9lVDRCeFFSZXJfQnZvSF9CUm0zVXY4cmQ2Ri01d1Q4cUZ6UTZOMTZ0NTRJR1ozNWF4TVpBQ3ZQbHhfLWlvWjZFVW4tbDFNS3dydUM2TFYxR184aXBlaGJiaVNSX0RwdG11VHVkN29yQ2tUZ2hyNnhlb3kwT2s?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJreGdfN051a3MxTFhvWm5Db0hZMGxwWXVqcXZvdnMxQl9pWGpBWnRzbmtfSl9Tdlg2NUdaNDQ1Y2NRZHVNWFFSX3JLcHpXMnBjMWJHZWpwVXRpSDVpZ3BqNE9jMF9kVG54ZTV4TTZVOW9kRjFrSFhfU3hxUWUtdkhIdm1XVENSdExBb0dtUzBWWU5hSkEtYlBUcHBYalV2NlE?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 2 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ]
     },
     "austria": {
-      "executive_summary": [],
-      "key_launches": [],
+      "executive_summary": [
+        {
+          "headline": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "detail": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "detail": "Rémy looks \"to make Cognac relevant again\" in US with new product Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 - Just Drinks",
+          "detail": "Protected: Sir Edmond Gin seeks new owner and opens online bidding round from €250,000 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUVacW5uWnM2aE5HZTBjbFF2NjhITDgxd2N1S21jUXVrTnFYUmtSU0NTM2gtMW5DRFd2V0xWUDZxQ0NWbXl4bDhmZUxUMUw1WFRpeGE4NXFOUVlyUEtKNi1oTURtczJXdC1YQ2tVWTBYaEE4RlVOLXBUeGlDMUtVWmRGcXpjaWNQV3hkQzdiVUg0QTFEcFpfX1VfRmk3ek8xaUhYRXpqMmMxTkxySDBTRDFSUQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Judith Hausner übernimmt als Geschäftsführerin die Führung des VdF - about-drinks.com",
+          "detail": "Judith Hausner übernimmt als Geschäftsführerin die Führung des VdF about-drinks.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanBLUjkxVHFwbDJnTFVxemtMdW5COHg3eFJvVjV4dHdaWmJ2TWphNmhSTkc5aTFpVkdicXFNRFJJa1Q3QUpUZWJVMjl4WGZWdXkwd3NIWm84ZUM3MjNibFVCblo2Vm5YNEZCYnVGRlFUYUhlZFZTWll6RUtFTEVjd0t3ZGdGVGwyUmw0cF9QTmpFajZZYXVxekZoak5QVFZJU1E?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Dritte Amtszeit für Georg Rittmayer als Präsident der Privaten Brauereien Bayern - about-drinks.com",
+          "detail": "Dritte Amtszeit für Georg Rittmayer als Präsident der Privaten Brauereien Bayern about-drinks.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWx3YXNpN2RQZDRSdWhpdGxhSWhidS1WQmw5cVdnWHNDeVo2UFhZM0xLX1BSRFpjNlpSZV9wMWFndDhqUTlsblUtMloxMTBsMnl5VEFQTjBhdEh1bDVyVVJXMXJOM0ZlcDR2dmlqU0o4UEhIT0p5U1p6aVF0Z1ZpeEZ2aFFmdHJBeGE2REUzRUxvZV9DOFMyNG8wamZqbDlZaXJZOE11cFJLUlBFbExWLU1B?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Rémy looks \"to make Cognac relevant again\" in US with new product - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+          "date": "2026-11-25T12:44:48+00:00"
+        },
+        {
+          "title": "New beverage launches: Functional innovation, bold flavours and a whisky twist - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5",
+          "date": "2026-11-06T08:00:00+00:00"
+        }
+      ],
       "competitor_moves": [],
       "regulatory_watch": [],
-      "pricing_promotions": [],
-      "signals": [],
-      "talking_points": [],
-      "recommended_actions": []
+      "pricing_promotions": [
+        {
+          "title": "US distillers voice concern over Trump tariff plans - Just Drinks",
+          "what_changed": "US distillers voice concern over Trump tariff plans Just Drinks",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRGxOYnV1NWxHUlR0TTJOcEsxQnpVRFNwejFDdmY4eVF4cUl6ZGFsS1pURDNiMTdvWmpabExhM3ROVlYweUFmeXk4bXhELTl6V3J1bGVmN1ZOODJfTV9uNUpTRnkxN05tai14Y01ZTENiSXdy?oc=5",
+          "date": "2026-11-26T14:09:11+00:00"
+        },
+        {
+          "title": "Cocoa prices could surge by over 50% in six months as supply risks mount - FoodNavigator.com",
+          "what_changed": "Cocoa prices could surge by over 50% in six months as supply risks mount FoodNavigator.com",
+          "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUs0bE5MSWY5ZlZ2bmpZVUZjbk5hSEhfZ3BvOGJJMU96dTZtQ2NuS2JGOWYyNnZKSDQ5a1VSR3gtTFNwNElkektRV0h4bWNpRjJHbFNyU2tWa18xQ2RZZkM2bElBNXZYUDhFc3hUZjlUcHp5V2FJZHdFRlFRVHFwdkVpeTBmZDYtUko1MjBGR1VLY1dhVFpoRXhTZ1lvY0duSTVyQm1pbFUyZXVycnhGNjdsNmFxdUZBeHJrajVn?oc=5",
+          "date": "2026-11-23T12:47:07+00:00"
+        }
+      ],
+      "signals": [
+        {
+          "signal": "Carbonated trending in Austria",
+          "explanation": "5 articles mention carbonated in the last 28 days",
+          "support_count": 5,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "high"
+        },
+        {
+          "signal": "Functional trending in Austria",
+          "explanation": "4 articles mention functional in the last 28 days",
+          "support_count": 4,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in Austria",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Energy trending in Austria",
+          "explanation": "2 articles mention energy in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "energy"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "signal": "Rtd trending in Austria",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        }
+      ],
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "2 new product launches in Austria — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in Austria — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDRlZmJIR09Lb2NlZzJWaTNMajNyNTBxdUdFTHJrWERJWF9lVDRCeFFSZXJfQnZvSF9CUm0zVXY4cmQ2Ri01d1Q4cUZ6UTZOMTZ0NTRJR1ozNWF4TVpBQ3ZQbHhfLWlvWjZFVW4tbDFNS3dydUM2TFYxR184aXBlaGJiaVNSX0RwdG11VHVkN29yQ2tUZ2hyNnhlb3kwT2s?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazJreGdfN051a3MxTFhvWm5Db0hZMGxwWXVqcXZvdnMxQl9pWGpBWnRzbmtfSl9Tdlg2NUdaNDQ1Y2NRZHVNWFFSX3JLcHpXMnBjMWJHZWpwVXRpSDVpZ3BqNE9jMF9kVG54ZTV4TTZVOW9kRjFrSFhfU3hxUWUtdkhIdm1XVENSdExBb0dtUzBWWU5hSkEtYlBUcHBYalV2NlE?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 2 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxONGhhR3ZmY1N4NkdhTG9UblphOU5SWmpNRXNaSGV3a2Q4cVVXWUJaTmh0SWdyN0lWakN3aXhUMEtFcFhuekE3MS1QMEdKVG1jNE82Q0o4ZjNUclRUZVB4b1g1RENWbHN1alBFNjJsZTFPOWgyVG9SX0pYQ2pqSUo1UFBOWm1sTE9MYTZkXzJHVmtrWWMxcDFXNGItUnJrdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFE0ZVRFSGVFQ3dlY29vdEozQ29aMl9lcUEwWnBjdndTbXNmUWN0MG9mZ3hwNmRZZFl4c25ZUUkxQmg5eFRRN2k5Qmh3a2JzSHA3U3U5aFBRQWZlT2poYy1OSDU4R1g3NUx2elQ2aVF0WDBOLUdDR0ZRS1A5WGU2azUzSFZaTGVxdHJEMzVNcEROR2pHbWRqNUpSRklZd1hVOUE?oc=5"
+          ]
+        }
+      ]
     }
   }
 }
