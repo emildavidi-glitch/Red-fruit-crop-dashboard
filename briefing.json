@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-29T21:08:25.893260+00:00",
-  "generated_date": "Sunday, 29 November 2026",
-  "briefing": "Sales intelligence tracked 205 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com.",
+  "generated_at": "2026-11-30T16:29:26.219234+00:00",
+  "generated_date": "Monday, 30 November 2026",
+  "briefing": "Sales intelligence tracked 258 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Geschenkideen von SENSEO für besondere Kaffeemomente - about-drinks.com.",
   "signals": {
-    "usa": "Functional trending. (32 items)",
-    "germany": "Alcohol Free trending. (40 items)",
-    "france": "Alcohol Free trending. (32 items)",
-    "spain": "Alcohol Free trending. (31 items)",
-    "italy": "Alcohol Free trending. (31 items)",
-    "austria": "Alcohol Free trending. (39 items)"
+    "usa": "Functional trending. (42 items)",
+    "germany": "Functional trending. (50 items)",
+    "france": "Functional trending. (39 items)",
+    "spain": "Functional trending. (39 items)",
+    "italy": "Functional trending. (38 items)",
+    "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 205,
+    "total_articles_analyzed": 258,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 120,
-      "launch": 31,
-      "innovation": 24,
-      "functional": 19,
+      "trend": 162,
+      "innovation": 41,
+      "functional": 38,
+      "launch": 29,
       "alcohol_free": 18,
-      "carbonated": 14,
-      "rtd": 12,
-      "premium": 12,
+      "carbonated": 17,
+      "premium": 14,
+      "rtd": 13,
       "pricing": 12,
-      "regulatory": 11
+      "energy": 10
     }
   }
 }
