@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-01T03:32:23.471035+00:00",
+  "generated_at": "2026-12-01T23:23:39.527266+00:00",
   "generated_date": "Tuesday, 01 December 2026",
-  "briefing": "Sales intelligence tracked 243 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Pure Life Manufacturing Opens Liquid Supplement and Functional Beverage Production to Emerging Brand.",
+  "briefing": "Sales intelligence tracked 248 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: Recoup Launches at Whole Foods Market Across the Northeast, Returning to Its New York Roots - BevNET.",
   "signals": {
-    "usa": "Functional trending. (46 items)",
-    "germany": "Functional trending. (50 items)",
+    "usa": "Rtd trending. (50 items)",
+    "germany": "Premium trending. (50 items)",
     "france": "Functional trending. (33 items)",
-    "spain": "Functional trending. (33 items)",
-    "italy": "Functional trending. (32 items)",
-    "austria": "Functional trending. (49 items)"
+    "spain": "Functional trending. (32 items)",
+    "italy": "Functional trending. (33 items)",
+    "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 243,
+    "total_articles_analyzed": 248,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 157,
-      "innovation": 44,
-      "functional": 42,
-      "launch": 21,
-      "carbonated": 19,
-      "alcohol_free": 18,
-      "rtd": 14,
-      "pricing": 12,
-      "energy": 11,
-      "premium": 8
+      "trend": 147,
+      "launch": 41,
+      "innovation": 30,
+      "functional": 19,
+      "premium": 18,
+      "carbonated": 16,
+      "rtd": 16,
+      "supply_chain": 14,
+      "alcohol_free": 12,
+      "juice": 6
     }
   }
 }
