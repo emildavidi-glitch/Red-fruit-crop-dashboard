@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-02T11:33:42.709449+00:00",
-  "generated_date": "Wednesday, 02 December 2026",
-  "briefing": "Sales intelligence tracked 233 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: Hendrick’s wird ab 2027 offizieller Gin-Partner von Wimbledon - about-drinks.com.",
+  "generated_at": "2026-12-03T04:31:57.766714+00:00",
+  "generated_date": "Thursday, 03 December 2026",
+  "briefing": "Sales intelligence tracked 243 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Northern Diversified Solutions, Inc. - Regional Account Executive - BevNET.com Beverage Industry Job.",
   "signals": {
-    "usa": "Rtd trending. (42 items)",
-    "germany": "Alcohol Free trending. (50 items)",
-    "france": "Premium trending. (30 items)",
-    "spain": "Premium trending. (30 items)",
-    "italy": "Premium trending. (31 items)",
-    "austria": "Alcohol Free trending. (50 items)"
+    "usa": "Functional trending. (50 items)",
+    "germany": "Functional trending. (50 items)",
+    "france": "Functional trending. (31 items)",
+    "spain": "Functional trending. (31 items)",
+    "italy": "Functional trending. (31 items)",
+    "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 233,
+    "total_articles_analyzed": 243,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 138,
-      "launch": 38,
-      "innovation": 22,
-      "alcohol_free": 20,
-      "premium": 18,
-      "pricing": 18,
-      "rtd": 15,
-      "functional": 14,
-      "supply_chain": 8,
-      "carbonated": 7
+      "trend": 148,
+      "innovation": 51,
+      "functional": 35,
+      "launch": 24,
+      "alcohol_free": 15,
+      "premium": 13,
+      "pricing": 12,
+      "carbonated": 10,
+      "hydration": 8,
+      "rtd": 8
     }
   }
 }
