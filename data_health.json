@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-03T04:31:57.766714+00:00",
+  "generated_at": "2026-12-03T15:36:09.398144+00:00",
   "regions": {
     "usa": {
       "status": "ok",
-      "items": 50,
-      "sources_ok": 13,
-      "sources_failed": 2,
-      "last_item_date": "2026-12-03T03:45:00+00:00",
+      "items": 37,
+      "sources_ok": 11,
+      "sources_failed": 4,
+      "last_item_date": "2026-12-03T14:40:10+00:00",
       "notes": []
     },
     "germany": {
       "status": "ok",
-      "items": 50,
-      "sources_ok": 13,
-      "sources_failed": 2,
-      "last_item_date": "2026-12-03T00:48:00+00:00",
+      "items": 40,
+      "sources_ok": 11,
+      "sources_failed": 4,
+      "last_item_date": "2026-12-03T15:05:29+00:00",
       "notes": []
     },
     "france": {
       "status": "ok",
-      "items": 31,
-      "sources_ok": 13,
-      "sources_failed": 2,
-      "last_item_date": "2026-12-03T00:48:00+00:00",
+      "items": 12,
+      "sources_ok": 11,
+      "sources_failed": 4,
+      "last_item_date": "2026-12-03T10:45:48+00:00",
       "notes": []
     },
     "spain": {
       "status": "ok",
-      "items": 31,
-      "sources_ok": 13,
-      "sources_failed": 2,
-      "last_item_date": "2026-12-03T00:48:00+00:00",
+      "items": 11,
+      "sources_ok": 11,
+      "sources_failed": 4,
+      "last_item_date": "2026-12-03T10:45:48+00:00",
       "notes": []
     },
     "italy": {
       "status": "ok",
-      "items": 31,
-      "sources_ok": 13,
-      "sources_failed": 2,
-      "last_item_date": "2026-12-03T00:48:00+00:00",
+      "items": 11,
+      "sources_ok": 11,
+      "sources_failed": 4,
+      "last_item_date": "2026-12-03T10:45:48+00:00",
       "notes": []
     },
     "austria": {
       "status": "ok",
-      "items": 50,
-      "sources_ok": 13,
-      "sources_failed": 2,
-      "last_item_date": "2026-12-03T00:48:00+00:00",
+      "items": 39,
+      "sources_ok": 11,
+      "sources_failed": 4,
+      "last_item_date": "2026-12-03T15:05:29+00:00",
       "notes": []
     }
   },
   "global": {
-    "total_items": 243,
-    "total_sources_ok": 13,
-    "total_sources_failed": 2
+    "total_items": 150,
+    "total_sources_ok": 11,
+    "total_sources_failed": 4
   }
 }

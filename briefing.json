@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-03T04:31:57.766714+00:00",
+  "generated_at": "2026-12-03T15:36:09.398144+00:00",
   "generated_date": "Thursday, 03 December 2026",
-  "briefing": "Sales intelligence tracked 243 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Northern Diversified Solutions, Inc. - Regional Account Executive - BevNET.com Beverage Industry Job.",
+  "briefing": "Sales intelligence tracked 150 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: wafg: Grit Schulze neue Präsidentin - about-drinks.com.",
   "signals": {
-    "usa": "Functional trending. (50 items)",
-    "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (31 items)",
-    "spain": "Functional trending. (31 items)",
-    "italy": "Functional trending. (31 items)",
-    "austria": "Functional trending. (50 items)"
+    "usa": "Hydration trending. (37 items)",
+    "germany": "Functional trending. (40 items)",
+    "france": "Functional trending. (12 items)",
+    "spain": "Functional trending. (11 items)",
+    "italy": "Functional trending. (11 items)",
+    "austria": "Functional trending. (39 items)"
   },
   "meta": {
-    "total_articles_analyzed": 243,
+    "total_articles_analyzed": 150,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 148,
-      "innovation": 51,
-      "functional": 35,
-      "launch": 24,
-      "alcohol_free": 15,
-      "premium": 13,
-      "pricing": 12,
-      "carbonated": 10,
-      "hydration": 8,
-      "rtd": 8
+      "trend": 80,
+      "innovation": 20,
+      "functional": 18,
+      "launch": 13,
+      "regulatory": 12,
+      "supply_chain": 12,
+      "premium": 7,
+      "pricing": 6,
+      "hydration": 4,
+      "competitor": 3
     }
   }
 }
