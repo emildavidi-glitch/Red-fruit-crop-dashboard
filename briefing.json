@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-05T13:57:45.365262+00:00",
+  "generated_at": "2026-12-05T21:07:40.666885+00:00",
   "generated_date": "Saturday, 05 December 2026",
-  "briefing": "Sales intelligence tracked 249 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Luba Launches Two New Tropical Flavors and a 12-Can Variety Pack This January - BevNET.com.",
+  "briefing": "Sales intelligence tracked 246 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: ZZAI, a West African Craft Soda Brand, Earns a Semifinalist Spot in BevNET’s New Beverage Showdown -.",
   "signals": {
     "usa": "Functional trending. (50 items)",
-    "germany": "Premium trending. (50 items)",
-    "france": "Functional trending. (33 items)",
-    "spain": "Functional trending. (33 items)",
-    "italy": "Functional trending. (33 items)",
+    "germany": "Functional trending. (50 items)",
+    "france": "Functional trending. (32 items)",
+    "spain": "Functional trending. (32 items)",
+    "italy": "Functional trending. (32 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 249,
+    "total_articles_analyzed": 246,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 140,
-      "innovation": 41,
-      "launch": 37,
-      "functional": 32,
+      "trend": 135,
+      "innovation": 45,
+      "functional": 35,
+      "launch": 34,
       "premium": 25,
       "hydration": 15,
-      "regulatory": 13,
+      "regulatory": 14,
       "rtd": 12,
-      "alcohol_free": 11,
+      "alcohol_free": 12,
       "competitor": 8
     }
   }
