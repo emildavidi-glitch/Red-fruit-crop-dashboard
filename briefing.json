@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-05T21:07:40.666885+00:00",
-  "generated_date": "Saturday, 05 December 2026",
-  "briefing": "Sales intelligence tracked 246 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: ZZAI, a West African Craft Soda Brand, Earns a Semifinalist Spot in BevNET’s New Beverage Showdown -.",
+  "generated_at": "2026-12-06T14:07:29.468980+00:00",
+  "generated_date": "Sunday, 06 December 2026",
+  "briefing": "Sales intelligence tracked 240 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Seattle-Born Modern Soda Brand SOULOPOP Launches Direct-to-Consumer - BevNET.com.",
   "signals": {
     "usa": "Functional trending. (50 items)",
     "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (32 items)",
-    "spain": "Functional trending. (32 items)",
-    "italy": "Functional trending. (32 items)",
+    "france": "Functional trending. (30 items)",
+    "spain": "Functional trending. (30 items)",
+    "italy": "Functional trending. (30 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 246,
+    "total_articles_analyzed": 240,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 135,
-      "innovation": 45,
-      "functional": 35,
+      "trend": 128,
+      "innovation": 49,
+      "functional": 37,
       "launch": 34,
-      "premium": 25,
-      "hydration": 15,
-      "regulatory": 14,
-      "rtd": 12,
+      "premium": 24,
+      "rtd": 13,
+      "competitor": 12,
       "alcohol_free": 12,
-      "competitor": 8
+      "hydration": 10,
+      "regulatory": 9
     }
   }
 }
