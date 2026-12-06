@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:07:29.468980+00:00",
+  "generated_at": "2026-12-06T21:04:34.942783+00:00",
   "window_days": 28,
   "regions": {
     "usa": [
@@ -27,7 +27,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7943
+        "score": 0.7873
       },
       {
         "title": "Sports Drink Category Grew Volume, Dollars at U.S. Retail During First Nine Months - Beverage-Digest",
@@ -55,7 +55,7 @@
           "Review listing strategy for affected channels"
         ],
         "confidence": "high",
-        "score": 0.7773
+        "score": 0.7711
       },
       {
         "title": "Whiskey group Four Walls secures investment from The Albany Distilling Company - Just Drinks",
@@ -79,33 +79,90 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7772
+        "score": 0.7707
       },
       {
-        "title": "Luba Launches Two New Tropical Flavors and a 12-Can Variety Pack This January - BevNET.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXdNZ2xYSkpnbnM5ZUhLRXlVLXhVaHlQbjBUNndqUXJiVHF3VDhnVGlUWVFMb1pwOU1fdmt4R3V3VHJ2TmZUWEtIVnFTMHp6dDhHdDREcHBFOGR1elZqOXVBTGlHT1NBRUF5ekpvTGctQkxvY0JWSTktSUVkTlVBU1VZSUVGUU9mak9CSGpLeld3aHBIQ2F5UTNaMXhLRFN0WWRoNVBWU1o1UmUwVDJKMXRJVQ?oc=5",
-        "source": "BevNET",
-        "published": "2026-12-05T11:08:57+00:00",
+        "title": "THC beverage industry races to prevent federal ban",
+        "url": "https://www.fooddive.com/news/hemp-thc-beverages-ban-bill/876290/",
+        "source": "FoodDive",
+        "published": "2026-12-03T11:04:30-05:00",
         "country_region": "usa",
-        "category": "launch",
+        "category": "regulatory",
         "entities": {
           "companies": [],
           "brands": [],
-          "ingredients": [],
+          "ingredients": [
+            "thc",
+            "hemp"
+          ],
           "packaging": [
             "can"
           ],
           "channels": []
         },
         "product_tags": [],
-        "summary": "Luba Launches Two New Tropical Flavors and a 12-Can Variety Pack This January BevNET.com",
+        "summary": "A looming Dec. 11 deadline could prevent the sale of hemp-derived products, including drinks from fast-growing beverage companies like Cann.",
+        "why_it_matters": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+        "sales_angles": [
+          "Check compliance timeline with quality team",
+          "Brief customers on regulatory impact"
+        ],
+        "confidence": "medium",
+        "score": 0.7509
+      },
+      {
+        "title": "Mitra9 Hits the Road with Circle K Launch as Demand for Functional Beverages Moves into Convenience - BevNET.com",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTngxeFVPejBMcjVraFEzVkJjZEFlTGhqQXVtOGFIamlBT2YxQlN2YmNJbjRJRWZSbThyMmpNWTIwTE40LVBrTWxfRjNCaEpEYWw5R3FjOC1rLXZoOWV2Z1FoY0NKTTZxaGtwRDNrWkF4Qjc5eFdSdGZDMzl0Q09GTVdRNjA5Tml0N3ZqcjlPUGNIRFZUZkl6ZXJLWENwdmNiV0RTcmJheUxRaWZ5ZDlTY3dxOHZIWEVUWTZkNzBOQ1lZZnVXMTBXT2FwTmg5dGZsN3c?oc=5",
+        "source": "BevNET",
+        "published": "2026-12-04T16:31:51+00:00",
+        "country_region": "usa",
+        "category": "launch",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": [
+            "convenience"
+          ]
+        },
+        "product_tags": [
+          "functional"
+        ],
+        "summary": "Mitra9 Hits the Road with Circle K Launch as Demand for Functional Beverages Moves into Convenience BevNET.com",
         "why_it_matters": "New product launch signals competitive activity. Assess overlap with our portfolio and potential customer interest.",
         "sales_angles": [
           "Map against our portfolio for overlap",
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7752
+        "score": 0.7507
+      },
+      {
+        "title": "Leftovers: Cheez-It merges with pretzels | Buldak spices up grocery store sushi",
+        "url": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
+        "source": "FoodDive",
+        "published": "2026-12-04T10:44:00-05:00",
+        "country_region": "usa",
+        "category": "launch",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [
+            "protein"
+          ],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "The Mars-owned brand is mashing up textures with its latest release, while Quest teams with Cinnabon on its first sweet protein chip.",
+        "why_it_matters": "New product launch signals competitive activity. Assess overlap with our portfolio and potential customer interest.",
+        "sales_angles": [
+          "Map against our portfolio for overlap",
+          "Brief sales team on competitive positioning"
+        ],
+        "confidence": "medium",
+        "score": 0.7499
       },
       {
         "title": "Briefs: Briefs: Monster Growth Engine. Draft UPF Definition. Bottled Water Retail Results: 9M. Red Bull Back at Kroger. Aluminum Pricing Revamp? EU Probes CCEP. ABA, Closed Loop Funding Recycle Project. SNAP Soda Bans Face Legal Challenges. And - Beverage-Digest",
@@ -139,7 +196,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7548
+        "score": 0.7486
       },
       {
         "title": "What's Next as Hemp THC Drinks Face Dec. 11 Deadline for Delay, Regulation, or Ban - Beverage-Digest",
@@ -166,7 +223,35 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7547
+        "score": 0.7485
+      },
+      {
+        "title": "Cherry Berry Sparkling Protein Beverage — Beyond Immerse - BevNET.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkdrdWFXeUVXbWhjX2U1LUpqMExobHN5NXBud3doc05VNkZVUFdjbHI3clViWVRjbllEQ2FPcjR4ZnFyZWNFR3pmNkg0ckRSZGVfZVU5a0VhblpjQ3FXSDMwTHJKTjlKQ2FtUDZPTFUxOExfTUNZWTBDZ3pGSnNpZUtGbnlqRW1NNjRsTQ?oc=5",
+        "source": "BevNET",
+        "published": "2026-12-06T18:11:48+00:00",
+        "country_region": "usa",
+        "category": "trend",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [
+            "protein"
+          ],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [
+          "carbonated"
+        ],
+        "summary": "Cherry Berry Sparkling Protein Beverage — Beyond Immerse BevNET.com",
+        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
+        "sales_angles": [
+          "Include in next customer presentation",
+          "Align marketing messaging"
+        ],
+        "confidence": "medium",
+        "score": 0.747
       },
       {
         "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
@@ -193,31 +278,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7526
-      },
-      {
-        "title": "Ardgowan Distillery launches Private Cask Experience with Behind-the-Scenes Access - BevNET.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFJMek5IVUh0U2paNEdxcjd2UDl2TDB1ZTNSeE5qaUJOeG5sN1VGcUxPNGx4UGFXYzEtZmdDQU5xcGtWYldhdEMyWmdlUVl2S0tBTkhlaXN0VVpkeldXTDBnOTd0U29EcWIxTkg0R0NCOER5M2MyczhsRkduTnNZQUJqVlU4dm9Zb1FPb0huUExWNGF3c2k2TnBVTlFDWGZjX0FhZjZGU2I3Vy1zUWhMZnJaaXhpSGxD?oc=5",
-        "source": "BevNET",
-        "published": "2026-12-04T10:34:01+00:00",
-        "country_region": "usa",
-        "category": "launch",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Ardgowan Distillery launches Private Cask Experience with Behind-the-Scenes Access BevNET.com",
-        "why_it_matters": "New product launch signals competitive activity. Assess overlap with our portfolio and potential customer interest.",
-        "sales_angles": [
-          "Map against our portfolio for overlap",
-          "Brief sales team on competitive positioning"
-        ],
-        "confidence": "medium",
-        "score": 0.7516
+        "score": 0.7461
       },
       {
         "title": "Noteworthy Launches: Costco Prebiotic. 5-Hour Energy. Jumex. Carl's Jr. Monster Energy Mashup. Mr. Fancy. Bone Broth Sports Drink - Beverage-Digest",
@@ -249,31 +310,7 @@
           "Prepare margin impact analysis"
         ],
         "confidence": "medium",
-        "score": 0.7398
-      },
-      {
-        "title": "BevNET Live LA Starts Tomorrow: 775+ From Across Beverage Head to LA - BevNET.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzgwRG5hRWRtSmE0Z0ZrTXE5eTR6OHNSTzZkUGZKV3N4eUppaHAwWGVMX0IxbVJoQ3EwWEtSNmpocWVmdzBmZGNycERfUFhkWVZvNWI4cEZBV2JfUW83cWlWZTVlUm90MGgzWEQ5REJQQUVEOGRSamYxNlh5X1pwRmZ1YnFybUNlTVlPY3EzUldpbDQ4NzQ5cS1QN2JNc3dsOFlNWnk2UTN2NkUxcjFzZ3pETjE3UkVVSmVobA?oc=5",
-        "source": "BevNET",
-        "published": "2026-12-05T21:57:02+00:00",
-        "country_region": "usa",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "BevNET Live LA Starts Tomorrow: 775+ From Across Beverage Head to LA BevNET.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.7334
+        "score": 0.7336
       },
       {
         "title": "Browns acquires Argentina, US tea entities from James Finlay - Just Drinks",
@@ -297,7 +334,35 @@
           "Prepare defensive talking points for key accounts"
         ],
         "confidence": "medium",
-        "score": 0.7275
+        "score": 0.7213
+      },
+      {
+        "title": "Hershey to buy protein bar maker Built for $2.8B",
+        "url": "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
+        "source": "FoodDive",
+        "published": "2026-12-03T09:00:00-05:00",
+        "country_region": "usa",
+        "category": "competitor",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [
+            "protein"
+          ],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [
+          "functional"
+        ],
+        "summary": "The acquisition would expand the Reese’s maker’s functional snacking platform and establish the company as a “leader” in protein bars.",
+        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+        "sales_angles": [
+          "Update competitive intelligence file",
+          "Prepare defensive talking points for key accounts"
+        ],
+        "confidence": "medium",
+        "score": 0.7191
       },
       {
         "title": "Celsius Looks to ‘Stabilize’ In 2027 With Innovation, Smaller Cans - BevNET.com",
@@ -325,7 +390,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.7207
+        "score": 0.7141
       },
       {
         "title": "A Rice Brand Just Showed CPG a New Way to Hedge Risk - BevNET.com",
@@ -349,7 +414,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.704
+        "score": 0.6975
       },
       {
         "title": "Speaker Bio: Isabel Namen - Beverage-Digest",
@@ -373,7 +438,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "What’s next for Guinness? Inside Diageo’s Project Comet - BeverageDaily.com",
@@ -399,7 +464,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "Iberian Premium Fruits to launch juices with local firm xExprimir - Just Drinks",
@@ -426,7 +491,33 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6916
+        "score": 0.686
+      },
+      {
+        "title": "Coca-Cola hires pharma vet for CFO",
+        "url": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
+        "source": "FoodDive",
+        "published": "2026-12-01T10:01:00-05:00",
+        "country_region": "usa",
+        "category": "competitor",
+        "entities": {
+          "companies": [
+            "Coca-Cola"
+          ],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "The beverage giant is breaking from its typical practice of appointing insiders, analysts noted.",
+        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+        "sales_angles": [
+          "Update competitive intelligence file",
+          "Prepare defensive talking points for key accounts"
+        ],
+        "confidence": "medium",
+        "score": 0.6795
       },
       {
         "title": "Pernod ’embarks on bulk Scotch legal battle in India’ - Just Drinks",
@@ -450,7 +541,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6829
+        "score": 0.6767
       },
       {
         "title": "Diageo plots RTD comeback after losing ground - BeverageDaily.com",
@@ -478,7 +569,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6823
+        "score": 0.6761
       },
       {
         "title": "Opening Thoughts: A (Cherry) Coke Man to the End - Beverage-Digest",
@@ -502,7 +593,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6808
+        "score": 0.6746
       },
       {
         "title": "Stoli invests again in non-alc brand The Pathfinder - Just Drinks",
@@ -526,7 +617,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6802
+        "score": 0.674
       },
       {
         "title": "Territory Changes and Deals: December 3, 2026 - Beverage-Digest",
@@ -550,7 +641,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6798
+        "score": 0.6736
       },
       {
         "title": "People: Nutrabolt. Coca-Cola. Keurig Dr Pepper. Pittston Co-Packers. Former Pepsi Exec on Nvidia Board. Systm Foods - Beverage-Digest",
@@ -577,7 +668,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6798
+        "score": 0.6736
       },
       {
         "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier - Just Drinks",
@@ -604,7 +695,36 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6775
+        "score": 0.6713
+      },
+      {
+        "title": "Kroger brings Red Bull back",
+        "url": "https://www.fooddive.com/news/kroger-red-bull-back/876125/",
+        "source": "FoodDive",
+        "published": "2026-12-02T10:10:00-05:00",
+        "country_region": "usa",
+        "category": "trend",
+        "entities": {
+          "companies": [
+            "Red Bull",
+            "Kroger"
+          ],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [
+          "energy"
+        ],
+        "summary": "The grocer has resumed selling the popular energy drink after keeping it off its shelves since the summer.",
+        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
+        "sales_angles": [
+          "Include in next customer presentation",
+          "Align marketing messaging"
+        ],
+        "confidence": "medium",
+        "score": 0.6544
       },
       {
         "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says - Just Drinks",
@@ -628,31 +748,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6585
-      },
-      {
-        "title": "Speaker Bio: Katie Webb - Beverage-Digest",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10aE43T1VMRGF3LXEyQm1jTXJaQTJLMlkyclJ6SkZqazlQLTRTYm9TX0c5N3hIcnlhRXRWQnAzN0NMV2g4eHR4anhKdlo?oc=5",
-        "source": "Beverage Digest",
-        "published": "2026-12-01T07:08:09+00:00",
-        "country_region": "usa",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Speaker Bio: Katie Webb Beverage-Digest",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.6338
+        "score": 0.6526
       },
       {
         "title": "Red Bull Returns to Kroger Shelves After Pricing Dispute - BevNET.com",
@@ -679,7 +775,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6245
+        "score": 0.6191
       },
       {
         "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
@@ -707,79 +803,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6173
-      },
-      {
-        "title": "Sunrise Acquires Northern Monk Amid Financial Pressure - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWpETkVQMGlpVE9UVFZhOFlqVHJ0ZWlQbjgxQzJMQWdFU0RPQ2RRS3QycmFWamF2SU4yODhxMHkzN0N1UU5CU3l1UTlLQ2ljeG51S3YwcUgzLU8wemNYSTl1cjZ6cjNUVlJsZlFXRE1aem1iUGlsZUkzdTdsTG5WUEx6WWN3OUNvRkstYUVkclU?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T08:00:00+00:00",
-        "country_region": "usa",
-        "category": "competitor",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Sunrise Acquires Northern Monk Amid Financial Pressure Just Drinks",
-        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-        "sales_angles": [
-          "Update competitive intelligence file",
-          "Prepare defensive talking points for key accounts"
-        ],
-        "confidence": "medium",
-        "score": 0.5944
-      },
-      {
-        "title": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T14:09:11+00:00",
-        "country_region": "usa",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5533
-      },
-      {
-        "title": "GLP-1: Is snacking the next big drinks occasion? - BeverageDaily.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3BRYVFBSTlwcGFKdktzXzhTdE93WUUwM2JOTjNia3U5clZJTXc5RUhwMVRINzFlcnV3Tk43cDNjQWZramZzdXdPWDJvekN1TVlRbW5jOEhtMHl3cFdKSG1FQmFZQlR0Qm4zcDNGRzRIbl9wZEFhYnJPcHltV2xOSjRzUko2UWUzVjNwS1dVWEVaRmM?oc=5",
-        "source": "BeverageDaily: Launches",
-        "published": "2026-11-25T08:00:00+00:00",
-        "country_region": "usa",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "GLP-1: Is snacking the next big drinks occasion? BeverageDaily.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5348
+        "score": 0.6127
       },
       {
         "title": "Mouthfeel Masterclass: Formulating for the New Beverage Consumer - FoodNavigator.com",
@@ -803,7 +827,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5267
+        "score": 0.523
       },
       {
         "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -827,7 +851,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.5243
+        "score": 0.5211
       },
       {
         "title": "PepsiCo sharpens Middle East beverage strategy through product and brand innovation - FoodNavigator.com",
@@ -853,7 +877,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5227
+        "score": 0.519
       },
       {
         "title": "Nongfu Spring strikes deal to lease former AB InBev plant - Just Drinks",
@@ -879,7 +903,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Why relaxation could be the next functional beverage frontier - BeverageDaily.com",
@@ -905,7 +929,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4868
+        "score": 0.4836
       },
       {
         "title": "Craft tequila: How smaller brands can reach the next wave of drinkers - BeverageDaily.com",
@@ -933,7 +957,7 @@
           "Prepare customer communication if delays expected"
         ],
         "confidence": "medium",
-        "score": 0.4807
+        "score": 0.4778
       },
       {
         "title": "7 drinks for dogs: From functional hydration to beer and wine - BeverageDaily.com",
@@ -960,7 +984,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.476
+        "score": 0.473
       },
       {
         "title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps - FoodNavigator.com",
@@ -986,7 +1010,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
@@ -1012,7 +1036,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.4588
+        "score": 0.4566
       },
       {
         "title": "Every functional beverage has a moment - BeverageDaily.com",
@@ -1038,7 +1062,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Beyond the health halo: Why functional claims aren’t enough - BeverageDaily.com",
@@ -1064,33 +1088,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
-      },
-      {
-        "title": "Another Cola takes on soda giants with additive-free cola - FoodNavigator.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTE0YTVyRTVqLVlIdm9DOHNYR2szeFpRbjhMSDdnVFR2VUtKSXR6WkdKWS1RVkl2T2RFVUhYVVlkTTRyUWxac3JqVUhTV0RMVm1qTnJHcWtIeFVTYVZMallkUUxBZUZpS1JWdXVtajBpOWo4X016NWluT2hwMVpRLUZ6NW5qdFpxT3RBMUFNRHo5aTZYb19OcTRhQkFLLWhndnhncGRiLWJZUUk?oc=5",
-        "source": "FoodNavigator: Beverage",
-        "published": "2026-11-18T08:00:00+00:00",
-        "country_region": "usa",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [
-          "carbonated"
-        ],
-        "summary": "Another Cola takes on soda giants with additive-free cola FoodNavigator.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4532
       },
       {
         "title": "Why functional drinks aren’t translating into sales - BeverageDaily.com",
@@ -1116,7 +1114,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4466
+        "score": 0.444
       },
       {
         "title": "Noteworthy Launches: Poppi Founders Launch New Hydration Drink Jetty - Beverage-Digest",
@@ -1142,7 +1140,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.437
+        "score": 0.4351
       },
       {
         "title": "Microsoft outage hits global food and drink - FoodNavigator.com",
@@ -1166,7 +1164,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4063
+        "score": 0.4041
       },
       {
         "title": "GLP-1 Trends: New Research Tracks Food and Beverage Spending Shifts - Beverage-Digest",
@@ -1190,7 +1188,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.3995
+        "score": 0.3976
       },
       {
         "title": "Beyond refreshment: 5 trends reshaping soft drinks - BeverageDaily.com",
@@ -1214,31 +1212,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3914
-      },
-      {
-        "title": "Kampeon Named Semifinalist in BevNET’s New Beverage Showdown - BevNET.com",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU25WajFicE54Z19lV0drOU9TOUo0Tk1GWnBxeURlTi1EQXlHUDhVNmxXYy1VdERsUjlfMmd1WENFRVhoWlpCYW5iNHJSYmpGRlBBd2JUckRzN19iTHpEU0dYSWxjRmpkYTBsZmpLMnltV0xjdWtZV1l3cHRYRDQ4SUUzMmxzdDczT2J4MWxRaDBNWmFYeTBIU29PQ2k?oc=5",
-        "source": "BevNET",
-        "published": "2026-11-10T08:00:00+00:00",
-        "country_region": "usa",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Kampeon Named Semifinalist in BevNET’s New Beverage Showdown BevNET.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.3845
+        "score": 0.3894
       },
       {
         "title": "Opening Thoughts: Another Can't Miss Future Smarts - Beverage-Digest",
@@ -1264,7 +1238,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3845
+        "score": 0.3826
       },
       {
         "title": "Alcohol: Hard Ready-to-Drink Sports Drinks Off to Fast Start - Beverage-Digest",
@@ -1291,7 +1265,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3845
+        "score": 0.3826
       }
     ],
     "germany": [
@@ -1317,7 +1291,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7772
+        "score": 0.7707
       },
       {
         "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
@@ -1344,7 +1318,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7526
+        "score": 0.7461
       },
       {
         "title": "Getränkefachgroßhandel: Team Beverage gewinnt neues Mitglied - Lebensmittel Zeitung",
@@ -1368,7 +1342,7 @@
           "Align marketing messaging"
         ],
         "confidence": "high",
-        "score": 0.7303
+        "score": 0.7245
       },
       {
         "title": "Browns acquires Argentina, US tea entities from James Finlay - Just Drinks",
@@ -1392,31 +1366,7 @@
           "Prepare defensive talking points for key accounts"
         ],
         "confidence": "medium",
-        "score": 0.7275
-      },
-      {
-        "title": "Underberg: Anleihe 2026/2032 von 46 Mio. Euro erfolgreich platziert - about-drinks.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2NvWUxEbTRoWVE0YTRhNE9xSjk2bWRqaTdlVFR2S2xzVk5FS1dUOXZkRDNYbDdRaWFOWnFzQzFONXVvZV9RRDM5elBObGxtOGdOc0Rub1R0bks4UXNBUGJYelBDeFZRWDFvMnVfRXMxM0ZOZlRGd3oxX1JnZ3ZpTHVqTnhPQzdyeDltYXp6VV84UVJ0eXQ4cmU0cw?oc=5",
-        "source": "About Drinks / Getränke News",
-        "published": "2026-12-04T14:42:49+00:00",
-        "country_region": "germany",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Underberg: Anleihe 2026/2032 von 46 Mio. Euro erfolgreich platziert about-drinks.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.703
+        "score": 0.7213
       },
       {
         "title": "What’s next for Guinness? Inside Diageo’s Project Comet - BeverageDaily.com",
@@ -1442,7 +1392,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "Stiegl: Leonie Vetter neue Leiterin Verkauf Handel & International Business - about-drinks.com",
@@ -1466,7 +1416,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6983
+        "score": 0.6918
       },
       {
         "title": "Maisel’s Weisse Original und Weisse Alkoholfrei überzeugen bei Brussels Beer Challenge - about-drinks.com",
@@ -1490,7 +1440,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6975
+        "score": 0.691
       },
       {
         "title": "Iberian Premium Fruits to launch juices with local firm xExprimir - Just Drinks",
@@ -1517,7 +1467,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6916
+        "score": 0.686
       },
       {
         "title": "Landesehrenpreis für Lebensmittel NRW 2026: Hövelmann erneut ausgezeichnet - about-drinks.com",
@@ -1541,7 +1491,7 @@
           "Align marketing messaging"
         ],
         "confidence": "high",
-        "score": 0.691
+        "score": 0.6857
       },
       {
         "title": "Pernod ’embarks on bulk Scotch legal battle in India’ - Just Drinks",
@@ -1565,7 +1515,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6829
+        "score": 0.6767
       },
       {
         "title": "Diageo plots RTD comeback after losing ground - BeverageDaily.com",
@@ -1593,7 +1543,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6823
+        "score": 0.6761
       },
       {
         "title": "Stoli invests again in non-alc brand The Pathfinder - Just Drinks",
@@ -1617,7 +1567,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6802
+        "score": 0.674
       },
       {
         "title": "Nach Warsteiner-Absage: Kreis Soest bekommt 2027 doch eine Montgolfiade - about-drinks.com",
@@ -1641,7 +1591,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6793
+        "score": 0.6732
       },
       {
         "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier - Just Drinks",
@@ -1668,7 +1618,31 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6775
+        "score": 0.6713
+      },
+      {
+        "title": "„Arctic Barolo“: Tani Gurra von Hurtigruten über die Weinreifung im Eismeer - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX240NlNETGFJQmVaSUtzaW50YW16WUVoWmE1ZEdWTmdZWjl2eWlydXRuZmZSWjNaWldQendyQjlnZHRxM0VRaU96ZzJCck5fT1VzS2xPUVdWUG5zanlwaTdVX3cwbk5YWVBxNVE2ZUh3VHQtWW5pd3k4T2kxZHFCRENzUjRDU1R2WXM4WVh2STlXVDBjNUd4eFBucXZ1eVVhcE5JRjBn?oc=5",
+        "source": "About Drinks / Getränke News",
+        "published": "2026-12-03T10:31:18+00:00",
+        "country_region": "germany",
+        "category": "trend",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "„Arctic Barolo“: Tani Gurra von Hurtigruten über die Weinreifung im Eismeer about-drinks.com",
+        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
+        "sales_angles": [
+          "Include in next customer presentation",
+          "Align marketing messaging"
+        ],
+        "confidence": "medium",
+        "score": 0.671
       },
       {
         "title": "Valensina Gruppe: Vielfalt, Kundennähe und neue Wachstumsfelder - about-drinks.com",
@@ -1692,7 +1666,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6604
+        "score": 0.6545
       },
       {
         "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says - Just Drinks",
@@ -1716,7 +1690,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6585
+        "score": 0.6526
       },
       {
         "title": "Europäische Brauereien sichern mehr als 2 Mio. Arbeitsplätze - about-drinks.com",
@@ -1740,7 +1714,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6573
+        "score": 0.6515
       },
       {
         "title": "Alkoholfreier Sekt und Wein werden zum festen Bestandteil der Feiertage - about-drinks.com",
@@ -1764,7 +1738,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6551
+        "score": 0.6493
       },
       {
         "title": "Germany ‘delays implementation of sugar tax’ - Just Drinks",
@@ -1788,7 +1762,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "high",
-        "score": 0.6487
+        "score": 0.6465
       },
       {
         "title": "Bier-Sonderedition zum 100. Quelljubiläum der Güstrower Schlossquelle - about-drinks.com",
@@ -1812,7 +1786,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6358
+        "score": 0.6303
       },
       {
         "title": "100 Jahre Lufthansa: Zwei Ziegler-Raritäten in Blau und Gelb - about-drinks.com",
@@ -1836,7 +1810,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6355
+        "score": 0.63
       },
       {
         "title": "Rotkäppchen-Mumm gewinnt Monica Rauch als Chief Marketing Officer - about-drinks.com",
@@ -1862,7 +1836,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6349
+        "score": 0.6294
       },
       {
         "title": "Radeberger Gruppe: Neue Führungspositionen für André Hilmer und Maximilian Kranz - about-drinks.com",
@@ -1886,7 +1860,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.621
+        "score": 0.6157
       },
       {
         "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
@@ -1914,7 +1888,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6173
+        "score": 0.6127
       },
       {
         "title": "Alkoholsteuer: BSI fordert ergebnisoffene Prüfung nach einem Jahr - about-drinks.com",
@@ -1938,7 +1912,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6172
+        "score": 0.6119
       },
       {
         "title": "Gold Ochsen präsentiert ALTBIER BOCK als Jahrgangsbier 2026 - about-drinks.com",
@@ -1962,7 +1936,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.617
+        "score": 0.6117
       },
       {
         "title": "KRÜGER bringt neuen Ube Matcha Latte auf den Markt - about-drinks.com",
@@ -1986,7 +1960,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6166
+        "score": 0.6114
       },
       {
         "title": "Zuckersteuer: Teurer Irrweg zu Lasten von Verbrauchern und Unternehmen - about-drinks.com",
@@ -2012,38 +1986,14 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6156
+        "score": 0.6104
       },
       {
-        "title": "Sunrise Acquires Northern Monk Amid Financial Pressure - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWpETkVQMGlpVE9UVFZhOFlqVHJ0ZWlQbjgxQzJMQWdFU0RPQ2RRS3QycmFWamF2SU4yODhxMHkzN0N1UU5CU3l1UTlLQ2ljeG51S3YwcUgzLU8wemNYSTl1cjZ6cjNUVlJsZlFXRE1aem1iUGlsZUkzdTdsTG5WUEx6WWN3OUNvRkstYUVkclU?oc=5",
-        "source": "Just-Drinks",
+        "title": "Brauerei Lemke Berlin verdoppelt am Black Friday erneut ihre Preise - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzN5UXkwb2NOMWUyYm41N05KbEY5dF9lUE9YeHA3NEtweTJDdEVJRi1VN2h3eTJpWE02STZnZmI1Rmd4eC1pN2F2MGlmSnJqcmRpR3FfQ0EzQUV4TEp4dFJvcldhdlRCRGFkcnByNTJ1MlEzVDZ5S0RuM1lYbzdCYW5PM0ZmblFNTUo4SnRqUmtZWF9zTXdxdXd3U3Bpdw?oc=5",
+        "source": "About Drinks / Getränke News",
         "published": "2026-11-26T08:00:00+00:00",
         "country_region": "germany",
-        "category": "competitor",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Sunrise Acquires Northern Monk Amid Financial Pressure Just Drinks",
-        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-        "sales_angles": [
-          "Update competitive intelligence file",
-          "Prepare defensive talking points for key accounts"
-        ],
-        "confidence": "medium",
-        "score": 0.5944
-      },
-      {
-        "title": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T14:09:11+00:00",
-        "country_region": "germany",
         "category": "trend",
         "entities": {
           "companies": [],
@@ -2053,38 +2003,14 @@
           "channels": []
         },
         "product_tags": [],
-        "summary": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
+        "summary": "Brauerei Lemke Berlin verdoppelt am Black Friday erneut ihre Preise about-drinks.com",
         "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
         "sales_angles": [
           "Include in next customer presentation",
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5533
-      },
-      {
-        "title": "GLP-1: Is snacking the next big drinks occasion? - BeverageDaily.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3BRYVFBSTlwcGFKdktzXzhTdE93WUUwM2JOTjNia3U5clZJTXc5RUhwMVRINzFlcnV3Tk43cDNjQWZramZzdXdPWDJvekN1TVlRbW5jOEhtMHl3cFdKSG1FQmFZQlR0Qm4zcDNGRzRIbl9wZEFhYnJPcHltV2xOSjRzUko2UWUzVjNwS1dVWEVaRmM?oc=5",
-        "source": "BeverageDaily: Launches",
-        "published": "2026-11-25T08:00:00+00:00",
-        "country_region": "germany",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "GLP-1: Is snacking the next big drinks occasion? BeverageDaily.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5348
+        "score": 0.5451
       },
       {
         "title": "Mouthfeel Masterclass: Formulating for the New Beverage Consumer - FoodNavigator.com",
@@ -2108,7 +2034,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5267
+        "score": 0.523
+      },
+      {
+        "title": "fesslermill1396 launcht Jubiläums-Edition No. 3 aus Ex Bordeaux Grand Cru Fass - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pCeHBvR0lWMS1ncnB6d0VSSm8wN1BWRWlLQzRITWJIOE1XcXhweDkwcnlIQU1wUVZMdlI2ZWtTckx5a252Y2lady1vZ2JNdnB4LVotdzhreGE5b3I0RHhjNXpjQUFHTDdjeUFTNE1FNnFha1hBc2tndS1LOGNHQnhDaC04MGlHN2VtUC1vcmNsZndDUUVVeFdjWjk5SWVxUjVPbl9GTkg1QlZM?oc=5",
+        "source": "About Drinks / Getränke News",
+        "published": "2026-11-20T08:00:00+00:00",
+        "country_region": "germany",
+        "category": "launch",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "fesslermill1396 launcht Jubiläums-Edition No. 3 aus Ex Bordeaux Grand Cru Fass about-drinks.com",
+        "why_it_matters": "New product launch signals competitive activity. Assess overlap with our portfolio and potential customer interest.",
+        "sales_angles": [
+          "Map against our portfolio for overlap",
+          "Brief sales team on competitive positioning"
+        ],
+        "confidence": "medium",
+        "score": 0.5211
       },
       {
         "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -2132,7 +2082,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.5243
+        "score": 0.5211
       },
       {
         "title": "PepsiCo sharpens Middle East beverage strategy through product and brand innovation - FoodNavigator.com",
@@ -2158,7 +2108,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5227
+        "score": 0.519
       },
       {
         "title": "Riedenburger für Engagement bei Energiewende ausgezeichnet - about-drinks.com",
@@ -2182,7 +2132,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Nongfu Spring strikes deal to lease former AB InBev plant - Just Drinks",
@@ -2208,7 +2158,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Energy Drinks Market Trends, Growth, and Outlook by 2035 - Market Research Future",
@@ -2234,7 +2184,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5177
+        "score": 0.514
+      },
+      {
+        "title": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill - Food Business Middle East & Africa",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNCSGxSazMyc2UwTTBBTUNTR2tWVFg0a2dxNTZhS0NwMXZ1dzNiWmFmYkNoNkx5aHNVdHRMcWVqOThDS3JQcnhpbzZhcGxYWWJTNHVsb3pJS1dfOHROeDZGYWF4eTh2NGNMREtsb1k5SnZuV1BVelFQMWhIenlVczZDTklmcjd5emZkYUN0anNELUJfaDBFdzUwY2ZlYUJIdFk5RmNoaXZfV3RkRjlORTdyYk5razVm?oc=5",
+        "source": "EU Beverage Regulation",
+        "published": "2026-11-16T08:00:00+00:00",
+        "country_region": "germany",
+        "category": "regulatory",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill Food Business Middle East & Africa",
+        "why_it_matters": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+        "sales_angles": [
+          "Check compliance timeline with quality team",
+          "Brief customers on regulatory impact"
+        ],
+        "confidence": "medium",
+        "score": 0.499
       },
       {
         "title": "Why relaxation could be the next functional beverage frontier - BeverageDaily.com",
@@ -2260,7 +2234,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4868
+        "score": 0.4836
       },
       {
         "title": "Craft tequila: How smaller brands can reach the next wave of drinkers - BeverageDaily.com",
@@ -2288,7 +2262,7 @@
           "Prepare customer communication if delays expected"
         ],
         "confidence": "medium",
-        "score": 0.4807
+        "score": 0.4778
       },
       {
         "title": "7 drinks for dogs: From functional hydration to beer and wine - BeverageDaily.com",
@@ -2315,7 +2289,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.476
+        "score": 0.473
       },
       {
         "title": "Schloss Johannisberg zu „The World’s Best Vineyard 2026“ gekürt - about-drinks.com",
@@ -2339,7 +2313,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps - FoodNavigator.com",
@@ -2365,7 +2339,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
@@ -2391,7 +2365,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.4588
+        "score": 0.4566
       },
       {
         "title": "Every functional beverage has a moment - BeverageDaily.com",
@@ -2417,7 +2391,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Beyond the health halo: Why functional claims aren’t enough - BeverageDaily.com",
@@ -2443,7 +2417,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Weihnachtszauber trifft Genuss – Winterliches Hoffest bei LANTENHAMMER - about-drinks.com",
@@ -2467,7 +2441,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4478
       },
       {
         "title": "Ex-SLYRS-Geschäftsführer Hans Kemenater verstärkt BrauKon-Team - about-drinks.com",
@@ -2491,33 +2465,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4507
-      },
-      {
-        "title": "Another Cola takes on soda giants with additive-free cola - FoodNavigator.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTE0YTVyRTVqLVlIdm9DOHNYR2szeFpRbjhMSDdnVFR2VUtKSXR6WkdKWS1RVkl2T2RFVUhYVVlkTTRyUWxac3JqVUhTV0RMVm1qTnJHcWtIeFVTYVZMallkUUxBZUZpS1JWdXVtajBpOWo4X016NWluT2hwMVpRLUZ6NW5qdFpxT3RBMUFNRHo5aTZYb19OcTRhQkFLLWhndnhncGRiLWJZUUk?oc=5",
-        "source": "FoodNavigator: Beverage",
-        "published": "2026-11-18T08:00:00+00:00",
-        "country_region": "germany",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [
-          "carbonated"
-        ],
-        "summary": "Another Cola takes on soda giants with additive-free cola FoodNavigator.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4478
       },
       {
         "title": "Why functional drinks aren’t translating into sales - BeverageDaily.com",
@@ -2543,7 +2491,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4466
+        "score": 0.444
+      },
+      {
+        "title": "Microsoft outage hits global food and drink - FoodNavigator.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd08zRFBET0FwVXJ3bGNEdmNOQll2TG80ZkhWQkpSM2Q1cThRV05QZmRwdUVJWjNydS1rR0M2a1dTMmVhemdmX0RzbTFOUzJ1SEJOaElnRV91QWJQek5RQVBpMjZtYV90LWtaeFlaekRPSTM5M0lrXy1XSG5JRktfWFduUGxpcXhWMjB1c1JMd3QwUmZ2S1pjeVo3c1BJdDQ?oc=5",
+        "source": "FoodNavigator: Beverage",
+        "published": "2026-11-13T08:00:00+00:00",
+        "country_region": "germany",
+        "category": "trend",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "Microsoft outage hits global food and drink FoodNavigator.com",
+        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
+        "sales_angles": [
+          "Include in next customer presentation",
+          "Align marketing messaging"
+        ],
+        "confidence": "medium",
+        "score": 0.4041
       }
     ],
     "france": [
@@ -2569,7 +2541,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7772
+        "score": 0.7707
       },
       {
         "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
@@ -2596,7 +2568,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7526
+        "score": 0.7461
       },
       {
         "title": "Browns acquires Argentina, US tea entities from James Finlay - Just Drinks",
@@ -2620,7 +2592,7 @@
           "Prepare defensive talking points for key accounts"
         ],
         "confidence": "medium",
-        "score": 0.7275
+        "score": 0.7213
       },
       {
         "title": "What’s next for Guinness? Inside Diageo’s Project Comet - BeverageDaily.com",
@@ -2646,7 +2618,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "Iberian Premium Fruits to launch juices with local firm xExprimir - Just Drinks",
@@ -2673,7 +2645,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6916
+        "score": 0.686
       },
       {
         "title": "Pernod ’embarks on bulk Scotch legal battle in India’ - Just Drinks",
@@ -2697,7 +2669,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6829
+        "score": 0.6767
       },
       {
         "title": "Diageo plots RTD comeback after losing ground - BeverageDaily.com",
@@ -2725,7 +2697,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6823
+        "score": 0.6761
       },
       {
         "title": "Stoli invests again in non-alc brand The Pathfinder - Just Drinks",
@@ -2749,7 +2721,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6802
+        "score": 0.674
       },
       {
         "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier - Just Drinks",
@@ -2776,7 +2748,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6775
+        "score": 0.6713
       },
       {
         "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says - Just Drinks",
@@ -2800,7 +2772,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6585
+        "score": 0.6526
       },
       {
         "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
@@ -2828,79 +2800,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6173
-      },
-      {
-        "title": "Sunrise Acquires Northern Monk Amid Financial Pressure - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWpETkVQMGlpVE9UVFZhOFlqVHJ0ZWlQbjgxQzJMQWdFU0RPQ2RRS3QycmFWamF2SU4yODhxMHkzN0N1UU5CU3l1UTlLQ2ljeG51S3YwcUgzLU8wemNYSTl1cjZ6cjNUVlJsZlFXRE1aem1iUGlsZUkzdTdsTG5WUEx6WWN3OUNvRkstYUVkclU?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T08:00:00+00:00",
-        "country_region": "france",
-        "category": "competitor",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Sunrise Acquires Northern Monk Amid Financial Pressure Just Drinks",
-        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-        "sales_angles": [
-          "Update competitive intelligence file",
-          "Prepare defensive talking points for key accounts"
-        ],
-        "confidence": "medium",
-        "score": 0.5944
-      },
-      {
-        "title": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T14:09:11+00:00",
-        "country_region": "france",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5533
-      },
-      {
-        "title": "GLP-1: Is snacking the next big drinks occasion? - BeverageDaily.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3BRYVFBSTlwcGFKdktzXzhTdE93WUUwM2JOTjNia3U5clZJTXc5RUhwMVRINzFlcnV3Tk43cDNjQWZramZzdXdPWDJvekN1TVlRbW5jOEhtMHl3cFdKSG1FQmFZQlR0Qm4zcDNGRzRIbl9wZEFhYnJPcHltV2xOSjRzUko2UWUzVjNwS1dVWEVaRmM?oc=5",
-        "source": "BeverageDaily: Launches",
-        "published": "2026-11-25T08:00:00+00:00",
-        "country_region": "france",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "GLP-1: Is snacking the next big drinks occasion? BeverageDaily.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5348
+        "score": 0.6127
       },
       {
         "title": "Mouthfeel Masterclass: Formulating for the New Beverage Consumer - FoodNavigator.com",
@@ -2924,7 +2824,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5267
+        "score": 0.523
       },
       {
         "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -2948,7 +2848,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.5243
+        "score": 0.5211
       },
       {
         "title": "PepsiCo sharpens Middle East beverage strategy through product and brand innovation - FoodNavigator.com",
@@ -2974,7 +2874,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5227
+        "score": 0.519
       },
       {
         "title": "Nongfu Spring strikes deal to lease former AB InBev plant - Just Drinks",
@@ -3000,7 +2900,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Energy Drinks Market Trends, Growth, and Outlook by 2035 - Market Research Future",
@@ -3026,7 +2926,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5177
+        "score": 0.514
+      },
+      {
+        "title": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill - Food Business Middle East & Africa",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNCSGxSazMyc2UwTTBBTUNTR2tWVFg0a2dxNTZhS0NwMXZ1dzNiWmFmYkNoNkx5aHNVdHRMcWVqOThDS3JQcnhpbzZhcGxYWWJTNHVsb3pJS1dfOHROeDZGYWF4eTh2NGNMREtsb1k5SnZuV1BVelFQMWhIenlVczZDTklmcjd5emZkYUN0anNELUJfaDBFdzUwY2ZlYUJIdFk5RmNoaXZfV3RkRjlORTdyYk5razVm?oc=5",
+        "source": "EU Beverage Regulation",
+        "published": "2026-11-16T08:00:00+00:00",
+        "country_region": "france",
+        "category": "regulatory",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill Food Business Middle East & Africa",
+        "why_it_matters": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+        "sales_angles": [
+          "Check compliance timeline with quality team",
+          "Brief customers on regulatory impact"
+        ],
+        "confidence": "medium",
+        "score": 0.499
       },
       {
         "title": "Why relaxation could be the next functional beverage frontier - BeverageDaily.com",
@@ -3052,7 +2976,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4868
+        "score": 0.4836
       },
       {
         "title": "Craft tequila: How smaller brands can reach the next wave of drinkers - BeverageDaily.com",
@@ -3080,7 +3004,7 @@
           "Prepare customer communication if delays expected"
         ],
         "confidence": "medium",
-        "score": 0.4807
+        "score": 0.4778
       },
       {
         "title": "7 drinks for dogs: From functional hydration to beer and wine - BeverageDaily.com",
@@ -3107,7 +3031,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.476
+        "score": 0.473
       },
       {
         "title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps - FoodNavigator.com",
@@ -3133,7 +3057,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
@@ -3159,7 +3083,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.4588
+        "score": 0.4566
       },
       {
         "title": "Every functional beverage has a moment - BeverageDaily.com",
@@ -3185,7 +3109,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Beyond the health halo: Why functional claims aren’t enough - BeverageDaily.com",
@@ -3211,33 +3135,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
-      },
-      {
-        "title": "Another Cola takes on soda giants with additive-free cola - FoodNavigator.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTE0YTVyRTVqLVlIdm9DOHNYR2szeFpRbjhMSDdnVFR2VUtKSXR6WkdKWS1RVkl2T2RFVUhYVVlkTTRyUWxac3JqVUhTV0RMVm1qTnJHcWtIeFVTYVZMallkUUxBZUZpS1JWdXVtajBpOWo4X016NWluT2hwMVpRLUZ6NW5qdFpxT3RBMUFNRHo5aTZYb19OcTRhQkFLLWhndnhncGRiLWJZUUk?oc=5",
-        "source": "FoodNavigator: Beverage",
-        "published": "2026-11-18T08:00:00+00:00",
-        "country_region": "france",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [
-          "carbonated"
-        ],
-        "summary": "Another Cola takes on soda giants with additive-free cola FoodNavigator.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4532
       },
       {
         "title": "Why functional drinks aren’t translating into sales - BeverageDaily.com",
@@ -3263,7 +3161,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4466
+        "score": 0.444
       },
       {
         "title": "Microsoft outage hits global food and drink - FoodNavigator.com",
@@ -3287,7 +3185,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4063
+        "score": 0.4041
       },
       {
         "title": "Beyond refreshment: 5 trends reshaping soft drinks - BeverageDaily.com",
@@ -3311,7 +3209,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3914
+        "score": 0.3894
       }
     ],
     "spain": [
@@ -3337,7 +3235,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7772
+        "score": 0.7707
       },
       {
         "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
@@ -3364,7 +3262,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7526
+        "score": 0.7461
       },
       {
         "title": "Browns acquires Argentina, US tea entities from James Finlay - Just Drinks",
@@ -3388,7 +3286,7 @@
           "Prepare defensive talking points for key accounts"
         ],
         "confidence": "medium",
-        "score": 0.7275
+        "score": 0.7213
       },
       {
         "title": "What’s next for Guinness? Inside Diageo’s Project Comet - BeverageDaily.com",
@@ -3414,7 +3312,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "Iberian Premium Fruits to launch juices with local firm xExprimir - Just Drinks",
@@ -3441,7 +3339,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6916
+        "score": 0.686
       },
       {
         "title": "Pernod ’embarks on bulk Scotch legal battle in India’ - Just Drinks",
@@ -3465,7 +3363,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6829
+        "score": 0.6767
       },
       {
         "title": "Diageo plots RTD comeback after losing ground - BeverageDaily.com",
@@ -3493,7 +3391,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6823
+        "score": 0.6761
       },
       {
         "title": "Stoli invests again in non-alc brand The Pathfinder - Just Drinks",
@@ -3517,7 +3415,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6802
+        "score": 0.674
       },
       {
         "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier - Just Drinks",
@@ -3544,7 +3442,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6775
+        "score": 0.6713
       },
       {
         "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says - Just Drinks",
@@ -3568,7 +3466,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6585
+        "score": 0.6526
       },
       {
         "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
@@ -3596,79 +3494,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6173
-      },
-      {
-        "title": "Sunrise Acquires Northern Monk Amid Financial Pressure - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWpETkVQMGlpVE9UVFZhOFlqVHJ0ZWlQbjgxQzJMQWdFU0RPQ2RRS3QycmFWamF2SU4yODhxMHkzN0N1UU5CU3l1UTlLQ2ljeG51S3YwcUgzLU8wemNYSTl1cjZ6cjNUVlJsZlFXRE1aem1iUGlsZUkzdTdsTG5WUEx6WWN3OUNvRkstYUVkclU?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T08:00:00+00:00",
-        "country_region": "spain",
-        "category": "competitor",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Sunrise Acquires Northern Monk Amid Financial Pressure Just Drinks",
-        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-        "sales_angles": [
-          "Update competitive intelligence file",
-          "Prepare defensive talking points for key accounts"
-        ],
-        "confidence": "medium",
-        "score": 0.5944
-      },
-      {
-        "title": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T14:09:11+00:00",
-        "country_region": "spain",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5533
-      },
-      {
-        "title": "GLP-1: Is snacking the next big drinks occasion? - BeverageDaily.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3BRYVFBSTlwcGFKdktzXzhTdE93WUUwM2JOTjNia3U5clZJTXc5RUhwMVRINzFlcnV3Tk43cDNjQWZramZzdXdPWDJvekN1TVlRbW5jOEhtMHl3cFdKSG1FQmFZQlR0Qm4zcDNGRzRIbl9wZEFhYnJPcHltV2xOSjRzUko2UWUzVjNwS1dVWEVaRmM?oc=5",
-        "source": "BeverageDaily: Launches",
-        "published": "2026-11-25T08:00:00+00:00",
-        "country_region": "spain",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "GLP-1: Is snacking the next big drinks occasion? BeverageDaily.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5348
+        "score": 0.6127
       },
       {
         "title": "Mouthfeel Masterclass: Formulating for the New Beverage Consumer - FoodNavigator.com",
@@ -3692,7 +3518,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5267
+        "score": 0.523
       },
       {
         "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -3716,7 +3542,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.5243
+        "score": 0.5211
       },
       {
         "title": "PepsiCo sharpens Middle East beverage strategy through product and brand innovation - FoodNavigator.com",
@@ -3742,7 +3568,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5227
+        "score": 0.519
       },
       {
         "title": "Nongfu Spring strikes deal to lease former AB InBev plant - Just Drinks",
@@ -3768,7 +3594,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Energy Drinks Market Trends, Growth, and Outlook by 2035 - Market Research Future",
@@ -3794,7 +3620,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5177
+        "score": 0.514
+      },
+      {
+        "title": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill - Food Business Middle East & Africa",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNCSGxSazMyc2UwTTBBTUNTR2tWVFg0a2dxNTZhS0NwMXZ1dzNiWmFmYkNoNkx5aHNVdHRMcWVqOThDS3JQcnhpbzZhcGxYWWJTNHVsb3pJS1dfOHROeDZGYWF4eTh2NGNMREtsb1k5SnZuV1BVelFQMWhIenlVczZDTklmcjd5emZkYUN0anNELUJfaDBFdzUwY2ZlYUJIdFk5RmNoaXZfV3RkRjlORTdyYk5razVm?oc=5",
+        "source": "EU Beverage Regulation",
+        "published": "2026-11-16T08:00:00+00:00",
+        "country_region": "spain",
+        "category": "regulatory",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill Food Business Middle East & Africa",
+        "why_it_matters": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+        "sales_angles": [
+          "Check compliance timeline with quality team",
+          "Brief customers on regulatory impact"
+        ],
+        "confidence": "medium",
+        "score": 0.499
       },
       {
         "title": "Why relaxation could be the next functional beverage frontier - BeverageDaily.com",
@@ -3820,7 +3670,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4868
+        "score": 0.4836
       },
       {
         "title": "Craft tequila: How smaller brands can reach the next wave of drinkers - BeverageDaily.com",
@@ -3848,7 +3698,7 @@
           "Prepare customer communication if delays expected"
         ],
         "confidence": "medium",
-        "score": 0.4807
+        "score": 0.4778
       },
       {
         "title": "7 drinks for dogs: From functional hydration to beer and wine - BeverageDaily.com",
@@ -3875,7 +3725,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.476
+        "score": 0.473
       },
       {
         "title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps - FoodNavigator.com",
@@ -3901,7 +3751,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
@@ -3927,7 +3777,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.4588
+        "score": 0.4566
       },
       {
         "title": "Every functional beverage has a moment - BeverageDaily.com",
@@ -3953,7 +3803,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Beyond the health halo: Why functional claims aren’t enough - BeverageDaily.com",
@@ -3979,33 +3829,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
-      },
-      {
-        "title": "Another Cola takes on soda giants with additive-free cola - FoodNavigator.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTE0YTVyRTVqLVlIdm9DOHNYR2szeFpRbjhMSDdnVFR2VUtKSXR6WkdKWS1RVkl2T2RFVUhYVVlkTTRyUWxac3JqVUhTV0RMVm1qTnJHcWtIeFVTYVZMallkUUxBZUZpS1JWdXVtajBpOWo4X016NWluT2hwMVpRLUZ6NW5qdFpxT3RBMUFNRHo5aTZYb19OcTRhQkFLLWhndnhncGRiLWJZUUk?oc=5",
-        "source": "FoodNavigator: Beverage",
-        "published": "2026-11-18T08:00:00+00:00",
-        "country_region": "spain",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [
-          "carbonated"
-        ],
-        "summary": "Another Cola takes on soda giants with additive-free cola FoodNavigator.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4532
       },
       {
         "title": "Why functional drinks aren’t translating into sales - BeverageDaily.com",
@@ -4031,7 +3855,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4466
+        "score": 0.444
       },
       {
         "title": "Microsoft outage hits global food and drink - FoodNavigator.com",
@@ -4055,7 +3879,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4063
+        "score": 0.4041
       },
       {
         "title": "Beyond refreshment: 5 trends reshaping soft drinks - BeverageDaily.com",
@@ -4079,7 +3903,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3914
+        "score": 0.3894
       }
     ],
     "italy": [
@@ -4105,7 +3929,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7772
+        "score": 0.7707
       },
       {
         "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
@@ -4132,7 +3956,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7526
+        "score": 0.7461
       },
       {
         "title": "Browns acquires Argentina, US tea entities from James Finlay - Just Drinks",
@@ -4156,7 +3980,7 @@
           "Prepare defensive talking points for key accounts"
         ],
         "confidence": "medium",
-        "score": 0.7275
+        "score": 0.7213
       },
       {
         "title": "What’s next for Guinness? Inside Diageo’s Project Comet - BeverageDaily.com",
@@ -4182,7 +4006,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "Iberian Premium Fruits to launch juices with local firm xExprimir - Just Drinks",
@@ -4209,7 +4033,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6916
+        "score": 0.686
       },
       {
         "title": "Pernod ’embarks on bulk Scotch legal battle in India’ - Just Drinks",
@@ -4233,7 +4057,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6829
+        "score": 0.6767
       },
       {
         "title": "Diageo plots RTD comeback after losing ground - BeverageDaily.com",
@@ -4261,7 +4085,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6823
+        "score": 0.6761
       },
       {
         "title": "Stoli invests again in non-alc brand The Pathfinder - Just Drinks",
@@ -4285,7 +4109,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6802
+        "score": 0.674
       },
       {
         "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier - Just Drinks",
@@ -4312,7 +4136,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6775
+        "score": 0.6713
       },
       {
         "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says - Just Drinks",
@@ -4336,7 +4160,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6585
+        "score": 0.6526
       },
       {
         "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
@@ -4364,79 +4188,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6173
-      },
-      {
-        "title": "Sunrise Acquires Northern Monk Amid Financial Pressure - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWpETkVQMGlpVE9UVFZhOFlqVHJ0ZWlQbjgxQzJMQWdFU0RPQ2RRS3QycmFWamF2SU4yODhxMHkzN0N1UU5CU3l1UTlLQ2ljeG51S3YwcUgzLU8wemNYSTl1cjZ6cjNUVlJsZlFXRE1aem1iUGlsZUkzdTdsTG5WUEx6WWN3OUNvRkstYUVkclU?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T08:00:00+00:00",
-        "country_region": "italy",
-        "category": "competitor",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Sunrise Acquires Northern Monk Amid Financial Pressure Just Drinks",
-        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-        "sales_angles": [
-          "Update competitive intelligence file",
-          "Prepare defensive talking points for key accounts"
-        ],
-        "confidence": "medium",
-        "score": 0.5944
-      },
-      {
-        "title": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T14:09:11+00:00",
-        "country_region": "italy",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5533
-      },
-      {
-        "title": "GLP-1: Is snacking the next big drinks occasion? - BeverageDaily.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3BRYVFBSTlwcGFKdktzXzhTdE93WUUwM2JOTjNia3U5clZJTXc5RUhwMVRINzFlcnV3Tk43cDNjQWZramZzdXdPWDJvekN1TVlRbW5jOEhtMHl3cFdKSG1FQmFZQlR0Qm4zcDNGRzRIbl9wZEFhYnJPcHltV2xOSjRzUko2UWUzVjNwS1dVWEVaRmM?oc=5",
-        "source": "BeverageDaily: Launches",
-        "published": "2026-11-25T08:00:00+00:00",
-        "country_region": "italy",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "GLP-1: Is snacking the next big drinks occasion? BeverageDaily.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5348
+        "score": 0.6127
       },
       {
         "title": "Mouthfeel Masterclass: Formulating for the New Beverage Consumer - FoodNavigator.com",
@@ -4460,7 +4212,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5267
+        "score": 0.523
       },
       {
         "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -4484,7 +4236,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.5243
+        "score": 0.5211
       },
       {
         "title": "PepsiCo sharpens Middle East beverage strategy through product and brand innovation - FoodNavigator.com",
@@ -4510,7 +4262,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5227
+        "score": 0.519
       },
       {
         "title": "Nongfu Spring strikes deal to lease former AB InBev plant - Just Drinks",
@@ -4536,7 +4288,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Energy Drinks Market Trends, Growth, and Outlook by 2035 - Market Research Future",
@@ -4562,7 +4314,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5177
+        "score": 0.514
+      },
+      {
+        "title": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill - Food Business Middle East & Africa",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNCSGxSazMyc2UwTTBBTUNTR2tWVFg0a2dxNTZhS0NwMXZ1dzNiWmFmYkNoNkx5aHNVdHRMcWVqOThDS3JQcnhpbzZhcGxYWWJTNHVsb3pJS1dfOHROeDZGYWF4eTh2NGNMREtsb1k5SnZuV1BVelFQMWhIenlVczZDTklmcjd5emZkYUN0anNELUJfaDBFdzUwY2ZlYUJIdFk5RmNoaXZfV3RkRjlORTdyYk5razVm?oc=5",
+        "source": "EU Beverage Regulation",
+        "published": "2026-11-16T08:00:00+00:00",
+        "country_region": "italy",
+        "category": "regulatory",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill Food Business Middle East & Africa",
+        "why_it_matters": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+        "sales_angles": [
+          "Check compliance timeline with quality team",
+          "Brief customers on regulatory impact"
+        ],
+        "confidence": "medium",
+        "score": 0.499
       },
       {
         "title": "Why relaxation could be the next functional beverage frontier - BeverageDaily.com",
@@ -4588,7 +4364,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4868
+        "score": 0.4836
       },
       {
         "title": "Craft tequila: How smaller brands can reach the next wave of drinkers - BeverageDaily.com",
@@ -4616,7 +4392,7 @@
           "Prepare customer communication if delays expected"
         ],
         "confidence": "medium",
-        "score": 0.4807
+        "score": 0.4778
       },
       {
         "title": "7 drinks for dogs: From functional hydration to beer and wine - BeverageDaily.com",
@@ -4643,7 +4419,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.476
+        "score": 0.473
       },
       {
         "title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps - FoodNavigator.com",
@@ -4669,7 +4445,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
@@ -4695,7 +4471,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.4588
+        "score": 0.4566
       },
       {
         "title": "Every functional beverage has a moment - BeverageDaily.com",
@@ -4721,7 +4497,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Beyond the health halo: Why functional claims aren’t enough - BeverageDaily.com",
@@ -4747,33 +4523,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
-      },
-      {
-        "title": "Another Cola takes on soda giants with additive-free cola - FoodNavigator.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTE0YTVyRTVqLVlIdm9DOHNYR2szeFpRbjhMSDdnVFR2VUtKSXR6WkdKWS1RVkl2T2RFVUhYVVlkTTRyUWxac3JqVUhTV0RMVm1qTnJHcWtIeFVTYVZMallkUUxBZUZpS1JWdXVtajBpOWo4X016NWluT2hwMVpRLUZ6NW5qdFpxT3RBMUFNRHo5aTZYb19OcTRhQkFLLWhndnhncGRiLWJZUUk?oc=5",
-        "source": "FoodNavigator: Beverage",
-        "published": "2026-11-18T08:00:00+00:00",
-        "country_region": "italy",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [
-          "carbonated"
-        ],
-        "summary": "Another Cola takes on soda giants with additive-free cola FoodNavigator.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4532
       },
       {
         "title": "Why functional drinks aren’t translating into sales - BeverageDaily.com",
@@ -4799,7 +4549,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4466
+        "score": 0.444
       },
       {
         "title": "Microsoft outage hits global food and drink - FoodNavigator.com",
@@ -4823,7 +4573,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4063
+        "score": 0.4041
       },
       {
         "title": "Beyond refreshment: 5 trends reshaping soft drinks - BeverageDaily.com",
@@ -4847,7 +4597,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3914
+        "score": 0.3894
       }
     ],
     "austria": [
@@ -4873,7 +4623,7 @@
           "Brief customers on regulatory impact"
         ],
         "confidence": "medium",
-        "score": 0.7772
+        "score": 0.7707
       },
       {
         "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
@@ -4900,7 +4650,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.7526
+        "score": 0.7461
       },
       {
         "title": "Browns acquires Argentina, US tea entities from James Finlay - Just Drinks",
@@ -4924,31 +4674,7 @@
           "Prepare defensive talking points for key accounts"
         ],
         "confidence": "medium",
-        "score": 0.7275
-      },
-      {
-        "title": "Underberg: Anleihe 2026/2032 von 46 Mio. Euro erfolgreich platziert - about-drinks.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2NvWUxEbTRoWVE0YTRhNE9xSjk2bWRqaTdlVFR2S2xzVk5FS1dUOXZkRDNYbDdRaWFOWnFzQzFONXVvZV9RRDM5elBObGxtOGdOc0Rub1R0bks4UXNBUGJYelBDeFZRWDFvMnVfRXMxM0ZOZlRGd3oxX1JnZ3ZpTHVqTnhPQzdyeDltYXp6VV84UVJ0eXQ4cmU0cw?oc=5",
-        "source": "About Drinks / Getränke News",
-        "published": "2026-12-04T14:42:49+00:00",
-        "country_region": "austria",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Underberg: Anleihe 2026/2032 von 46 Mio. Euro erfolgreich platziert about-drinks.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.703
+        "score": 0.7213
       },
       {
         "title": "What’s next for Guinness? Inside Diageo’s Project Comet - BeverageDaily.com",
@@ -4974,7 +4700,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.7008
+        "score": 0.6943
       },
       {
         "title": "Stiegl: Leonie Vetter neue Leiterin Verkauf Handel & International Business - about-drinks.com",
@@ -4998,7 +4724,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6983
+        "score": 0.6918
       },
       {
         "title": "Maisel’s Weisse Original und Weisse Alkoholfrei überzeugen bei Brussels Beer Challenge - about-drinks.com",
@@ -5022,7 +4748,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6975
+        "score": 0.691
       },
       {
         "title": "Iberian Premium Fruits to launch juices with local firm xExprimir - Just Drinks",
@@ -5049,7 +4775,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6916
+        "score": 0.686
       },
       {
         "title": "Pernod ’embarks on bulk Scotch legal battle in India’ - Just Drinks",
@@ -5073,7 +4799,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6829
+        "score": 0.6767
       },
       {
         "title": "Diageo plots RTD comeback after losing ground - BeverageDaily.com",
@@ -5101,7 +4827,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6823
+        "score": 0.6761
       },
       {
         "title": "Stoli invests again in non-alc brand The Pathfinder - Just Drinks",
@@ -5125,7 +4851,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6802
+        "score": 0.674
       },
       {
         "title": "Nach Warsteiner-Absage: Kreis Soest bekommt 2027 doch eine Montgolfiade - about-drinks.com",
@@ -5149,7 +4875,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6793
+        "score": 0.6732
       },
       {
         "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier - Just Drinks",
@@ -5176,7 +4902,31 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6775
+        "score": 0.6713
+      },
+      {
+        "title": "„Arctic Barolo“: Tani Gurra von Hurtigruten über die Weinreifung im Eismeer - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX240NlNETGFJQmVaSUtzaW50YW16WUVoWmE1ZEdWTmdZWjl2eWlydXRuZmZSWjNaWldQendyQjlnZHRxM0VRaU96ZzJCck5fT1VzS2xPUVdWUG5zanlwaTdVX3cwbk5YWVBxNVE2ZUh3VHQtWW5pd3k4T2kxZHFCRENzUjRDU1R2WXM4WVh2STlXVDBjNUd4eFBucXZ1eVVhcE5JRjBn?oc=5",
+        "source": "About Drinks / Getränke News",
+        "published": "2026-12-03T10:31:18+00:00",
+        "country_region": "austria",
+        "category": "trend",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "„Arctic Barolo“: Tani Gurra von Hurtigruten über die Weinreifung im Eismeer about-drinks.com",
+        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
+        "sales_angles": [
+          "Include in next customer presentation",
+          "Align marketing messaging"
+        ],
+        "confidence": "medium",
+        "score": 0.671
       },
       {
         "title": "Valensina Gruppe: Vielfalt, Kundennähe und neue Wachstumsfelder - about-drinks.com",
@@ -5200,7 +4950,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6604
+        "score": 0.6545
       },
       {
         "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says - Just Drinks",
@@ -5224,7 +4974,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6585
+        "score": 0.6526
       },
       {
         "title": "Europäische Brauereien sichern mehr als 2 Mio. Arbeitsplätze - about-drinks.com",
@@ -5248,7 +4998,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6573
+        "score": 0.6515
       },
       {
         "title": "Alkoholfreier Sekt und Wein werden zum festen Bestandteil der Feiertage - about-drinks.com",
@@ -5272,7 +5022,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6551
+        "score": 0.6493
       },
       {
         "title": "Bier-Sonderedition zum 100. Quelljubiläum der Güstrower Schlossquelle - about-drinks.com",
@@ -5296,7 +5046,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6358
+        "score": 0.6303
       },
       {
         "title": "100 Jahre Lufthansa: Zwei Ziegler-Raritäten in Blau und Gelb - about-drinks.com",
@@ -5320,7 +5070,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6355
+        "score": 0.63
       },
       {
         "title": "Rotkäppchen-Mumm gewinnt Monica Rauch als Chief Marketing Officer - about-drinks.com",
@@ -5346,7 +5096,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6349
+        "score": 0.6294
       },
       {
         "title": "Radeberger Gruppe: Neue Führungspositionen für André Hilmer und Maximilian Kranz - about-drinks.com",
@@ -5370,7 +5120,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.621
+        "score": 0.6157
       },
       {
         "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
@@ -5398,7 +5148,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.6173
+        "score": 0.6127
       },
       {
         "title": "Alkoholsteuer: BSI fordert ergebnisoffene Prüfung nach einem Jahr - about-drinks.com",
@@ -5422,7 +5172,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6172
+        "score": 0.6119
       },
       {
         "title": "Gold Ochsen präsentiert ALTBIER BOCK als Jahrgangsbier 2026 - about-drinks.com",
@@ -5446,7 +5196,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.617
+        "score": 0.6117
       },
       {
         "title": "KRÜGER bringt neuen Ube Matcha Latte auf den Markt - about-drinks.com",
@@ -5470,7 +5220,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6166
+        "score": 0.6114
       },
       {
         "title": "Zuckersteuer: Teurer Irrweg zu Lasten von Verbrauchern und Unternehmen - about-drinks.com",
@@ -5496,38 +5246,14 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.6156
+        "score": 0.6104
       },
       {
-        "title": "Sunrise Acquires Northern Monk Amid Financial Pressure - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWpETkVQMGlpVE9UVFZhOFlqVHJ0ZWlQbjgxQzJMQWdFU0RPQ2RRS3QycmFWamF2SU4yODhxMHkzN0N1UU5CU3l1UTlLQ2ljeG51S3YwcUgzLU8wemNYSTl1cjZ6cjNUVlJsZlFXRE1aem1iUGlsZUkzdTdsTG5WUEx6WWN3OUNvRkstYUVkclU?oc=5",
-        "source": "Just-Drinks",
+        "title": "Brauerei Lemke Berlin verdoppelt am Black Friday erneut ihre Preise - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzN5UXkwb2NOMWUyYm41N05KbEY5dF9lUE9YeHA3NEtweTJDdEVJRi1VN2h3eTJpWE02STZnZmI1Rmd4eC1pN2F2MGlmSnJqcmRpR3FfQ0EzQUV4TEp4dFJvcldhdlRCRGFkcnByNTJ1MlEzVDZ5S0RuM1lYbzdCYW5PM0ZmblFNTUo4SnRqUmtZWF9zTXdxdXd3U3Bpdw?oc=5",
+        "source": "About Drinks / Getränke News",
         "published": "2026-11-26T08:00:00+00:00",
         "country_region": "austria",
-        "category": "competitor",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "Sunrise Acquires Northern Monk Amid Financial Pressure Just Drinks",
-        "why_it_matters": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-        "sales_angles": [
-          "Update competitive intelligence file",
-          "Prepare defensive talking points for key accounts"
-        ],
-        "confidence": "medium",
-        "score": 0.5944
-      },
-      {
-        "title": "Rémy Cointreau to cut up to 15% of workforce - Just Drinks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFh0RmhySW5sTy15X2JsNXQ3dHRDVkpqeHd0OHVuSkZkNDd1Z1FDNUxqUnh3ZXVneUxMV3I3bThRY3NVbWxfNW9iWVF2ZlZvSEVmWlc4LTJ1bmVUQW5OQkNwUkc3Y3Vqd2R5WUhfUUdRQTJjQ3B2bDNHMzRXckZHRzZEbw?oc=5",
-        "source": "Just-Drinks",
-        "published": "2026-11-26T14:09:11+00:00",
-        "country_region": "austria",
         "category": "trend",
         "entities": {
           "companies": [],
@@ -5537,38 +5263,14 @@
           "channels": []
         },
         "product_tags": [],
-        "summary": "Rémy Cointreau to cut up to 15% of workforce Just Drinks",
+        "summary": "Brauerei Lemke Berlin verdoppelt am Black Friday erneut ihre Preise about-drinks.com",
         "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
         "sales_angles": [
           "Include in next customer presentation",
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5533
-      },
-      {
-        "title": "GLP-1: Is snacking the next big drinks occasion? - BeverageDaily.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3BRYVFBSTlwcGFKdktzXzhTdE93WUUwM2JOTjNia3U5clZJTXc5RUhwMVRINzFlcnV3Tk43cDNjQWZramZzdXdPWDJvekN1TVlRbW5jOEhtMHl3cFdKSG1FQmFZQlR0Qm4zcDNGRzRIbl9wZEFhYnJPcHltV2xOSjRzUko2UWUzVjNwS1dVWEVaRmM?oc=5",
-        "source": "BeverageDaily: Launches",
-        "published": "2026-11-25T08:00:00+00:00",
-        "country_region": "austria",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [],
-        "summary": "GLP-1: Is snacking the next big drinks occasion? BeverageDaily.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.5348
+        "score": 0.5451
       },
       {
         "title": "Mouthfeel Masterclass: Formulating for the New Beverage Consumer - FoodNavigator.com",
@@ -5592,7 +5294,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5267
+        "score": 0.523
+      },
+      {
+        "title": "fesslermill1396 launcht Jubiläums-Edition No. 3 aus Ex Bordeaux Grand Cru Fass - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pCeHBvR0lWMS1ncnB6d0VSSm8wN1BWRWlLQzRITWJIOE1XcXhweDkwcnlIQU1wUVZMdlI2ZWtTckx5a252Y2lady1vZ2JNdnB4LVotdzhreGE5b3I0RHhjNXpjQUFHTDdjeUFTNE1FNnFha1hBc2tndS1LOGNHQnhDaC04MGlHN2VtUC1vcmNsZndDUUVVeFdjWjk5SWVxUjVPbl9GTkg1QlZM?oc=5",
+        "source": "About Drinks / Getränke News",
+        "published": "2026-11-20T08:00:00+00:00",
+        "country_region": "austria",
+        "category": "launch",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "fesslermill1396 launcht Jubiläums-Edition No. 3 aus Ex Bordeaux Grand Cru Fass about-drinks.com",
+        "why_it_matters": "New product launch signals competitive activity. Assess overlap with our portfolio and potential customer interest.",
+        "sales_angles": [
+          "Map against our portfolio for overlap",
+          "Brief sales team on competitive positioning"
+        ],
+        "confidence": "medium",
+        "score": 0.5211
       },
       {
         "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -5616,7 +5342,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.5243
+        "score": 0.5211
       },
       {
         "title": "PepsiCo sharpens Middle East beverage strategy through product and brand innovation - FoodNavigator.com",
@@ -5642,7 +5368,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5227
+        "score": 0.519
       },
       {
         "title": "Riedenburger für Engagement bei Energiewende ausgezeichnet - about-drinks.com",
@@ -5666,7 +5392,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Nongfu Spring strikes deal to lease former AB InBev plant - Just Drinks",
@@ -5692,7 +5418,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.5209
+        "score": 0.517
       },
       {
         "title": "Energy Drinks Market Trends, Growth, and Outlook by 2035 - Market Research Future",
@@ -5718,7 +5444,31 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.5177
+        "score": 0.514
+      },
+      {
+        "title": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill - Food Business Middle East & Africa",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNCSGxSazMyc2UwTTBBTUNTR2tWVFg0a2dxNTZhS0NwMXZ1dzNiWmFmYkNoNkx5aHNVdHRMcWVqOThDS3JQcnhpbzZhcGxYWWJTNHVsb3pJS1dfOHROeDZGYWF4eTh2NGNMREtsb1k5SnZuV1BVelFQMWhIenlVczZDTklmcjd5emZkYUN0anNELUJfaDBFdzUwY2ZlYUJIdFk5RmNoaXZfV3RkRjlORTdyYk5razVm?oc=5",
+        "source": "EU Beverage Regulation",
+        "published": "2026-11-16T08:00:00+00:00",
+        "country_region": "austria",
+        "category": "regulatory",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "CAPPA urges Nigeria’s House to fast-track sugar-sweetened beverage tax amendment Bill Food Business Middle East & Africa",
+        "why_it_matters": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+        "sales_angles": [
+          "Check compliance timeline with quality team",
+          "Brief customers on regulatory impact"
+        ],
+        "confidence": "medium",
+        "score": 0.499
       },
       {
         "title": "Why relaxation could be the next functional beverage frontier - BeverageDaily.com",
@@ -5744,7 +5494,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4868
+        "score": 0.4836
       },
       {
         "title": "Craft tequila: How smaller brands can reach the next wave of drinkers - BeverageDaily.com",
@@ -5772,7 +5522,7 @@
           "Prepare customer communication if delays expected"
         ],
         "confidence": "medium",
-        "score": 0.4807
+        "score": 0.4778
       },
       {
         "title": "7 drinks for dogs: From functional hydration to beer and wine - BeverageDaily.com",
@@ -5799,7 +5549,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.476
+        "score": 0.473
       },
       {
         "title": "Schloss Johannisberg zu „The World’s Best Vineyard 2026“ gekürt - about-drinks.com",
@@ -5823,7 +5573,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps - FoodNavigator.com",
@@ -5849,7 +5599,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.461
+        "score": 0.458
       },
       {
         "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
@@ -5875,7 +5625,7 @@
           "Brief sales team on competitive positioning"
         ],
         "confidence": "medium",
-        "score": 0.4588
+        "score": 0.4566
       },
       {
         "title": "Every functional beverage has a moment - BeverageDaily.com",
@@ -5901,7 +5651,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Beyond the health halo: Why functional claims aren’t enough - BeverageDaily.com",
@@ -5927,7 +5677,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4559
+        "score": 0.4532
       },
       {
         "title": "Weihnachtszauber trifft Genuss – Winterliches Hoffest bei LANTENHAMMER - about-drinks.com",
@@ -5951,7 +5701,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4478
       },
       {
         "title": "Ex-SLYRS-Geschäftsführer Hans Kemenater verstärkt BrauKon-Team - about-drinks.com",
@@ -5975,33 +5725,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4507
-      },
-      {
-        "title": "Another Cola takes on soda giants with additive-free cola - FoodNavigator.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTE0YTVyRTVqLVlIdm9DOHNYR2szeFpRbjhMSDdnVFR2VUtKSXR6WkdKWS1RVkl2T2RFVUhYVVlkTTRyUWxac3JqVUhTV0RMVm1qTnJHcWtIeFVTYVZMallkUUxBZUZpS1JWdXVtajBpOWo4X016NWluT2hwMVpRLUZ6NW5qdFpxT3RBMUFNRHo5aTZYb19OcTRhQkFLLWhndnhncGRiLWJZUUk?oc=5",
-        "source": "FoodNavigator: Beverage",
-        "published": "2026-11-18T08:00:00+00:00",
-        "country_region": "austria",
-        "category": "trend",
-        "entities": {
-          "companies": [],
-          "brands": [],
-          "ingredients": [],
-          "packaging": [],
-          "channels": []
-        },
-        "product_tags": [
-          "carbonated"
-        ],
-        "summary": "Another Cola takes on soda giants with additive-free cola FoodNavigator.com",
-        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
-        "sales_angles": [
-          "Include in next customer presentation",
-          "Align marketing messaging"
-        ],
-        "confidence": "medium",
-        "score": 0.4507
+        "score": 0.4478
       },
       {
         "title": "Why functional drinks aren’t translating into sales - BeverageDaily.com",
@@ -6027,7 +5751,7 @@
           "Assess consumer relevance for our markets"
         ],
         "confidence": "medium",
-        "score": 0.4466
+        "score": 0.444
       },
       {
         "title": "Microsoft outage hits global food and drink - FoodNavigator.com",
@@ -6051,7 +5775,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.4063
+        "score": 0.4041
       },
       {
         "title": "Beyond refreshment: 5 trends reshaping soft drinks - BeverageDaily.com",
@@ -6075,7 +5799,7 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3914
+        "score": 0.3894
       },
       {
         "title": "Haus Cramer Gruppe: Einigung über Personalabbau in Warstein - about-drinks.com",
@@ -6099,85 +5823,104 @@
           "Align marketing messaging"
         ],
         "confidence": "medium",
-        "score": 0.3845
+        "score": 0.3826
+      },
+      {
+        "title": "Wettschulden sind Ehrenschulden: Gaffel gibt 333 Liter Kölsch aus - about-drinks.com",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUN5dDAzZE5tOFFXeUlpYjF3aTVIeVRXai12VkkyUFVOdUNGN2hTYUhEMXpwY0NjLTcxbWF5aDhLZWJHazVGNm5nRDB1Ung5c3lJV3J2ejlZQ3lPZFcxcUlOM1E3WnZoTmIwbWJFMS1sbU5XcnpvTG5Qb3pzVFlaT0hZbmI1cmVjeENvSkhBZ2Yzc2pJc28xeGJXUQ?oc=5",
+        "source": "About Drinks / Getränke News",
+        "published": "2026-11-09T08:00:00+00:00",
+        "country_region": "austria",
+        "category": "trend",
+        "entities": {
+          "companies": [],
+          "brands": [],
+          "ingredients": [],
+          "packaging": [],
+          "channels": []
+        },
+        "product_tags": [],
+        "summary": "Wettschulden sind Ehrenschulden: Gaffel gibt 333 Liter Kölsch aus about-drinks.com",
+        "why_it_matters": "Market trend indicates shifting consumer preferences. Consider portfolio alignment and marketing messaging.",
+        "sales_angles": [
+          "Include in next customer presentation",
+          "Align marketing messaging"
+        ],
+        "confidence": "medium",
+        "score": 0.3761
       }
     ]
   },
   "meta": {
     "sources_used": {
       "usa": [
-        "BeverageDaily: Trends",
-        "BeverageDaily: Sectors",
-        "BevNET",
-        "Beverage Digest",
-        "BeverageDaily: Launches",
         "FoodNavigator: Beverage",
-        "Just-Drinks"
+        "BeverageDaily: Trends",
+        "Just-Drinks",
+        "BeverageDaily: Launches",
+        "Beverage Digest",
+        "BeverageDaily: Sectors",
+        "FoodDive",
+        "BevNET"
       ],
       "germany": [
-        "EU Beverage Regulation",
-        "BeverageDaily: Trends",
-        "BeverageDaily: Sectors",
-        "Lebensmittel Zeitung",
-        "BeverageDaily: Launches",
+        "About Drinks / Getränke News",
         "FoodNavigator: Beverage",
+        "BeverageDaily: Trends",
         "Just-Drinks",
-        "About Drinks / Getränke News"
+        "BeverageDaily: Launches",
+        "Lebensmittel Zeitung",
+        "BeverageDaily: Sectors",
+        "EU Beverage Regulation"
       ],
       "france": [
-        "BeverageDaily: Trends",
-        "BeverageDaily: Sectors",
         "FoodNavigator: Beverage",
-        "BeverageDaily: Launches",
+        "BeverageDaily: Trends",
         "Just-Drinks",
+        "BeverageDaily: Launches",
+        "BeverageDaily: Sectors",
         "EU Beverage Regulation"
       ],
       "spain": [
-        "BeverageDaily: Trends",
-        "BeverageDaily: Sectors",
         "FoodNavigator: Beverage",
-        "BeverageDaily: Launches",
+        "BeverageDaily: Trends",
         "Just-Drinks",
+        "BeverageDaily: Launches",
+        "BeverageDaily: Sectors",
         "EU Beverage Regulation"
       ],
       "italy": [
-        "BeverageDaily: Trends",
-        "BeverageDaily: Sectors",
         "FoodNavigator: Beverage",
-        "BeverageDaily: Launches",
+        "BeverageDaily: Trends",
         "Just-Drinks",
+        "BeverageDaily: Launches",
+        "BeverageDaily: Sectors",
         "EU Beverage Regulation"
       ],
       "austria": [
-        "EU Beverage Regulation",
-        "BeverageDaily: Trends",
-        "BeverageDaily: Sectors",
+        "About Drinks / Getränke News",
         "FoodNavigator: Beverage",
-        "BeverageDaily: Launches",
+        "BeverageDaily: Trends",
         "Just-Drinks",
-        "About Drinks / Getränke News"
+        "BeverageDaily: Launches",
+        "BeverageDaily: Sectors",
+        "EU Beverage Regulation"
       ]
     },
     "errors": [
       {
-        "region": "usa",
-        "source": "FoodDive",
-        "error": "HTTPSConnectionPool(host='www.fooddive.com', port=443): Read timed out. (read timeout=12)",
-        "time": "2026-12-06T14:07:29.468980+00:00"
-      },
-      {
         "region": "global",
         "source": "Drinks Business",
         "error": "not well-formed (invalid token): line 17, column 14",
-        "time": "2026-12-06T14:07:29.468980+00:00"
+        "time": "2026-12-06T21:04:34.942783+00:00"
       }
     ],
     "counts": {
-      "usa": 50,
+      "usa": 48,
       "germany": 50,
-      "france": 30,
-      "spain": 30,
-      "italy": 30,
+      "france": 27,
+      "spain": 27,
+      "italy": 27,
       "austria": 50
     }
   }

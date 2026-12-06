@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-06T14:07:29.468980+00:00",
+  "generated_at": "2026-12-06T21:04:34.942783+00:00",
   "generated_date": "Sunday, 06 December 2026",
-  "briefing": "Sales intelligence tracked 240 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Seattle-Born Modern Soda Brand SOULOPOP Launches Direct-to-Consumer - BevNET.com.",
+  "briefing": "Sales intelligence tracked 229 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Cherry Berry Sparkling Protein Beverage — Beyond Immerse - BevNET.com.",
   "signals": {
-    "usa": "Functional trending. (50 items)",
+    "usa": "Functional trending. (48 items)",
     "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (30 items)",
-    "spain": "Functional trending. (30 items)",
-    "italy": "Functional trending. (30 items)",
+    "france": "Functional trending. (27 items)",
+    "spain": "Functional trending. (27 items)",
+    "italy": "Functional trending. (27 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 240,
+    "total_articles_analyzed": 229,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 128,
+      "trend": 113,
       "innovation": 49,
-      "functional": 37,
-      "launch": 34,
+      "functional": 39,
+      "launch": 36,
       "premium": 24,
+      "regulatory": 15,
       "rtd": 13,
-      "competitor": 12,
       "alcohol_free": 12,
       "hydration": 10,
-      "regulatory": 9
+      "competitor": 8
     }
   }
 }
