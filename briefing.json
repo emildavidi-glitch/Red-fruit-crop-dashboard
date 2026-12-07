@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-06T21:04:34.942783+00:00",
-  "generated_date": "Sunday, 06 December 2026",
-  "briefing": "Sales intelligence tracked 229 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Cherry Berry Sparkling Protein Beverage — Beyond Immerse - BevNET.com.",
+  "generated_at": "2026-12-07T16:35:20.127808+00:00",
+  "generated_date": "Monday, 07 December 2026",
+  "briefing": "Sales intelligence tracked 238 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Kraftvoll, cremig, elegant: Gold Ochsen Single Malt Whisky Edition III - about-drinks.com.",
   "signals": {
-    "usa": "Functional trending. (48 items)",
-    "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (27 items)",
-    "spain": "Functional trending. (27 items)",
-    "italy": "Functional trending. (27 items)",
-    "austria": "Functional trending. (50 items)"
+    "usa": "Functional trending. (50 items)",
+    "germany": "Premium trending. (50 items)",
+    "france": "Functional trending. (30 items)",
+    "spain": "Functional trending. (29 items)",
+    "italy": "Functional trending. (29 items)",
+    "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 229,
+    "total_articles_analyzed": 238,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 113,
-      "innovation": 49,
-      "functional": 39,
-      "launch": 36,
-      "premium": 24,
-      "regulatory": 15,
-      "rtd": 13,
-      "alcohol_free": 12,
-      "hydration": 10,
-      "competitor": 8
+      "trend": 131,
+      "innovation": 41,
+      "launch": 37,
+      "functional": 29,
+      "premium": 22,
+      "regulatory": 16,
+      "rtd": 12,
+      "alcohol_free": 10,
+      "hydration": 8,
+      "macro": 6
     }
   }
 }
