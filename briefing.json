@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T16:09:27.436339+00:00",
+  "generated_at": "2026-12-08T23:54:50.480334+00:00",
   "generated_date": "Tuesday, 08 December 2026",
-  "briefing": "Sales intelligence tracked 244 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Vinco Import bringt die alkoholfreien ISH-Cocktails nach Deutschland - about-drinks.com.",
+  "briefing": "Sales intelligence tracked 241 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Sunrise Blend — Smart Juice - BevNET.com.",
   "signals": {
-    "usa": "Rtd trending. (50 items)",
-    "germany": "Rtd trending. (50 items)",
-    "france": "Functional trending. (32 items)",
-    "spain": "Functional trending. (31 items)",
-    "italy": "Functional trending. (31 items)",
+    "usa": "Juice trending. (50 items)",
+    "germany": "Functional trending. (50 items)",
+    "france": "Functional trending. (31 items)",
+    "spain": "Functional trending. (30 items)",
+    "italy": "Functional trending. (30 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 244,
+    "total_articles_analyzed": 241,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 144,
+      "trend": 141,
       "innovation": 41,
       "launch": 30,
       "functional": 28,
-      "rtd": 20,
-      "premium": 17,
-      "hydration": 14,
-      "macro": 10,
+      "premium": 18,
+      "rtd": 13,
+      "alcohol_free": 12,
       "regulatory": 10,
-      "alcohol_free": 10
+      "hydration": 9,
+      "macro": 9
     }
   }
 }
