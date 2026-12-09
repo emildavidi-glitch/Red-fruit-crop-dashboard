@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T23:54:50.480334+00:00",
-  "generated_date": "Tuesday, 08 December 2026",
-  "briefing": "Sales intelligence tracked 241 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Sunrise Blend — Smart Juice - BevNET.com.",
+  "generated_at": "2026-12-09T18:38:12.670007+00:00",
+  "generated_date": "Wednesday, 09 December 2026",
+  "briefing": "Sales intelligence tracked 249 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Functional sodas outpace traditional brands for GLP-1 users - BeverageDaily.com.",
   "signals": {
-    "usa": "Juice trending. (50 items)",
+    "usa": "Hydration trending. (50 items)",
     "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (31 items)",
-    "spain": "Functional trending. (30 items)",
-    "italy": "Functional trending. (30 items)",
+    "france": "Functional trending. (33 items)",
+    "spain": "Functional trending. (33 items)",
+    "italy": "Functional trending. (33 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 241,
+    "total_articles_analyzed": 249,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 141,
-      "innovation": 41,
-      "launch": 30,
-      "functional": 28,
+      "trend": 145,
+      "innovation": 42,
+      "launch": 36,
+      "functional": 31,
       "premium": 18,
+      "carbonated": 15,
       "rtd": 13,
-      "alcohol_free": 12,
+      "alcohol_free": 11,
       "regulatory": 10,
-      "hydration": 9,
-      "macro": 9
+      "hydration": 9
     }
   }
 }
