@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-09T18:38:12.670007+00:00",
+  "generated_at": "2026-12-10T03:55:59.115453+00:00",
   "window_days": 28,
   "regions": {
     "usa": {
       "executive_summary": [
+        {
+          "headline": "STOLI Launches Halapeño Pepper Vodka in the U.S. for a Spicier Bloody Mary - BevNET.com",
+          "detail": "STOLI Launches Halapeño Pepper Vodka in the U.S. for a Spicier Bloody Mary BevNET.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnJ0cEZYcUtxb1hsOGVBUHdPeUU3R0hjWFAzN2FfZldQZlZKTUlhVnJUUDhGdHNjeUN4MUhqbG9BRkpkYmRxTWxacnl3MUVNTDVNbDBrQV9FaWRkUWZNVFh4TWNXR2lGYW9iYTM1SkR5ajB3eUg0WFlrb1lzS2FfN1NFcW1qN3d5eDJCYzhDU2RacjJURExNdzluZGUtR1BnOWU1TVpoak9JbmVXOHc?oc=5"
+          ],
+          "confidence": "high"
+        },
         {
           "headline": "Graasi Organic Barley Water Named Best Barley Water Brand in USA at LUXlife Food and Drink Awards - BevNET.com",
           "detail": "Graasi Organic Barley Water Named Best Barley Water Brand in USA at LUXlife Food and Drink Awards BevNET.com",
@@ -13,39 +21,55 @@
           "confidence": "high"
         },
         {
+          "headline": "ZenHalal Launches First ISA Halal-Certified Collagen Protein with Vitamin C and Probiotics - BevNET.com",
+          "detail": "ZenHalal Launches First ISA Halal-Certified Collagen Protein with Vitamin C and Probiotics BevNET.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0dGT2tqOVk5SDZhOUYwQ3FOYVJIclNJOUxPVThjdmZwTUxmZ2xtX1pwMm16a29paU5URlVjR0FzWDdxT0d5MzZyN2REcmxVT0YtTlEtNzFMM3lEQTdiWHladEdXSTZIdjM2WnNfQU9EaUF2N3pUWXExTE5mNmRxUllCOGxHN3NQMTUxWDRuNXRUNXIxZ2FtUExOaXNDczRleHl6SDVWQTNWdWswcXc4NUlKSmc2WUtoTjA1cGRIU2t2VTVp?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Moovn Launches Protein and Electrolyte Drink Mix Variety Pack - BevNET.com",
+          "detail": "Moovn Launches Protein and Electrolyte Drink Mix Variety Pack BevNET.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmdmbG9wTm9DZEN4Y0o0dmFNNUlNdTA0TWRsZHhacWhwdnRsa3FwUnRBNzBHVGdJV0QzNC1STUxyYTJaek54TVp5bDYxVG1QTWoyb1JtNUxURlVYdGp6emRMaTk2a3VrTGJPdVdNVFB5Y0E3UVNKaGJPUmgtdVNVelRHMmR5dVFNYTVKcmVocVF0MjgyTF9tNzF5NllPdm8?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "Liquid IV enters preworkout powders",
           "detail": "The Unilever-owned hydration brand is launching a new fitness supplement that gives consumers a less “extreme” alternative to what’s dominated the category, its chief marketing officer said.",
           "evidence_urls": [
             "https://www.fooddive.com/news/liquid-iv-fitness-preworkout-supplement/876793/"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "detail": "Christmas beverage launches: Dessert flavours and festive twists BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Bottle Nexus Launches MCP Integration for Spirits Checkout and Reports 251% YoY Sales Growth - BevNET.com",
-          "detail": "Bottle Nexus Launches MCP Integration for Spirits Checkout and Reports 251% YoY Sales Growth BevNET.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFdQRF9qLWcxQzRIYllneDR6OFlSZ3dLb3lPdlQ3LUMzNE5SclZFV18zVmFHWndCUTNadG85MzU3cDVJTDRwTTV5ejg1WTl2U0NlLVJ5OXpYWkRlN0tVLVhZTTdrUWZ4V3BubC1ROGxHOGNBNUsyNnBBaTU1dXE2aXNfM21SNU9SVGhkdEdSOUFoSTFGNUVNZ3lCZXN6UUxHN2dReDFhV3pzWjh0TVo2QkV0V3JteEd0NmVYWWhfby1zMzhuZjN6d1o0dUxNZEVPUnB4ZkZR?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Su Casa Mezcal and sipMARGS Founders Launch GTG, AI-Powered Sales Agent Built to Unlock Revenue Growth for CPG Brands - BevNET.com",
-          "detail": "Su Casa Mezcal and sipMARGS Founders Launch GTG, AI-Powered Sales Agent Built to Unlock Revenue Growth for CPG Brands BevNET.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVExjc2VERk5KRnFTZ3pHU2FoTWV0Mkxmbk1TNnlfMGNhT0NGMFp2MDlrNC1XN2ZlOWRBcEFlZlViRnVtWk00cGpIaTgwZnpycnVWWVlnUGlvR0NtX3FUS1p6Zy1IblpwUllrNG9HMzBaamc1czdNSGRBdTI4ckFtX09TUlJPRTBhYzdDOUFVeHg4cWFXMEtNT3JPVXRtaExESkVZUVVxSWF0TUJfc3B4bFoydlJVdWE3SWp3UjFvSlEzWjlGWURkclBNQkZ3ZjVHSTU1RTFxS0tsMTB6SVExbnNYYkFYSlE?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "STOLI Launches Halapeño Pepper Vodka in the U.S. for a Spicier Bloody Mary - BevNET.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnJ0cEZYcUtxb1hsOGVBUHdPeUU3R0hjWFAzN2FfZldQZlZKTUlhVnJUUDhGdHNjeUN4MUhqbG9BRkpkYmRxTWxacnl3MUVNTDVNbDBrQV9FaWRkUWZNVFh4TWNXR2lGYW9iYTM1SkR5ajB3eUg0WFlrb1lzS2FfN1NFcW1qN3d5eDJCYzhDU2RacjJURExNdzluZGUtR1BnOWU1TVpoak9JbmVXOHc?oc=5",
+          "date": "2026-12-09T19:38:33+00:00"
+        },
+        {
+          "title": "ZenHalal Launches First ISA Halal-Certified Collagen Protein with Vitamin C and Probiotics - BevNET.com",
+          "company": "Unknown",
+          "product": "protein, functional",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0dGT2tqOVk5SDZhOUYwQ3FOYVJIclNJOUxPVThjdmZwTUxmZ2xtX1pwMm16a29paU5URlVjR0FzWDdxT0d5MzZyN2REcmxVT0YtTlEtNzFMM3lEQTdiWHladEdXSTZIdjM2WnNfQU9EaUF2N3pUWXExTE5mNmRxUllCOGxHN3NQMTUxWDRuNXRUNXIxZ2FtUExOaXNDczRleHl6SDVWQTNWdWswcXc4NUlKSmc2WUtoTjA1cGRIU2t2VTVp?oc=5",
+          "date": "2026-12-10T01:01:26+00:00"
+        },
+        {
+          "title": "Moovn Launches Protein and Electrolyte Drink Mix Variety Pack - BevNET.com",
+          "company": "Unknown",
+          "product": "hydration",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmdmbG9wTm9DZEN4Y0o0dmFNNUlNdTA0TWRsZHhacWhwdnRsa3FwUnRBNzBHVGdJV0QzNC1STUxyYTJaek54TVp5bDYxVG1QTWoyb1JtNUxURlVYdGp6emRMaTk2a3VrTGJPdVdNVFB5Y0E3UVNKaGJPUmgtdVNVelRHMmR5dVFNYTVKcmVocVF0MjgyTF9tNzF5NllPdm8?oc=5",
+          "date": "2026-12-09T19:44:22+00:00"
+        },
         {
           "title": "Liquid IV enters preworkout powders",
           "company": "Unknown",
@@ -61,30 +85,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
           "date": "2026-12-09T08:23:09+00:00"
-        },
-        {
-          "title": "Bottle Nexus Launches MCP Integration for Spirits Checkout and Reports 251% YoY Sales Growth - BevNET.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFdQRF9qLWcxQzRIYllneDR6OFlSZ3dLb3lPdlQ3LUMzNE5SclZFV18zVmFHWndCUTNadG85MzU3cDVJTDRwTTV5ejg1WTl2U0NlLVJ5OXpYWkRlN0tVLVhZTTdrUWZ4V3BubC1ROGxHOGNBNUsyNnBBaTU1dXE2aXNfM21SNU9SVGhkdEdSOUFoSTFGNUVNZ3lCZXN6UUxHN2dReDFhV3pzWjh0TVo2QkV0V3JteEd0NmVYWWhfby1zMzhuZjN6d1o0dUxNZEVPUnB4ZkZR?oc=5",
-          "date": "2026-12-09T00:47:53+00:00"
-        },
-        {
-          "title": "Su Casa Mezcal and sipMARGS Founders Launch GTG, AI-Powered Sales Agent Built to Unlock Revenue Growth for CPG Brands - BevNET.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVExjc2VERk5KRnFTZ3pHU2FoTWV0Mkxmbk1TNnlfMGNhT0NGMFp2MDlrNC1XN2ZlOWRBcEFlZlViRnVtWk00cGpIaTgwZnpycnVWWVlnUGlvR0NtX3FUS1p6Zy1IblpwUllrNG9HMzBaamc1czdNSGRBdTI4ckFtX09TUlJPRTBhYzdDOUFVeHg4cWFXMEtNT3JPVXRtaExESkVZUVVxSWF0TUJfc3B4bFoydlJVdWE3SWp3UjFvSlEzWjlGWURkclBNQkZ3ZjVHSTU1RTFxS0tsMTB6SVExbnNYYkFYSlE?oc=5",
-          "date": "2026-12-09T00:44:47+00:00"
-        },
-        {
-          "title": "Born on the Dance Floor, Made for Your Party: Disco Fizz Launches at Select Whole Foods Market Stores Across New York State - BevNET.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDlmTnlhbzBQOTlQV1NOaHU0d19WLTFsOE5QcTNaM0QxcFdpWTVQbHBmbWtjSm9xNDlqQzNhekRBeGZ4b1RvZkEyY29QRHE2Nnh5SlIzWDlzWkVXQVVxc2tWYkZ6aUdZSlctRUktVGN3TEpOTUxnUTF5eEw2UG14WUJrOEE2ZlpveEtyd2VGQlJJcklkbllqVVdBc3pYYmNkS2djUi1KZ2JoZ1F6bEw1TW9fMkQ1YTZVUEVnNUtUV3A1dzhvY29WenVKT0kzZlFaN01EbVJQd09FVUhHYW5kZ3Zzb3Q1SjVKVFRIMjBwZw?oc=5",
-          "date": "2026-12-08T19:16:03+00:00"
         }
       ],
       "competitor_moves": [
@@ -150,29 +150,29 @@
           "confidence": "high"
         },
         {
-          "signal": "Premium trending in United States",
-          "explanation": "4 articles mention premium in the last 28 days",
+          "signal": "Functional trending in United States",
+          "explanation": "4 articles mention functional in the last 28 days",
           "support_count": 4,
           "top_keywords": [
-            "premium"
+            "functional"
           ],
           "confidence": "medium"
         },
         {
           "signal": "Alcohol Free trending in United States",
-          "explanation": "3 articles mention alcohol free in the last 28 days",
-          "support_count": 3,
+          "explanation": "4 articles mention alcohol free in the last 28 days",
+          "support_count": 4,
           "top_keywords": [
             "alcohol_free"
           ],
           "confidence": "medium"
         },
         {
-          "signal": "Functional trending in United States",
-          "explanation": "3 articles mention functional in the last 28 days",
-          "support_count": 3,
+          "signal": "Rtd trending in United States",
+          "explanation": "4 articles mention rtd in the last 28 days",
+          "support_count": 4,
           "top_keywords": [
-            "functional"
+            "rtd"
           ],
           "confidence": "medium"
         }
@@ -182,9 +182,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in United States — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://www.fooddive.com/news/liquid-iv-fitness-preworkout-supplement/876793/",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFdQRF9qLWcxQzRIYllneDR6OFlSZ3dLb3lPdlQ3LUMzNE5SclZFV18zVmFHWndCUTNadG85MzU3cDVJTDRwTTV5ejg1WTl2U0NlLVJ5OXpYWkRlN0tVLVhZTTdrUWZ4V3BubC1ROGxHOGNBNUsyNnBBaTU1dXE2aXNfM21SNU9SVGhkdEdSOUFoSTFGNUVNZ3lCZXN6UUxHN2dReDFhV3pzWjh0TVo2QkV0V3JteEd0NmVYWWhfby1zMzhuZjN6d1o0dUxNZEVPUnB4ZkZR?oc=5"
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnJ0cEZYcUtxb1hsOGVBUHdPeUU3R0hjWFAzN2FfZldQZlZKTUlhVnJUUDhGdHNjeUN4MUhqbG9BRkpkYmRxTWxacnl3MUVNTDVNbDBrQV9FaWRkUWZNVFh4TWNXR2lGYW9iYTM1SkR5ajB3eUg0WFlrb1lzS2FfN1NFcW1qN3d5eDJCYzhDU2RacjJURExNdzluZGUtR1BnOWU1TVpoak9JbmVXOHc?oc=5",
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0dGT2tqOVk5SDZhOUYwQ3FOYVJIclNJOUxPVThjdmZwTUxmZ2xtX1pwMm16a29paU5URlVjR0FzWDdxT0d5MzZyN2REcmxVT0YtTlEtNzFMM3lEQTdiWHladEdXSTZIdjM2WnNfQU9EaUF2N3pUWXExTE5mNmRxUllCOGxHN3NQMTUxWDRuNXRUNXIxZ2FtUExOaXNDczRleHl6SDVWQTNWdWswcXc4NUlKSmc2WUtoTjA1cGRIU2t2VTVp?oc=5",
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmdmbG9wTm9DZEN4Y0o0dmFNNUlNdTA0TWRsZHhacWhwdnRsa3FwUnRBNzBHVGdJV0QzNC1STUxyYTJaek54TVp5bDYxVG1QTWoyb1JtNUxURlVYdGp6emRMaTk2a3VrTGJPdVdNVFB5Y0E3UVNKaGJPUmgtdVNVelRHMmR5dVFNYTVKcmVocVF0MjgyTF9tNzF5NllPdm8?oc=5"
           ]
         },
         {
@@ -199,9 +199,9 @@
           "customer_type": "distributor",
           "pitch": "Functional beverage demand rising in United States — expand functional SKU range in next order",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0dGT2tqOVk5SDZhOUYwQ3FOYVJIclNJOUxPVThjdmZwTUxmZ2xtX1pwMm16a29paU5URlVjR0FzWDdxT0d5MzZyN2REcmxVT0YtTlEtNzFMM3lEQTdiWHladEdXSTZIdjM2WnNfQU9EaUF2N3pUWXExTE5mNmRxUllCOGxHN3NQMTUxWDRuNXRUNXIxZ2FtUExOaXNDczRleHl6SDVWQTNWdWswcXc4NUlKSmc2WUtoTjA1cGRIU2t2VTVp?oc=5",
             "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTZXVXQ4ellhNmdjT1FEWkVuaHZ3ME9neUxvREpfb2hwMGc5Ym5ReXdrbE52STJhcTBETmJSYUMwdEx2ZFZ2ZmxRMlpndEdzWTRtdnhzSmNXRHloNF9wNVVOTkgzV3h1Nk1DNV9SUmsxV0ZXcnkta0VFeUJ1QnlZT1JPQ0ZiajZl?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
           ]
         }
       ],
@@ -211,9 +211,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://www.fooddive.com/news/liquid-iv-fitness-preworkout-supplement/876793/",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFdQRF9qLWcxQzRIYllneDR6OFlSZ3dLb3lPdlQ3LUMzNE5SclZFV18zVmFHWndCUTNadG85MzU3cDVJTDRwTTV5ejg1WTl2U0NlLVJ5OXpYWkRlN0tVLVhZTTdrUWZ4V3BubC1ROGxHOGNBNUsyNnBBaTU1dXE2aXNfM21SNU9SVGhkdEdSOUFoSTFGNUVNZ3lCZXN6UUxHN2dReDFhV3pzWjh0TVo2QkV0V3JteEd0NmVYWWhfby1zMzhuZjN6d1o0dUxNZEVPUnB4ZkZR?oc=5"
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnJ0cEZYcUtxb1hsOGVBUHdPeUU3R0hjWFAzN2FfZldQZlZKTUlhVnJUUDhGdHNjeUN4MUhqbG9BRkpkYmRxTWxacnl3MUVNTDVNbDBrQV9FaWRkUWZNVFh4TWNXR2lGYW9iYTM1SkR5ajB3eUg0WFlrb1lzS2FfN1NFcW1qN3d5eDJCYzhDU2RacjJURExNdzluZGUtR1BnOWU1TVpoak9JbmVXOHc?oc=5",
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0dGT2tqOVk5SDZhOUYwQ3FOYVJIclNJOUxPVThjdmZwTUxmZ2xtX1pwMm16a29paU5URlVjR0FzWDdxT0d5MzZyN2REcmxVT0YtTlEtNzFMM3lEQTdiWHladEdXSTZIdjM2WnNfQU9EaUF2N3pUWXExTE5mNmRxUllCOGxHN3NQMTUxWDRuNXRUNXIxZ2FtUExOaXNDczRleHl6SDVWQTNWdWswcXc4NUlKSmc2WUtoTjA1cGRIU2t2VTVp?oc=5",
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmdmbG9wTm9DZEN4Y0o0dmFNNUlNdTA0TWRsZHhacWhwdnRsa3FwUnRBNzBHVGdJV0QzNC1STUxyYTJaek54TVp5bDYxVG1QTWoyb1JtNUxURlVYdGp6emRMaTk2a3VrTGJPdVdNVFB5Y0E3UVNKaGJPUmgtdVNVelRHMmR5dVFNYTVKcmVocVF0MjgyTF9tNzF5NllPdm8?oc=5"
           ]
         },
         {
@@ -230,18 +230,18 @@
     "germany": {
       "executive_summary": [
         {
-          "headline": "German brewer TCB-Gruppe buys Wolters beer brand - Just Drinks",
-          "detail": "German brewer TCB-Gruppe buys Wolters beer brand Just Drinks",
+          "headline": "Weltpremiere in Deutschland: Somersby launcht Hard Ice Tea - about-drinks.com",
+          "detail": "Weltpremiere in Deutschland: Somersby launcht Hard Ice Tea about-drinks.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWVxWTZNLUFXdTNSaDM2N3NRekZ0NUlZZ0xJd0ExM2JhWDBtaFVCMENpcTUwUHlIQXdjMTNzZHQ3NTUzbWIwZTFiRm9FZUFXRXNpTFFBVHBxTUNReEx1dEljRE41TU5OUXpVWGZwbTY2RmIwQnZjakQ3YkQ0QmN0R05jMVQ0ZjR2ZUE?oc=5"
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjRpWXgzWHUyVk8xbW52X1BITnBMcFVibTRfZFNNaS13NkFSNVhsLTdvX19kZ2QyN0pkaVozQmt2M3psWkpHSFlBWlVmVzhqdXZFNkxrd2tpb1A4eE5NTHpadEtGbkx2ZzJtRHYtRGVtd1JzY25CQ3c5THVKRHZyWUF0QlM1NXRCRUU4SzQ2alI?oc=5"
           ],
           "confidence": "high"
         },
         {
-          "headline": "Vinco Import bringt die alkoholfreien ISH-Cocktails nach Deutschland - about-drinks.com",
-          "detail": "Vinco Import bringt die alkoholfreien ISH-Cocktails nach Deutschland about-drinks.com",
+          "headline": "German brewer TCB-Gruppe buys Wolters beer brand - Just Drinks",
+          "detail": "German brewer TCB-Gruppe buys Wolters beer brand Just Drinks",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbld3Z0lweDBINHczcmp5cEtpZEJwZGdEdHd6czl1MFg1OVI0d3J6cEx6LUpRZmF0WHZFTjBmVlA5RjBwV3ppZjVtOVc4S0xERE5Rd3FqTmR5X3N6NDZHWlptNjl0dEQ5VURtOUZSejBwS2lfYk1uNlJsZjZlbFY3NTlCbnRUUDc0N1ZZZzlmdUhzcjh1d21lZ19rdmtRUjQ?oc=5"
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWVxWTZNLUFXdTNSaDM2N3NRekZ0NUlZZ0xJd0ExM2JhWDBtaFVCMENpcTUwUHlIQXdjMTNzZHQ3NTUzbWIwZTFiRm9FZUFXRXNpTFFBVHBxTUNReEx1dEljRE41TU5OUXpVWGZwbTY2RmIwQnZjakQ3YkQ0QmN0R05jMVQ0ZjR2ZUE?oc=5"
           ],
           "confidence": "high"
         },
@@ -272,6 +272,14 @@
       ],
       "key_launches": [
         {
+          "title": "Weltpremiere in Deutschland: Somersby launcht Hard Ice Tea - about-drinks.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjRpWXgzWHUyVk8xbW52X1BITnBMcFVibTRfZFNNaS13NkFSNVhsLTdvX19kZ2QyN0pkaVozQmt2M3psWkpHSFlBWlVmVzhqdXZFNkxrd2tpb1A4eE5NTHpadEtGbkx2ZzJtRHYtRGVtd1JzY25CQ3c5THVKRHZyWUF0QlM1NXRCRUU4SzQ2alI?oc=5",
+          "date": "2026-12-08T11:00:39+00:00"
+        },
+        {
           "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
           "company": "Unknown",
           "product": "beverage",
@@ -294,14 +302,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
           "date": "2026-11-27T08:00:00+00:00"
-        },
-        {
-          "title": "fesslermill1396 launcht Jubiläums-Edition No. 3 aus Ex Bordeaux Grand Cru Fass - about-drinks.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pCeHBvR0lWMS1ncnB6d0VSSm8wN1BWRWlLQzRITWJIOE1XcXhweDkwcnlIQU1wUVZMdlI2ZWtTckx5a252Y2lady1vZ2JNdnB4LVotdzhreGE5b3I0RHhjNXpjQUFHTDdjeUFTNE1FNnFha1hBc2tndS1LOGNHQnhDaC04MGlHN2VtUC1vcmNsZndDUUVVeFdjWjk5SWVxUjVPbl9GTkg1QlZM?oc=5",
-          "date": "2026-11-20T08:00:00+00:00"
         },
         {
           "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
@@ -389,9 +389,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in Germany — ask about shelf space for new formats",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjRpWXgzWHUyVk8xbW52X1BITnBMcFVibTRfZFNNaS13NkFSNVhsLTdvX19kZ2QyN0pkaVozQmt2M3psWkpHSFlBWlVmVzhqdXZFNkxrd2tpb1A4eE5NTHpadEtGbkx2ZzJtRHYtRGVtd1JzY25CQ3c5THVKRHZyWUF0QlM1NXRCRUU4SzQ2alI?oc=5",
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
           ]
         },
         {
@@ -419,9 +419,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjRpWXgzWHUyVk8xbW52X1BITnBMcFVibTRfZFNNaS13NkFSNVhsLTdvX19kZ2QyN0pkaVozQmt2M3psWkpHSFlBWlVmVzhqdXZFNkxrd2tpb1A4eE5NTHpadEtGbkx2ZzJtRHYtRGVtd1JzY25CQ3c5THVKRHZyWUF0QlM1NXRCRUU4SzQ2alI?oc=5",
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
           ]
         },
         {
@@ -1078,20 +1078,20 @@
           "date": "2026-11-27T08:00:00+00:00"
         },
         {
-          "title": "fesslermill1396 launcht Jubiläums-Edition No. 3 aus Ex Bordeaux Grand Cru Fass - about-drinks.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pCeHBvR0lWMS1ncnB6d0VSSm8wN1BWRWlLQzRITWJIOE1XcXhweDkwcnlIQU1wUVZMdlI2ZWtTckx5a252Y2lady1vZ2JNdnB4LVotdzhreGE5b3I0RHhjNXpjQUFHTDdjeUFTNE1FNnFha1hBc2tndS1LOGNHQnhDaC04MGlHN2VtUC1vcmNsZndDUUVVeFdjWjk5SWVxUjVPbl9GTkg1QlZM?oc=5",
-          "date": "2026-11-20T08:00:00+00:00"
-        },
-        {
           "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more... - BeverageDaily.com",
           "company": "Unknown",
           "product": "beverage",
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW9pQkdneEZhVEhlRmxXWkY0THgwV2NydHlHdDBwYktTRmtiSWpsT1lnQTAzYV82MXR4bzYyNlN5eHlBdXlpYVhCWm1tZXdBaTRpc1FfbV91NDhvOW5ZVlVGZkZITzJ1LTBjREVxcUhNNER4TzR5ekV6UjFrb0RCM1BLZ1gyM1VMcExmQkw3SGJfT2VLVjI3bS16bFoyLW1oRGdwWQ?oc=5",
           "date": "2026-11-20T08:00:00+00:00"
+        },
+        {
+          "title": "New beverage launches: Poppi, Celsius and more… - BeverageDaily.com",
+          "company": "Celsius",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbDJfQTI4c2RDb1dFOHVMQUNsUElNU2VUcUFHRElBQUxSYmdqZkFrOVBxRmFVNE9pc2VJMngyN0xBUWppaTBOMnNXR1ZaS19Fd1FtS2QwWjh5ZjNsRkVmSWlXX0R5c2Z5RXhvU25pQmtfZmlfbVl1MkwtbDM2OGp6WWFJQ19NLVFmUTBocWpsWExoZVF1dVZDSjRfbGlpSENKdGdQY1pVWQ?oc=5",
+          "date": "2026-11-13T08:00:00+00:00"
         }
       ],
       "competitor_moves": [],
