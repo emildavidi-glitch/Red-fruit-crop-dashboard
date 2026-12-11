@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-10T20:30:32.378864+00:00",
-  "generated_date": "Thursday, 10 December 2026",
-  "briefing": "Sales intelligence tracked 252 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Putin ‘says Trump asked Russia not to seize Coca-Cola HBC unit’ - Just Drinks.",
+  "generated_at": "2026-12-11T06:23:07.371193+00:00",
+  "generated_date": "Friday, 11 December 2026",
+  "briefing": "Sales intelligence tracked 234 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: McPrice Myers Wines Names Billy Grant Chief Commercial Officer - BevNET.com.",
   "signals": {
     "usa": "Functional trending. (50 items)",
     "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (34 items)",
-    "spain": "Functional trending. (34 items)",
-    "italy": "Functional trending. (34 items)",
+    "france": "Functional trending. (28 items)",
+    "spain": "Functional trending. (28 items)",
+    "italy": "Functional trending. (28 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 252,
+    "total_articles_analyzed": 234,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 154,
-      "innovation": 35,
-      "launch": 32,
-      "functional": 30,
-      "premium": 14,
+      "trend": 145,
+      "innovation": 31,
+      "functional": 29,
+      "launch": 26,
       "rtd": 13,
-      "carbonated": 11,
+      "supply_chain": 11,
       "regulatory": 10,
-      "supply_chain": 10,
-      "alcohol_free": 10
+      "hydration": 9,
+      "premium": 9,
+      "carbonated": 8
     }
   }
 }
