@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-12T06:20:33.881334+00:00",
+  "generated_at": "2026-12-12T20:21:00.530716+00:00",
   "generated_date": "Saturday, 12 December 2026",
-  "briefing": "Sales intelligence tracked 256 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: New Beverages: Spindrift Finds ‘Lift,’ C4 Goes “Loco,’ Starbucks Is Creamer-Crazy - BevNET.com.",
+  "briefing": "Sales intelligence tracked 230 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Harboes Bryggeri issues profit warning on higher costs - Just Drinks.",
   "signals": {
-    "usa": "Functional trending. (50 items)",
-    "germany": "Rtd trending. (50 items)",
-    "france": "Functional trending. (35 items)",
-    "spain": "Functional trending. (35 items)",
-    "italy": "Functional trending. (36 items)",
-    "austria": "Rtd trending. (50 items)"
+    "usa": "Functional trending. (39 items)",
+    "germany": "Functional trending. (50 items)",
+    "france": "Functional trending. (30 items)",
+    "spain": "Functional trending. (30 items)",
+    "italy": "Functional trending. (31 items)",
+    "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 256,
+    "total_articles_analyzed": 230,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 152,
-      "innovation": 32,
-      "launch": 31,
-      "functional": 25,
-      "regulatory": 14,
-      "rtd": 13,
+      "trend": 136,
+      "innovation": 36,
+      "functional": 32,
+      "launch": 22,
+      "supply_chain": 12,
+      "rtd": 12,
+      "premium": 12,
       "carbonated": 11,
-      "alcohol_free": 11,
-      "supply_chain": 10,
-      "premium": 10
+      "alcohol_free": 10,
+      "regulatory": 9
     }
   }
 }
