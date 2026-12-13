@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-12T20:21:00.530716+00:00",
-  "generated_date": "Saturday, 12 December 2026",
-  "briefing": "Sales intelligence tracked 230 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; functional beverages gaining momentum. Latest: Harboes Bryggeri issues profit warning on higher costs - Just Drinks.",
+  "generated_at": "2026-12-13T05:01:39.138010+00:00",
+  "generated_date": "Sunday, 13 December 2026",
+  "briefing": "Sales intelligence tracked 188 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: Costco tariff refunds hit $489M as retailer cuts Kirkland Signature prices - FoodNavigator.com.",
   "signals": {
-    "usa": "Functional trending. (39 items)",
-    "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (30 items)",
-    "spain": "Functional trending. (30 items)",
-    "italy": "Functional trending. (31 items)",
-    "austria": "Functional trending. (50 items)"
+    "usa": "Functional trending. (28 items)",
+    "germany": "Premium trending. (48 items)",
+    "france": "Premium trending. (22 items)",
+    "spain": "Premium trending. (22 items)",
+    "italy": "Premium trending. (22 items)",
+    "austria": "Premium trending. (46 items)"
   },
   "meta": {
-    "total_articles_analyzed": 230,
+    "total_articles_analyzed": 188,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 136,
-      "innovation": 36,
-      "functional": 32,
-      "launch": 22,
+      "trend": 115,
+      "launch": 21,
+      "regulatory": 14,
+      "pricing": 13,
       "supply_chain": 12,
-      "rtd": 12,
       "premium": 12,
-      "carbonated": 11,
-      "alcohol_free": 10,
-      "regulatory": 9
+      "macro": 6,
+      "rtd": 6,
+      "alcohol_free": 6,
+      "energy": 5
     }
   }
 }

@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-12T20:21:00.530716+00:00",
+  "generated_at": "2026-12-13T05:01:39.138010+00:00",
   "regions": {
     "usa": {
       "status": "ok",
-      "items": 39,
-      "sources_ok": 12,
-      "sources_failed": 3,
+      "items": 28,
+      "sources_ok": 9,
+      "sources_failed": 6,
       "last_item_date": "2026-12-11T10:57:00-05:00",
       "notes": []
     },
     "germany": {
       "status": "ok",
-      "items": 50,
-      "sources_ok": 12,
-      "sources_failed": 3,
-      "last_item_date": "2026-12-11T13:36:52+00:00",
+      "items": 48,
+      "sources_ok": 9,
+      "sources_failed": 6,
+      "last_item_date": "2026-12-11T14:20:53+00:00",
       "notes": []
     },
     "france": {
       "status": "ok",
-      "items": 30,
-      "sources_ok": 12,
-      "sources_failed": 3,
-      "last_item_date": "2026-12-11T13:36:52+00:00",
+      "items": 22,
+      "sources_ok": 9,
+      "sources_failed": 6,
+      "last_item_date": "2026-12-11T14:20:53+00:00",
       "notes": []
     },
     "spain": {
       "status": "ok",
-      "items": 30,
-      "sources_ok": 12,
-      "sources_failed": 3,
-      "last_item_date": "2026-12-11T13:36:52+00:00",
+      "items": 22,
+      "sources_ok": 9,
+      "sources_failed": 6,
+      "last_item_date": "2026-12-11T14:20:53+00:00",
       "notes": []
     },
     "italy": {
       "status": "ok",
-      "items": 31,
-      "sources_ok": 12,
-      "sources_failed": 3,
-      "last_item_date": "2026-12-11T13:36:52+00:00",
+      "items": 22,
+      "sources_ok": 9,
+      "sources_failed": 6,
+      "last_item_date": "2026-12-11T14:20:53+00:00",
       "notes": []
     },
     "austria": {
       "status": "ok",
-      "items": 50,
-      "sources_ok": 12,
-      "sources_failed": 3,
-      "last_item_date": "2026-12-11T13:36:52+00:00",
+      "items": 46,
+      "sources_ok": 9,
+      "sources_failed": 6,
+      "last_item_date": "2026-12-11T14:20:53+00:00",
       "notes": []
     }
   },
   "global": {
-    "total_items": 230,
-    "total_sources_ok": 12,
-    "total_sources_failed": 3
+    "total_items": 188,
+    "total_sources_ok": 9,
+    "total_sources_failed": 6
   }
 }
