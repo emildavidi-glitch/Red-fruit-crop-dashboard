@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T19:40:37.132887+00:00",
+  "generated_at": "2026-12-14T04:07:20.195061+00:00",
   "regions": {
     "usa": {
       "status": "ok",
-      "items": 48,
+      "items": 47,
       "sources_ok": 14,
       "sources_failed": 1,
-      "last_item_date": "2026-12-12T22:59:25+00:00",
+      "last_item_date": "2026-12-13T18:18:22+00:00",
       "notes": []
     },
     "germany": {
@@ -19,7 +19,7 @@
     },
     "france": {
       "status": "ok",
-      "items": 32,
+      "items": 31,
       "sources_ok": 14,
       "sources_failed": 1,
       "last_item_date": "2026-12-11T14:20:53+00:00",
@@ -27,7 +27,7 @@
     },
     "spain": {
       "status": "ok",
-      "items": 32,
+      "items": 31,
       "sources_ok": 14,
       "sources_failed": 1,
       "last_item_date": "2026-12-11T14:20:53+00:00",
@@ -35,7 +35,7 @@
     },
     "italy": {
       "status": "ok",
-      "items": 32,
+      "items": 31,
       "sources_ok": 14,
       "sources_failed": 1,
       "last_item_date": "2026-12-11T14:20:53+00:00",
@@ -43,7 +43,7 @@
     },
     "austria": {
       "status": "ok",
-      "items": 50,
+      "items": 49,
       "sources_ok": 14,
       "sources_failed": 1,
       "last_item_date": "2026-12-11T14:20:53+00:00",
@@ -51,7 +51,7 @@
     }
   },
   "global": {
-    "total_items": 244,
+    "total_items": 239,
     "total_sources_ok": 14,
     "total_sources_failed": 1
   }
