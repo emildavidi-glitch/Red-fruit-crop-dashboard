@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T15:44:49.529352+00:00",
+  "generated_at": "2026-12-16T21:30:22.934549+00:00",
   "generated_date": "Wednesday, 16 December 2026",
-  "briefing": "Sales intelligence tracked 242 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; competitor trending. Latest: Getränkefachgroßhandel: Team Beverage stockt den Vorstand auf - Lebensmittel Zeitung.",
+  "briefing": "Sales intelligence tracked 247 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: The drinks M&A deals that told the story of 2026 - Just Drinks.",
   "signals": {
-    "usa": "Hydration trending. (47 items)",
+    "usa": "Carbonated trending. (50 items)",
     "germany": "Premium trending. (50 items)",
     "france": "Functional trending. (31 items)",
     "spain": "Functional trending. (31 items)",
-    "italy": "Functional trending. (33 items)",
+    "italy": "Alcohol Free trending. (35 items)",
     "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 242,
+    "total_articles_analyzed": 247,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 136,
-      "innovation": 30,
-      "competitor": 19,
-      "launch": 17,
-      "functional": 15,
+      "trend": 144,
+      "launch": 25,
+      "innovation": 22,
       "regulatory": 14,
-      "premium": 14,
+      "competitor": 14,
+      "functional": 14,
       "supply_chain": 12,
-      "pricing": 8,
-      "hydration": 8
+      "carbonated": 10,
+      "premium": 10,
+      "alcohol_free": 9
     }
   }
 }
