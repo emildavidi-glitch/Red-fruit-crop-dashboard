@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-15T10:32:47.656957+00:00",
-  "generated_date": "Tuesday, 15 December 2026",
-  "briefing": "Sales intelligence tracked 243 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: GINIUS: Vom Rezeptbuch des Urgroßvaters zum Gin aus den Dolomiten - about-drinks.com.",
+  "generated_at": "2026-12-16T00:52:50.942361+00:00",
+  "generated_date": "Wednesday, 16 December 2026",
+  "briefing": "Sales intelligence tracked 233 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Exquisiter Genuss: Wenn Herkunft, Handwerk und Charakter den Unterschied machen - about-drinks.com.",
   "signals": {
-    "usa": "Functional trending. (50 items)",
-    "germany": "Rtd trending. (50 items)",
-    "france": "Functional trending. (31 items)",
-    "spain": "Functional trending. (31 items)",
-    "italy": "Functional trending. (31 items)",
-    "austria": "Rtd trending. (50 items)"
+    "usa": "Functional trending. (46 items)",
+    "germany": "Premium trending. (50 items)",
+    "france": "Functional trending. (29 items)",
+    "spain": "Functional trending. (29 items)",
+    "italy": "Functional trending. (29 items)",
+    "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 243,
+    "total_articles_analyzed": 233,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 142,
-      "innovation": 32,
-      "launch": 24,
-      "rtd": 20,
-      "supply_chain": 17,
-      "functional": 17,
-      "regulatory": 14,
-      "carbonated": 14,
-      "hydration": 12,
-      "alcohol_free": 11
+      "trend": 136,
+      "innovation": 28,
+      "launch": 19,
+      "premium": 19,
+      "supply_chain": 16,
+      "functional": 16,
+      "regulatory": 11,
+      "rtd": 11,
+      "alcohol_free": 10,
+      "carbonated": 9
     }
   }
 }
