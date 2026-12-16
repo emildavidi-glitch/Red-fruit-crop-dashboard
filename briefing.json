@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T06:19:35.139132+00:00",
+  "generated_at": "2026-12-16T15:44:49.529352+00:00",
   "generated_date": "Wednesday, 16 December 2026",
-  "briefing": "Sales intelligence tracked 233 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; new product launches intensifying. Latest: Exquisiter Genuss: Wenn Herkunft, Handwerk und Charakter den Unterschied machen - about-drinks.com.",
+  "briefing": "Sales intelligence tracked 242 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; competitor trending. Latest: Getränkefachgroßhandel: Team Beverage stockt den Vorstand auf - Lebensmittel Zeitung.",
   "signals": {
-    "usa": "Functional trending. (46 items)",
+    "usa": "Hydration trending. (47 items)",
     "germany": "Premium trending. (50 items)",
-    "france": "Functional trending. (29 items)",
-    "spain": "Functional trending. (29 items)",
-    "italy": "Functional trending. (29 items)",
+    "france": "Functional trending. (31 items)",
+    "spain": "Functional trending. (31 items)",
+    "italy": "Functional trending. (33 items)",
     "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 233,
+    "total_articles_analyzed": 242,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 131,
-      "innovation": 28,
-      "launch": 19,
-      "premium": 19,
-      "regulatory": 16,
-      "supply_chain": 16,
-      "functional": 16,
-      "rtd": 11,
-      "alcohol_free": 10,
-      "carbonated": 9
+      "trend": 136,
+      "innovation": 30,
+      "competitor": 19,
+      "launch": 17,
+      "functional": 15,
+      "regulatory": 14,
+      "premium": 14,
+      "supply_chain": 12,
+      "pricing": 8,
+      "hydration": 8
     }
   }
 }
