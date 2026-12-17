@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-17T11:24:53.682604+00:00",
+  "generated_at": "2026-12-17T18:12:34.085349+00:00",
   "generated_date": "Thursday, 17 December 2026",
-  "briefing": "Sales intelligence tracked 189 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; regulatory changes reshaping strategies. Latest: Milchalternative aus upgecycelter Braugerste: Die Gründerinnen über tremi - about-drinks.com.",
+  "briefing": "Sales intelligence tracked 252 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; competitor trending. Latest: Bahn Nu Launches Zero Sugar Dietary Supplement With NAD+ - BevNET.com.",
   "signals": {
-    "usa": "Hydration trending. (40 items)",
-    "germany": "Premium trending. (50 items)",
-    "france": "Functional trending. (15 items)",
-    "spain": "Functional trending. (15 items)",
-    "italy": "Alcohol Free trending. (19 items)",
-    "austria": "Premium trending. (50 items)"
+    "usa": "Functional trending. (50 items)",
+    "germany": "Rtd trending. (50 items)",
+    "france": "Rtd trending. (33 items)",
+    "spain": "Rtd trending. (33 items)",
+    "italy": "Rtd trending. (36 items)",
+    "austria": "Rtd trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 189,
+    "total_articles_analyzed": 252,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 115,
-      "innovation": 27,
-      "regulatory": 17,
-      "launch": 16,
-      "functional": 12,
-      "rtd": 12,
-      "premium": 12,
-      "carbonated": 11,
-      "alcohol_free": 8,
-      "protein": 6
+      "trend": 138,
+      "innovation": 34,
+      "competitor": 21,
+      "launch": 18,
+      "functional": 18,
+      "rtd": 16,
+      "supply_chain": 13,
+      "premium": 13,
+      "carbonated": 12,
+      "regulatory": 10
     }
   }
 }
