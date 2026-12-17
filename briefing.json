@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T21:30:22.934549+00:00",
-  "generated_date": "Wednesday, 16 December 2026",
-  "briefing": "Sales intelligence tracked 247 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: The drinks M&A deals that told the story of 2026 - Just Drinks.",
+  "generated_at": "2026-12-17T11:24:53.682604+00:00",
+  "generated_date": "Thursday, 17 December 2026",
+  "briefing": "Sales intelligence tracked 189 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; innovation trending; regulatory changes reshaping strategies. Latest: Milchalternative aus upgecycelter Braugerste: Die Gründerinnen über tremi - about-drinks.com.",
   "signals": {
-    "usa": "Carbonated trending. (50 items)",
+    "usa": "Hydration trending. (40 items)",
     "germany": "Premium trending. (50 items)",
-    "france": "Functional trending. (31 items)",
-    "spain": "Functional trending. (31 items)",
-    "italy": "Alcohol Free trending. (35 items)",
+    "france": "Functional trending. (15 items)",
+    "spain": "Functional trending. (15 items)",
+    "italy": "Alcohol Free trending. (19 items)",
     "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 247,
+    "total_articles_analyzed": 189,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 144,
-      "launch": 25,
-      "innovation": 22,
-      "regulatory": 14,
-      "competitor": 14,
-      "functional": 14,
-      "supply_chain": 12,
-      "carbonated": 10,
-      "premium": 10,
-      "alcohol_free": 9
+      "trend": 115,
+      "innovation": 27,
+      "regulatory": 17,
+      "launch": 16,
+      "functional": 12,
+      "rtd": 12,
+      "premium": 12,
+      "carbonated": 11,
+      "alcohol_free": 8,
+      "protein": 6
     }
   }
 }
