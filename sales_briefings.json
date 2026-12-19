@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:58:38.053225+00:00",
+  "generated_at": "2026-12-19T10:26:05.653265+00:00",
   "window_days": 28,
   "regions": {
     "usa": {
@@ -11,6 +11,22 @@
             "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/"
           ],
           "confidence": "high"
+        },
+        {
+          "headline": "Oval Coffee Roasters Launches at Fairway Market in New York City - BevNET.com",
+          "detail": "Oval Coffee Roasters Launches at Fairway Market in New York City BevNET.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazJCXzR3QXlMR2JmU3kycDNGVVd6OUpjN0xfV2JrUUJsT0t5djZvOXpIWjNwLUM2elN2UFRERmZCc1NzZnJwT3RNcGptVEJuTmJsUHVBX1VXeDV0eW91LUpIbDlOc19VMTAyQlJkSC10YUl3SE56WEtCUEJWSTRPUEw3MzJmUWYwZVhjY1Z6dmlCazRQLU9XZ04xd2JndmphRVNj?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
+          ],
+          "confidence": "medium"
         },
         {
           "headline": "Lazarus Naturals Enters Functional Beverage Category with Launch of “Focus” and “Unwind” - BevNET.com",
@@ -27,32 +43,32 @@
             "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "Darling abandons collagen business spinout",
-          "detail": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
-          "evidence_urls": [
-            "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Leftovers: General Mills goes big with Shaq | International Delight gets real",
-          "detail": "The food giant is collaborating with the basketball star on products spanning cereal and snacks, while Mars-owned Trü Frü launches a new indulgence line.",
-          "evidence_urls": [
-            "https://www.fooddive.com/news/leftovers-shaquille-oneal-general-mills-real-international-delight-danone-tru-fru-cherry-truffles/886287/"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "Oval Coffee Roasters Launches at Fairway Market in New York City - BevNET.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazJCXzR3QXlMR2JmU3kycDNGVVd6OUpjN0xfV2JrUUJsT0t5djZvOXpIWjNwLUM2elN2UFRERmZCc1NzZnJwT3RNcGptVEJuTmJsUHVBX1VXeDV0eW91LUpIbDlOc19VMTAyQlJkSC10YUl3SE56WEtCUEJWSTRPUEw3MzJmUWYwZVhjY1Z6dmlCazRQLU9XZ04xd2JndmphRVNj?oc=5",
+          "date": "2026-12-18T19:38:12+00:00"
+        },
+        {
+          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+          "date": "2026-12-18T18:20:58+00:00"
+        },
         {
           "title": "Lazarus Naturals Enters Functional Beverage Category with Launch of “Focus” and “Unwind” - BevNET.com",
           "company": "Unknown",
           "product": "functional",
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjItRjc3SFpnbjJSdksxZXBTUi1kXzdEdExfOWh2emdKTS1ONG1BTVltZWxUR2hoQzkteUNkb1NfdnlHYkNhbXE4Z1VrY3JqbHJWQ0U2X3lPdGhtUDYwYzY1NHhQdi00RW1NVHFvTFpwaC1nQ05MTFJzNFgzbldJYUtfVnVyUHdiV21FRGsyM3lVU1Y0NGpSN3lDZG55cF9LOTZja1I0Qm1YMFEtS3pDMVZ1czU4R1QyN09BTXZB?oc=5",
-          "date": "2026-12-18T16:52:30+00:00"
+          "date": "2026-12-18T16:53:42+00:00"
         },
         {
           "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
@@ -69,25 +85,17 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://www.fooddive.com/news/leftovers-shaquille-oneal-general-mills-real-international-delight-danone-tru-fru-cherry-truffles/886287/",
           "date": "2026-12-18T10:06:00-05:00"
-        },
-        {
-          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-          "date": "2026-12-18T13:43:02+00:00"
-        },
-        {
-          "title": "Bahn Nu Launches Zero Sugar Dietary Supplement With NAD+ - BevNET.com",
-          "company": "Unknown",
-          "product": "sugar_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWEhaekxTcGlCYUI2SVZaQVR5TXRWVTdQVDREV2VyQU5BOXNSdERSN3pfSmtDY0RMVTVwcmdSbDhJSXMwRnJPbEtvQVI1dXE0TGZxWGJwRGZFRGt1b0NsdG5SN25fMkx3MThZNVFhUnlIeFBIYjVHZ3lydGd3TWZNXzlpSTllLTdKZU1faEhna185OWdCV2VZ?oc=5",
-          "date": "2026-12-17T18:25:05+00:00"
         }
       ],
       "competitor_moves": [
+        {
+          "title": "7 of 12 College Football Playoff Teams Use G2G Protein Bars to Power Their Postseason Run - BevNET.com",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGJ5QWI0VW5Dd2Vvc01mWGVsb19OeXVmczRJd3lEc3BMd1NPYkFpcDV5VHRrRV91N0I0RW9EbHJFLURxVXpDR3locXBOcXhsMmh5VzVfYnNpcnZGNWhEdUEyUnZhQnlpYXphazdvR1FjM0tNanNDRDg3ZUpCM2V1b3VSUGRKMkg3OXJSWTBzN2M5SE5NNTVEMHktVEFxVTM1SXJ5VjNsUlZYSkY1ZFloUVNaZUc4M2hVUzdhWTlncVFSV0F0?oc=5",
+          "date": "2026-12-17T16:29:32+00:00"
+        },
         {
           "title": "Suja Life majority shareholder weighs takeover bid",
           "company": "Unknown",
@@ -95,14 +103,6 @@
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
           "evidence_url": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
           "date": "2026-12-17T09:17:00-05:00"
-        },
-        {
-          "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "company": "Unknown",
-          "move_type": "competitor",
-          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5",
-          "date": "2026-12-17T13:02:51+00:00"
         },
         {
           "title": "GoSpotCheck Parent FORM to Acquire EasyPicky, Expanding AI-Powered Retail Execution for Food and Beverage Brands - BevNET.com",
@@ -119,6 +119,14 @@
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
           "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
           "date": "2026-12-16T18:56:10+00:00"
+        },
+        {
+          "title": "Suja Life majority shareholder mulls takeover bid - Just Drinks",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkZaa3pEMW1EWThEaWdFNWdudXNzUnNheE1ZT1JrSzVoaFZzbk9mT3dPX2YyNXgxdXNFVzA4ZzJIOXA5SzNVYXV1bVFPVmUteHM0eGVJMkRFTTNGUEpaY2ppSmZaXzVpNEM0SEdFQ1FPY2wyUjRWU0NBMFR5dlJKRWp4SHA1SXM3VC1Z?oc=5",
+          "date": "2026-12-16T14:13:09+00:00"
         }
       ],
       "regulatory_watch": [
@@ -137,36 +145,43 @@
           "date": "2026-12-16T09:26:22-05:00"
         },
         {
-          "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts - BeverageDaily.com",
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
           "topic": "regulation",
           "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
           "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-          "date": "2026-12-10T16:18:11+00:00"
+          "date": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "title": "Briefs: Briefs: Monster Growth Engine. Draft UPF Definition. Bottled Water Retail Results: 9M. Red Bull Back at Kroger. Aluminum Pricing Revamp? EU Probes CCEP. ABA, Closed Loop Funding Recycle Project. SNAP Soda Bans Face Legal Challenges. And - Beverage-Digest",
+          "topic": "carbonated",
+          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40LS05QmphQmlZRFFtRmVWU1BIMWgzM1VDb3pBVUM2bHFkYkJBcUF2ZW05VEZpYWhhaE53ZHdtQ0xqMmxqU2VWdU9xNTRHMTNybEhBdTQtdUZhSjdwb0NzNDBsbjdpd3FJdC1tQVAyMVM4cHdfZFdv?oc=5",
+          "date": "2026-12-03T08:00:00+00:00"
         }
       ],
       "pricing_promotions": [
         {
-          "title": "Grocery inflation spikes as tomato prices soar",
-          "what_changed": "Food-at-home prices rose at a 3.1% annual clip in November, according to the Bureau of Labor Statistics, the highest level since mid-2023.",
+          "title": "Noteworthy Launches: Costco Prebiotic. 5-Hour Energy. Jumex. Carl's Jr. Monster Energy Mashup. Mr. Fancy. Bone Broth Sports Drink - Beverage-Digest",
+          "what_changed": "Noteworthy Launches: Costco Prebiotic. 5-Hour Energy. Jumex. Carl's Jr. Monster Energy Mashup. Mr. Fancy. Bone Broth Sports Drink Beverage-Digest",
           "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
-          "evidence_url": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
-          "date": "2026-12-15T09:48:00-05:00"
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTZXVXQ4ellhNmdjT1FEWkVuaHZ3ME9neUxvREpfb2hwMGc5Ym5ReXdrbE52STJhcTBETmJSYUMwdEx2ZFZ2ZmxRMlpndEdzWTRtdnhzSmNXRHloNF9wNVVOTkgzV3h1Nk1DNV9SUmsxV0ZXcnkta0VFeUJ1QnlZT1JPQ0ZiajZl?oc=5",
+          "date": "2026-12-03T13:30:03+00:00"
         }
       ],
       "signals": [
         {
           "signal": "Functional trending in United States",
-          "explanation": "4 articles mention functional in the last 28 days",
-          "support_count": 4,
+          "explanation": "5 articles mention functional in the last 28 days",
+          "support_count": 5,
           "top_keywords": [
             "functional"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "signal": "Carbonated trending in United States",
-          "explanation": "3 articles mention carbonated in the last 28 days",
-          "support_count": 3,
+          "explanation": "4 articles mention carbonated in the last 28 days",
+          "support_count": 4,
           "top_keywords": [
             "carbonated"
           ],
@@ -182,20 +197,20 @@
           "confidence": "medium"
         },
         {
-          "signal": "Sugar Free trending in United States",
-          "explanation": "2 articles mention sugar free in the last 28 days",
+          "signal": "Hydration trending in United States",
+          "explanation": "2 articles mention hydration in the last 28 days",
           "support_count": 2,
           "top_keywords": [
-            "sugar_free"
+            "hydration"
           ],
           "confidence": "medium"
         },
         {
-          "signal": "Juice trending in United States",
-          "explanation": "1 articles mention juice in the last 28 days",
+          "signal": "Sugar Free trending in United States",
+          "explanation": "1 articles mention sugar free in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "juice"
+            "sugar_free"
           ],
           "confidence": "low"
         }
@@ -205,9 +220,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in United States — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjItRjc3SFpnbjJSdksxZXBTUi1kXzdEdExfOWh2emdKTS1ONG1BTVltZWxUR2hoQzkteUNkb1NfdnlHYkNhbXE4Z1VrY3JqbHJWQ0U2X3lPdGhtUDYwYzY1NHhQdi00RW1NVHFvTFpwaC1nQ05MTFJzNFgzbldJYUtfVnVyUHdiV21FRGsyM3lVU1Y0NGpSN3lDZG55cF9LOTZja1I0Qm1YMFEtS3pDMVZ1czU4R1QyN09BTXZB?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://www.fooddive.com/news/leftovers-shaquille-oneal-general-mills-real-international-delight-danone-tru-fru-cherry-truffles/886287/"
+            "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazJCXzR3QXlMR2JmU3kycDNGVVd6OUpjN0xfV2JrUUJsT0t5djZvOXpIWjNwLUM2elN2UFRERmZCc1NzZnJwT3RNcGptVEJuTmJsUHVBX1VXeDV0eW91LUpIbDlOc19VMTAyQlJkSC10YUl3SE56WEtCUEJWSTRPUEw3MzJmUWYwZVhjY1Z6dmlCazRQLU9XZ04xd2JndmphRVNj?oc=5",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjItRjc3SFpnbjJSdksxZXBTUi1kXzdEdExfOWh2emdKTS1ONG1BTVltZWxUR2hoQzkteUNkb1NfdnlHYkNhbXE4Z1VrY3JqbHJWQ0U2X3lPdGhtUDYwYzY1NHhQdi00RW1NVHFvTFpwaC1nQ05MTFJzNFgzbldJYUtfVnVyUHdiV21FRGsyM3lVU1Y0NGpSN3lDZG55cF9LOTZja1I0Qm1YMFEtS3pDMVZ1czU4R1QyN09BTXZB?oc=5"
           ]
         },
         {
@@ -235,9 +250,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjItRjc3SFpnbjJSdksxZXBTUi1kXzdEdExfOWh2emdKTS1ONG1BTVltZWxUR2hoQzkteUNkb1NfdnlHYkNhbXE4Z1VrY3JqbHJWQ0U2X3lPdGhtUDYwYzY1NHhQdi00RW1NVHFvTFpwaC1nQ05MTFJzNFgzbldJYUtfVnVyUHdiV21FRGsyM3lVU1Y0NGpSN3lDZG55cF9LOTZja1I0Qm1YMFEtS3pDMVZ1czU4R1QyN09BTXZB?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://www.fooddive.com/news/leftovers-shaquille-oneal-general-mills-real-international-delight-danone-tru-fru-cherry-truffles/886287/"
+            "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazJCXzR3QXlMR2JmU3kycDNGVVd6OUpjN0xfV2JrUUJsT0t5djZvOXpIWjNwLUM2elN2UFRERmZCc1NzZnJwT3RNcGptVEJuTmJsUHVBX1VXeDV0eW91LUpIbDlOc19VMTAyQlJkSC10YUl3SE56WEtCUEJWSTRPUEw3MzJmUWYwZVhjY1Z6dmlCazRQLU9XZ04xd2JndmphRVNj?oc=5",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjItRjc3SFpnbjJSdksxZXBTUi1kXzdEdExfOWh2emdKTS1ONG1BTVltZWxUR2hoQzkteUNkb1NfdnlHYkNhbXE4Z1VrY3JqbHJWQ0U2X3lPdGhtUDYwYzY1NHhQdi00RW1NVHFvTFpwaC1nQ05MTFJzNFgzbldJYUtfVnVyUHdiV21FRGsyM3lVU1Y0NGpSN3lDZG55cF9LOTZja1I0Qm1YMFEtS3pDMVZ1czU4R1QyN09BTXZB?oc=5"
           ]
         },
         {
@@ -255,6 +270,14 @@
     "germany": {
       "executive_summary": [
         {
+          "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
           "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
@@ -263,12 +286,12 @@
           "confidence": "medium"
         },
         {
-          "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
+          "headline": "KESSLER Sekt übernimmt Distribution der CAVIT-Weine in Deutschland - about-drinks.com",
+          "detail": "KESSLER Sekt übernimmt Distribution der CAVIT-Weine in Deutschland about-drinks.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxNNU5XRmJKSHVPanFqTC1Ldkk2dXdUcmRYSUJ5b0NObWxVYjNsMWN0bzZkX01fb0doNjV6N0lyeDhLOFQzMUJKN1pKZXZsVlZxT1BkczFNbkN4RFZGQUpDdURLeFl4UFVlUmdqU20zQ0VIemN3QS1YVmN5bGJ5eUQyN1ZqdlhtMGdOVTQtcVBtWUszci1yRGNvVmtrVHRNQQ?oc=5"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "headline": "Getränkefachgroßhandel: Team Beverage stockt den Vorstand auf - Lebensmittel Zeitung",
@@ -279,23 +302,23 @@
           "confidence": "high"
         },
         {
-          "headline": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "detail": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult Just Drinks",
+          "headline": "The drinks M&A deals that told the story of 2026 - Just Drinks",
+          "detail": "The drinks M&A deals that told the story of 2026 Just Drinks",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Monin CEO Philippe Bergerault on growth and the future of flavour - BeverageDaily.com",
-          "detail": "Monin CEO Philippe Bergerault on growth and the future of flavour BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVG9Nc01YV1duaDZMX0RyYzQyVE9laFlsTkdNTFlGU2swNWN4Nkg4V1A2VnNWSHNBM0lCNUlLVV84ZFlLMEFBZmNndklQX3JKaUVfNk1la1FnaC1DN056d3pfNUNTQWNuT2JXZG9TMEtVbHM2X0RfeFFfcmRTNWFFdHpScHZUMjNGTS0yZW9Nb2duVlhaV3J1UlU4MA?oc=5"
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
           ],
           "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+          "date": "2026-12-18T18:20:58+00:00"
+        },
         {
           "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
           "company": "Coca-Cola",
@@ -305,20 +328,12 @@
           "date": "2026-12-18T16:32:43+00:00"
         },
         {
-          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "title": "Warsteiner launcht Fassbrause mit Vitaminen und Elektrolyten - about-drinks.com",
           "company": "Unknown",
           "product": "beverage",
           "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-          "date": "2026-12-18T13:43:02+00:00"
-        },
-        {
-          "title": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink - Just Drinks",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5",
-          "date": "2026-12-15T14:14:13+00:00"
+          "evidence_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5",
+          "date": "2026-12-15T07:23:03+00:00"
         },
         {
           "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
@@ -339,29 +354,29 @@
       ],
       "competitor_moves": [
         {
-          "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "company": "Unknown",
-          "move_type": "competitor",
-          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5",
-          "date": "2026-12-17T13:02:51+00:00"
-        },
-        {
           "title": "The drinks M&A deals that told the story of 2026 - Just Drinks",
           "company": "Unknown",
           "move_type": "competitor",
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
           "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
           "date": "2026-12-16T18:56:10+00:00"
+        },
+        {
+          "title": "Suja Life majority shareholder mulls takeover bid - Just Drinks",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkZaa3pEMW1EWThEaWdFNWdudXNzUnNheE1ZT1JrSzVoaFZzbk9mT3dPX2YyNXgxdXNFVzA4ZzJIOXA5SzNVYXV1bVFPVmUteHM0eGVJMkRFTTNGUEpaY2ppSmZaXzVpNEM0SEdFQ1FPY2wyUjRWU0NBMFR5dlJKRWp4SHA1SXM3VC1Z?oc=5",
+          "date": "2026-12-16T14:13:09+00:00"
         }
       ],
       "regulatory_watch": [
         {
-          "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts - BeverageDaily.com",
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
           "topic": "regulation",
           "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
           "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-          "date": "2026-12-10T16:18:11+00:00"
+          "date": "2026-12-10T08:00:00+00:00"
         },
         {
           "title": "Kölner Brauerei-Verband fordert bessere Rahmenbedingungen für die Brauwirtschaft - about-drinks.com",
@@ -381,15 +396,6 @@
       "pricing_promotions": [],
       "signals": [
         {
-          "signal": "Functional trending in Germany",
-          "explanation": "2 articles mention functional in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "functional"
-          ],
-          "confidence": "medium"
-        },
-        {
           "signal": "Premium trending in Germany",
           "explanation": "2 articles mention premium in the last 28 days",
           "support_count": 2,
@@ -399,22 +405,13 @@
           "confidence": "medium"
         },
         {
-          "signal": "Carbonated trending in Germany",
-          "explanation": "2 articles mention carbonated in the last 28 days",
-          "support_count": 2,
+          "signal": "Functional trending in Germany",
+          "explanation": "1 articles mention functional in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
-            "carbonated"
+            "functional"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in Germany",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Protein trending in Germany",
@@ -424,6 +421,24 @@
             "protein"
           ],
           "confidence": "low"
+        },
+        {
+          "signal": "Carbonated trending in Germany",
+          "explanation": "1 articles mention carbonated in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Rtd trending in Germany",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
         }
       ],
       "talking_points": [
@@ -431,9 +446,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in Germany — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5"
           ]
         },
         {
@@ -444,14 +459,6 @@
             "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzVvUDYwbEFpS2cwaUR5NUFnU01Eb3BVdnJYOXRwWWluRnVNTnZiNVpBNEpPY0hxQklaRDZPalk0akwwbTJMODZXZU5kb0lCMkNKUFpYVzRzS0lBcTQ2RFF3Z2FueWh1by03Q3ZwaFU3Njlualh1VjVqVzZDRy13YVNYNmc5LWlBMHNKaEQ5Vk5fSG1EUG55dkY2T21uSml2QmstLW5oWXlLUm9oa2prQXlR?oc=5",
             "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
           ]
-        },
-        {
-          "customer_type": "distributor",
-          "pitch": "Functional beverage demand rising in Germany — expand functional SKU range in next order",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
-          ]
         }
       ],
       "recommended_actions": [
@@ -460,9 +467,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5"
           ]
         },
         {
@@ -480,14 +487,6 @@
     "france": {
       "executive_summary": [
         {
-          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
-          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
           "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
           "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
           "evidence_urls": [
@@ -496,10 +495,18 @@
           "confidence": "medium"
         },
         {
-          "headline": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "detail": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult Just Drinks",
+          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "The drinks M&A deals that told the story of 2026 - Just Drinks",
+          "detail": "The drinks M&A deals that told the story of 2026 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
           ],
           "confidence": "medium"
         },
@@ -512,15 +519,23 @@
           "confidence": "medium"
         },
         {
-          "headline": "The drinks M&A deals that told the story of 2026 - Just Drinks",
-          "detail": "The drinks M&A deals that told the story of 2026 Just Drinks",
+          "headline": "Tilray to buy Carlsberg’s business in Canada - Just Drinks",
+          "detail": "Tilray to buy Carlsberg’s business in Canada Just Drinks",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWh2M2tjMjkyNjlFaEc2bW5wdmdrT1NyRGpQYzgxeEtCYmtMeDQxX0F2Z29UdjY4TC1neVdhb1ROdVdLOGlLbGFTVkttQ1RYRzN0LTNPSWprRWpueWJ6VURvbzM1WFpKLXhoOURlby12RWd2T3IzREFOSGdzWVZLTkQydw?oc=5"
           ],
           "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+          "date": "2026-12-18T18:20:58+00:00"
+        },
         {
           "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
           "company": "Coca-Cola",
@@ -528,22 +543,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-          "date": "2026-12-18T13:43:02+00:00"
-        },
-        {
-          "title": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink - Just Drinks",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5",
-          "date": "2026-12-15T14:14:13+00:00"
         },
         {
           "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
@@ -564,29 +563,29 @@
       ],
       "competitor_moves": [
         {
-          "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "company": "Unknown",
-          "move_type": "competitor",
-          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5",
-          "date": "2026-12-17T13:02:51+00:00"
-        },
-        {
           "title": "The drinks M&A deals that told the story of 2026 - Just Drinks",
           "company": "Unknown",
           "move_type": "competitor",
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
           "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
           "date": "2026-12-16T18:56:10+00:00"
+        },
+        {
+          "title": "Suja Life majority shareholder mulls takeover bid - Just Drinks",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkZaa3pEMW1EWThEaWdFNWdudXNzUnNheE1ZT1JrSzVoaFZzbk9mT3dPX2YyNXgxdXNFVzA4ZzJIOXA5SzNVYXV1bVFPVmUteHM0eGVJMkRFTTNGUEpaY2ppSmZaXzVpNEM0SEdFQ1FPY2wyUjRWU0NBMFR5dlJKRWp4SHA1SXM3VC1Z?oc=5",
+          "date": "2026-12-16T14:13:09+00:00"
         }
       ],
       "regulatory_watch": [
         {
-          "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts - BeverageDaily.com",
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
           "topic": "regulation",
           "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
           "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-          "date": "2026-12-10T16:18:11+00:00"
+          "date": "2026-12-10T08:00:00+00:00"
         },
         {
           "title": "Soft drink - Health Issues, Regulation - Britannica",
@@ -600,21 +599,12 @@
       "signals": [
         {
           "signal": "Functional trending in France",
-          "explanation": "2 articles mention functional in the last 28 days",
-          "support_count": 2,
+          "explanation": "1 articles mention functional in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
             "functional"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in France",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Protein trending in France",
@@ -626,11 +616,11 @@
           "confidence": "low"
         },
         {
-          "signal": "Carbonated trending in France",
-          "explanation": "1 articles mention carbonated in the last 28 days",
+          "signal": "Rtd trending in France",
+          "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "carbonated"
+            "rtd"
           ],
           "confidence": "low"
         },
@@ -642,16 +632,25 @@
             "alcohol_free"
           ],
           "confidence": "low"
+        },
+        {
+          "signal": "Premium trending in France",
+          "explanation": "1 articles mention premium in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "premium"
+          ],
+          "confidence": "low"
         }
       ],
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in France — ask about shelf space for new formats",
+          "pitch": "4 new product launches in France — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
           ]
         },
         {
@@ -661,25 +660,17 @@
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
             "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
           ]
-        },
-        {
-          "customer_type": "distributor",
-          "pitch": "Functional beverage demand rising in France — expand functional SKU range in next order",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
-          ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 4 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
           ]
         },
         {
@@ -696,14 +687,6 @@
     "spain": {
       "executive_summary": [
         {
-          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
-          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
           "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
           "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
           "evidence_urls": [
@@ -712,10 +695,18 @@
           "confidence": "medium"
         },
         {
-          "headline": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "detail": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult Just Drinks",
+          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "The drinks M&A deals that told the story of 2026 - Just Drinks",
+          "detail": "The drinks M&A deals that told the story of 2026 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
           ],
           "confidence": "medium"
         },
@@ -728,15 +719,23 @@
           "confidence": "medium"
         },
         {
-          "headline": "The drinks M&A deals that told the story of 2026 - Just Drinks",
-          "detail": "The drinks M&A deals that told the story of 2026 Just Drinks",
+          "headline": "Tilray to buy Carlsberg’s business in Canada - Just Drinks",
+          "detail": "Tilray to buy Carlsberg’s business in Canada Just Drinks",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWh2M2tjMjkyNjlFaEc2bW5wdmdrT1NyRGpQYzgxeEtCYmtMeDQxX0F2Z29UdjY4TC1neVdhb1ROdVdLOGlLbGFTVkttQ1RYRzN0LTNPSWprRWpueWJ6VURvbzM1WFpKLXhoOURlby12RWd2T3IzREFOSGdzWVZLTkQydw?oc=5"
           ],
           "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+          "date": "2026-12-18T18:20:58+00:00"
+        },
         {
           "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
           "company": "Coca-Cola",
@@ -744,22 +743,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-          "date": "2026-12-18T13:43:02+00:00"
-        },
-        {
-          "title": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink - Just Drinks",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5",
-          "date": "2026-12-15T14:14:13+00:00"
         },
         {
           "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
@@ -780,29 +763,29 @@
       ],
       "competitor_moves": [
         {
-          "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "company": "Unknown",
-          "move_type": "competitor",
-          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5",
-          "date": "2026-12-17T13:02:51+00:00"
-        },
-        {
           "title": "The drinks M&A deals that told the story of 2026 - Just Drinks",
           "company": "Unknown",
           "move_type": "competitor",
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
           "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
           "date": "2026-12-16T18:56:10+00:00"
+        },
+        {
+          "title": "Suja Life majority shareholder mulls takeover bid - Just Drinks",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkZaa3pEMW1EWThEaWdFNWdudXNzUnNheE1ZT1JrSzVoaFZzbk9mT3dPX2YyNXgxdXNFVzA4ZzJIOXA5SzNVYXV1bVFPVmUteHM0eGVJMkRFTTNGUEpaY2ppSmZaXzVpNEM0SEdFQ1FPY2wyUjRWU0NBMFR5dlJKRWp4SHA1SXM3VC1Z?oc=5",
+          "date": "2026-12-16T14:13:09+00:00"
         }
       ],
       "regulatory_watch": [
         {
-          "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts - BeverageDaily.com",
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
           "topic": "regulation",
           "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
           "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-          "date": "2026-12-10T16:18:11+00:00"
+          "date": "2026-12-10T08:00:00+00:00"
         },
         {
           "title": "Soft drink - Health Issues, Regulation - Britannica",
@@ -816,21 +799,12 @@
       "signals": [
         {
           "signal": "Functional trending in Spain",
-          "explanation": "2 articles mention functional in the last 28 days",
-          "support_count": 2,
+          "explanation": "1 articles mention functional in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
             "functional"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in Spain",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Protein trending in Spain",
@@ -842,11 +816,11 @@
           "confidence": "low"
         },
         {
-          "signal": "Carbonated trending in Spain",
-          "explanation": "1 articles mention carbonated in the last 28 days",
+          "signal": "Rtd trending in Spain",
+          "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "carbonated"
+            "rtd"
           ],
           "confidence": "low"
         },
@@ -858,16 +832,25 @@
             "alcohol_free"
           ],
           "confidence": "low"
+        },
+        {
+          "signal": "Premium trending in Spain",
+          "explanation": "1 articles mention premium in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "premium"
+          ],
+          "confidence": "low"
         }
       ],
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in Spain — ask about shelf space for new formats",
+          "pitch": "4 new product launches in Spain — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
           ]
         },
         {
@@ -877,25 +860,17 @@
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
             "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
           ]
-        },
-        {
-          "customer_type": "distributor",
-          "pitch": "Functional beverage demand rising in Spain — expand functional SKU range in next order",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
-          ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 4 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
           ]
         },
         {
@@ -912,22 +887,6 @@
     "italy": {
       "executive_summary": [
         {
-          "headline": "I Go Where Hugo. SOCIAL&CO Launches Hugo Italian-Style Spritz. - BevNET.com",
-          "detail": "I Go Where Hugo. SOCIAL&CO Launches Hugo Italian-Style Spritz. BevNET.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2tBWlRud0xiSTJwTlJFeUVUTmk1ekl5LWxHY2psUnh1WEloYzVlbjlzT1I3NzZRM3htU1dBemVCNlZYbC0wLTRCZ3ZfbXo0dnRJRDZHQ0hSRjZMeHgyWE1RVHV6ZFUyWWtmc0k5LWxOVFRTa2t0Q2xpLVdFTkZpODZNcTlfRnJicldaM2FNVnFRRERldm5FU1VjQlI?oc=5"
-          ],
-          "confidence": "high"
-        },
-        {
-          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
-          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
           "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
           "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
           "evidence_urls": [
@@ -936,226 +895,10 @@
           "confidence": "medium"
         },
         {
-          "headline": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "detail": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Monin CEO Philippe Bergerault on growth and the future of flavour - BeverageDaily.com",
-          "detail": "Monin CEO Philippe Bergerault on growth and the future of flavour BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVG9Nc01YV1duaDZMX0RyYzQyVE9laFlsTkdNTFlGU2swNWN4Nkg4V1A2VnNWSHNBM0lCNUlLVV84ZFlLMEFBZmNndklQX3JKaUVfNk1la1FnaC1DN056d3pfNUNTQWNuT2JXZG9TMEtVbHM2X0RfeFFfcmRTNWFFdHpScHZUMjNGTS0yZW9Nb2duVlhaV3J1UlU4MA?oc=5"
-          ],
-          "confidence": "medium"
-        }
-      ],
-      "key_launches": [
-        {
-          "title": "I Go Where Hugo. SOCIAL&CO Launches Hugo Italian-Style Spritz. - BevNET.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2tBWlRud0xiSTJwTlJFeUVUTmk1ekl5LWxHY2psUnh1WEloYzVlbjlzT1I3NzZRM3htU1dBemVCNlZYbC0wLTRCZ3ZfbXo0dnRJRDZHQ0hSRjZMeHgyWE1RVHV6ZFUyWWtmc0k5LWxOVFRTa2t0Q2xpLVdFTkZpODZNcTlfRnJicldaM2FNVnFRRERldm5FU1VjQlI?oc=5",
-          "date": "2026-12-15T19:44:34+00:00"
-        },
-        {
-          "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-          "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-          "date": "2026-12-18T13:43:02+00:00"
-        },
-        {
-          "title": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink - Just Drinks",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5",
-          "date": "2026-12-15T14:14:13+00:00"
-        },
-        {
-          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-          "date": "2026-12-09T08:00:00+00:00"
-        }
-      ],
-      "competitor_moves": [
-        {
-          "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "company": "Unknown",
-          "move_type": "competitor",
-          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5",
-          "date": "2026-12-17T13:02:51+00:00"
-        },
-        {
-          "title": "The drinks M&A deals that told the story of 2026 - Just Drinks",
-          "company": "Unknown",
-          "move_type": "competitor",
-          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
-          "date": "2026-12-16T18:56:10+00:00"
-        }
-      ],
-      "regulatory_watch": [
-        {
-          "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts - BeverageDaily.com",
-          "topic": "regulation",
-          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-          "date": "2026-12-10T16:18:11+00:00"
-        },
-        {
-          "title": "Soft drink - Health Issues, Regulation - Britannica",
-          "topic": "regulation",
-          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5",
-          "date": "2026-11-29T08:00:00+00:00"
-        }
-      ],
-      "pricing_promotions": [],
-      "signals": [
-        {
-          "signal": "Functional trending in Italy",
-          "explanation": "2 articles mention functional in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "functional"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in Italy",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Protein trending in Italy",
-          "explanation": "1 articles mention protein in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "protein"
-          ],
-          "confidence": "low"
-        },
-        {
-          "signal": "Carbonated trending in Italy",
-          "explanation": "1 articles mention carbonated in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "carbonated"
-          ],
-          "confidence": "low"
-        },
-        {
-          "signal": "Alcohol Free trending in Italy",
-          "explanation": "1 articles mention alcohol free in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "alcohol_free"
-          ],
-          "confidence": "low"
-        }
-      ],
-      "talking_points": [
-        {
-          "customer_type": "retail",
-          "pitch": "5 new product launches in Italy — ask about shelf space for new formats",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2tBWlRud0xiSTJwTlJFeUVUTmk1ekl5LWxHY2psUnh1WEloYzVlbjlzT1I3NzZRM3htU1dBemVCNlZYbC0wLTRCZ3ZfbXo0dnRJRDZHQ0hSRjZMeHgyWE1RVHV6ZFUyWWtmc0k5LWxOVFRTa2t0Q2xpLVdFTkZpODZNcTlfRnJicldaM2FNVnFRRERldm5FU1VjQlI?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
-          ]
-        },
-        {
-          "customer_type": "key_account",
-          "pitch": "Regulatory changes in Italy may affect product specs — position as proactive compliance partner",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
-          ]
-        },
-        {
-          "customer_type": "distributor",
-          "pitch": "Functional beverage demand rising in Italy — expand functional SKU range in next order",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
-          ]
-        }
-      ],
-      "recommended_actions": [
-        {
-          "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
-          "why_now": "New products entering market require positioning response",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2tBWlRud0xiSTJwTlJFeUVUTmk1ekl5LWxHY2psUnh1WEloYzVlbjlzT1I3NzZRM3htU1dBemVCNlZYbC0wLTRCZ3ZfbXo0dnRJRDZHQ0hSRjZMeHgyWE1RVHV6ZFUyWWtmc0k5LWxOVFRTa2t0Q2xpLVdFTkZpODZNcTlfRnJicldaM2FNVnFRRERldm5FU1VjQlI?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
-          ]
-        },
-        {
-          "owner": "sales",
-          "action": "Brief quality team on regulatory developments",
-          "why_now": "Compliance deadlines may affect product specifications",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
-          ]
-        }
-      ]
-    },
-    "austria": {
-      "executive_summary": [
-        {
           "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
           "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
-          "detail": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Monin CEO Philippe Bergerault on growth and the future of flavour - BeverageDaily.com",
-          "detail": "Monin CEO Philippe Bergerault on growth and the future of flavour BeverageDaily.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVG9Nc01YV1duaDZMX0RyYzQyVE9laFlsTkdNTFlGU2swNWN4Nkg4V1A2VnNWSHNBM0lCNUlLVV84ZFlLMEFBZmNndklQX3JKaUVfNk1la1FnaC1DN056d3pfNUNTQWNuT2JXZG9TMEtVbHM2X0RfeFFfcmRTNWFFdHpScHZUMjNGTS0yZW9Nb2duVlhaV3J1UlU4MA?oc=5"
           ],
           "confidence": "medium"
         },
@@ -1166,9 +909,33 @@
             "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
           ],
           "confidence": "medium"
+        },
+        {
+          "headline": "Monin CEO Philippe Bergerault on growth and the future of flavour - BeverageDaily.com",
+          "detail": "Monin CEO Philippe Bergerault on growth and the future of flavour BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVG9Nc01YV1duaDZMX0RyYzQyVE9laFlsTkdNTFlGU2swNWN4Nkg4V1A2VnNWSHNBM0lCNUlLVV84ZFlLMEFBZmNndklQX3JKaUVfNk1la1FnaC1DN056d3pfNUNTQWNuT2JXZG9TMEtVbHM2X0RfeFFfcmRTNWFFdHpScHZUMjNGTS0yZW9Nb2duVlhaV3J1UlU4MA?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Tilray to buy Carlsberg’s business in Canada - Just Drinks",
+          "detail": "Tilray to buy Carlsberg’s business in Canada Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWh2M2tjMjkyNjlFaEc2bW5wdmdrT1NyRGpQYzgxeEtCYmtMeDQxX0F2Z29UdjY4TC1neVdhb1ROdVdLOGlLbGFTVkttQ1RYRzN0LTNPSWprRWpueWJ6VURvbzM1WFpKLXhoOURlby12RWd2T3IzREFOSGdzWVZLTkQydw?oc=5"
+          ],
+          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+          "date": "2026-12-18T18:20:58+00:00"
+        },
         {
           "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
           "company": "Coca-Cola",
@@ -1176,22 +943,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-          "date": "2026-12-18T13:43:02+00:00"
-        },
-        {
-          "title": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink - Just Drinks",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5",
-          "date": "2026-12-15T14:14:13+00:00"
         },
         {
           "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
@@ -1212,13 +963,213 @@
       ],
       "competitor_moves": [
         {
-          "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult - Just Drinks",
+          "title": "The drinks M&A deals that told the story of 2026 - Just Drinks",
           "company": "Unknown",
           "move_type": "competitor",
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEJicWlfa0lGc0JIMUhmTUN0cVVBcUtWX3k3SFhUUjc3LWNyU3VKaE93WjFqNnllTV9kMzViQjdNS0phMFh4cHktQ016WjZMbTc2R2ZRbUFZUUlqVGhESGxzRnB2Z1JHNUg4U1F5cHZ0X1VkY2JmeXdWcGhseFdLbkg3UGg1WUFJVmxPZGxSVGI5ZEJLOTQ2WUhwMA?oc=5",
-          "date": "2026-12-17T13:02:51+00:00"
+          "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
+          "date": "2026-12-16T18:56:10+00:00"
         },
+        {
+          "title": "Suja Life majority shareholder mulls takeover bid - Just Drinks",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkZaa3pEMW1EWThEaWdFNWdudXNzUnNheE1ZT1JrSzVoaFZzbk9mT3dPX2YyNXgxdXNFVzA4ZzJIOXA5SzNVYXV1bVFPVmUteHM0eGVJMkRFTTNGUEpaY2ppSmZaXzVpNEM0SEdFQ1FPY2wyUjRWU0NBMFR5dlJKRWp4SHA1SXM3VC1Z?oc=5",
+          "date": "2026-12-16T14:13:09+00:00"
+        }
+      ],
+      "regulatory_watch": [
+        {
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
+          "topic": "regulation",
+          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
+          "date": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "title": "Soft drink - Health Issues, Regulation - Britannica",
+          "topic": "regulation",
+          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5",
+          "date": "2026-11-29T08:00:00+00:00"
+        }
+      ],
+      "pricing_promotions": [],
+      "signals": [
+        {
+          "signal": "Functional trending in Italy",
+          "explanation": "1 articles mention functional in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Protein trending in Italy",
+          "explanation": "1 articles mention protein in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "protein"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Rtd trending in Italy",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Alcohol Free trending in Italy",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Premium trending in Italy",
+          "explanation": "1 articles mention premium in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "premium"
+          ],
+          "confidence": "low"
+        }
+      ],
+      "talking_points": [
+        {
+          "customer_type": "retail",
+          "pitch": "4 new product launches in Italy — ask about shelf space for new formats",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+          ]
+        },
+        {
+          "customer_type": "key_account",
+          "pitch": "Regulatory changes in Italy may affect product specs — position as proactive compliance partner",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
+          ]
+        }
+      ],
+      "recommended_actions": [
+        {
+          "owner": "sales",
+          "action": "Review 4 new launches for competitive overlap",
+          "why_now": "New products entering market require positioning response",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+          ]
+        },
+        {
+          "owner": "sales",
+          "action": "Brief quality team on regulatory developments",
+          "why_now": "Compliance deadlines may affect product specifications",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
+          ]
+        }
+      ]
+    },
+    "austria": {
+      "executive_summary": [
+        {
+          "headline": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "detail": "Cobblestone to launch Indian single malt brand Akasha Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "The drinks M&A deals that told the story of 2026 - Just Drinks",
+          "detail": "The drinks M&A deals that told the story of 2026 Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Monin CEO Philippe Bergerault on growth and the future of flavour - BeverageDaily.com",
+          "detail": "Monin CEO Philippe Bergerault on growth and the future of flavour BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVG9Nc01YV1duaDZMX0RyYzQyVE9laFlsTkdNTFlGU2swNWN4Nkg4V1A2VnNWSHNBM0lCNUlLVV84ZFlLMEFBZmNndklQX3JKaUVfNk1la1FnaC1DN056d3pfNUNTQWNuT2JXZG9TMEtVbHM2X0RfeFFfcmRTNWFFdHpScHZUMjNGTS0yZW9Nb2duVlhaV3J1UlU4MA?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Gebietsleiter*in Außendienst NKFH Gebiet Nord - about-drinks.com",
+          "detail": "Gebietsleiter*in Außendienst NKFH Gebiet Nord about-drinks.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWGJNTTlIWkhjdjdXSGNCNHpOMmlVcHRRSHpRMGpYMXJKMWNWa2RKY0dodnpCNUNnbWZPSmRhQlJnS3JOWUVvel92Y0tOYzdFX1VzZldScmgyYVY3TDcxQ1MxQlpMSWQ4dVF4cGJxU1diMlpxa1RKNDJXeE1kcGFmWmF2TFlnZw?oc=5"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_launches": [
+        {
+          "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
+          "date": "2026-12-18T18:20:58+00:00"
+        },
+        {
+          "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "company": "Coca-Cola",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+          "date": "2026-12-18T16:32:43+00:00"
+        },
+        {
+          "title": "Warsteiner launcht Fassbrause mit Vitaminen und Elektrolyten - about-drinks.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5",
+          "date": "2026-12-15T07:23:03+00:00"
+        },
+        {
+          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
+          "date": "2026-12-09T08:00:00+00:00"
+        },
+        {
+          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "rtd, alcohol_free",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
+          "date": "2026-11-27T08:00:00+00:00"
+        }
+      ],
+      "competitor_moves": [
         {
           "title": "The drinks M&A deals that told the story of 2026 - Just Drinks",
           "company": "Unknown",
@@ -1226,15 +1177,23 @@
           "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
           "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWlzbnZpV0lHMGxCVVk4WEx4YnV1VWRLa1d1eUNtbG43UGhhTkI4Zk1ZS19lRnlmZ0pfaW1ZMjE3eERCQXpyRVNXenNZUWR4emJDNFdOOTU3NnJvTHp0eXpOeTRPaU5HMVB3Ny01VFk1MnpwZVJVTDFDYUJjZDlXTlBYYVh4cnZLV0xkZURR?oc=5",
           "date": "2026-12-16T18:56:10+00:00"
+        },
+        {
+          "title": "Suja Life majority shareholder mulls takeover bid - Just Drinks",
+          "company": "Unknown",
+          "move_type": "competitor",
+          "impact": "Competitor move may reshape market dynamics. Evaluate impact on distribution, shelf space, and customer relationships.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkZaa3pEMW1EWThEaWdFNWdudXNzUnNheE1ZT1JrSzVoaFZzbk9mT3dPX2YyNXgxdXNFVzA4ZzJIOXA5SzNVYXV1bVFPVmUteHM0eGVJMkRFTTNGUEpaY2ppSmZaXzVpNEM0SEdFQ1FPY2wyUjRWU0NBMFR5dlJKRWp4SHA1SXM3VC1Z?oc=5",
+          "date": "2026-12-16T14:13:09+00:00"
         }
       ],
       "regulatory_watch": [
         {
-          "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts - BeverageDaily.com",
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
           "topic": "regulation",
           "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
           "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
-          "date": "2026-12-10T16:18:11+00:00"
+          "date": "2026-12-10T08:00:00+00:00"
         },
         {
           "title": "Kölner Brauerei-Verband fordert bessere Rahmenbedingungen für die Brauwirtschaft - about-drinks.com",
@@ -1254,15 +1213,6 @@
       "pricing_promotions": [],
       "signals": [
         {
-          "signal": "Functional trending in Austria",
-          "explanation": "2 articles mention functional in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "functional"
-          ],
-          "confidence": "medium"
-        },
-        {
           "signal": "Premium trending in Austria",
           "explanation": "2 articles mention premium in the last 28 days",
           "support_count": 2,
@@ -1272,22 +1222,13 @@
           "confidence": "medium"
         },
         {
-          "signal": "Carbonated trending in Austria",
-          "explanation": "2 articles mention carbonated in the last 28 days",
-          "support_count": 2,
+          "signal": "Functional trending in Austria",
+          "explanation": "1 articles mention functional in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
-            "carbonated"
+            "functional"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in Austria",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Protein trending in Austria",
@@ -1297,6 +1238,24 @@
             "protein"
           ],
           "confidence": "low"
+        },
+        {
+          "signal": "Carbonated trending in Austria",
+          "explanation": "1 articles mention carbonated in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "carbonated"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Rtd trending in Austria",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
         }
       ],
       "talking_points": [
@@ -1304,9 +1263,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in Austria — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5"
           ]
         },
         {
@@ -1317,14 +1276,6 @@
             "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzVvUDYwbEFpS2cwaUR5NUFnU01Eb3BVdnJYOXRwWWluRnVNTnZiNVpBNEpPY0hxQklaRDZPalk0akwwbTJMODZXZU5kb0lCMkNKUFpYVzRzS0lBcTQ2RFF3Z2FueWh1by03Q3ZwaFU3Njlualh1VjVqVzZDRy13YVNYNmc5LWlBMHNKaEQ5Vk5fSG1EUG55dkY2T21uSml2QmstLW5oWXlLUm9oa2prQXlR?oc=5",
             "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fRG1pUWwyblNxdDAwaVBJWDBET3F2Y3dVdWs2T2hQS25rRGFPYkI3UHRVVzBzNkVWR0N0TC1HazV1eng1SGFVMEt6R2w4NVJhMjFtQW9CaVVUbWlkNXBST1lWdHUyMGxXNEdaOWh6dTlqUmNyVWZRWEFEV0U?oc=5"
           ]
-        },
-        {
-          "customer_type": "distributor",
-          "pitch": "Functional beverage demand rising in Austria — expand functional SKU range in next order",
-          "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
-          ]
         }
       ],
       "recommended_actions": [
@@ -1333,9 +1284,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUDA1dHlYLWk4SG1JVVVKUms0YmdFSlh0QTE5UFZLWmZSOWt1ZlVQOGwydlRUUFM0WmRMUTJMTFEwSUdMVFFVYTc2S0xsRk1ENjRmUzZ6NnVLR25xdW4tWlRSZGNVZXN0eTJjNjhmak1DMnhPU3g4?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5"
           ]
         },
         {
