@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-20T17:36:42.016121+00:00",
-  "generated_date": "Sunday, 20 December 2026",
-  "briefing": "Sales intelligence tracked 226 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: The House Collection to Launch Legally Buzzed, Trizzi and Luchía in Q1 2027, Opens Retailer Pre-Orde.",
+  "generated_at": "2026-12-21T12:31:36.734880+00:00",
+  "generated_date": "Monday, 21 December 2026",
+  "briefing": "Sales intelligence tracked 210 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; premium trending. Latest: Berentzen-Gruppe: Skull Liquid von Robert und Carmen Geiss neu im Portfolio - about-drinks.com.",
   "signals": {
     "usa": "Carbonated trending. (50 items)",
-    "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (26 items)",
-    "spain": "Functional trending. (25 items)",
-    "italy": "Functional trending. (25 items)",
-    "austria": "Functional trending. (50 items)"
+    "germany": "Premium trending. (50 items)",
+    "france": "Premium trending. (22 items)",
+    "spain": "Premium trending. (21 items)",
+    "italy": "Premium trending. (21 items)",
+    "austria": "Premium trending. (46 items)"
   },
   "meta": {
-    "total_articles_analyzed": 226,
+    "total_articles_analyzed": 210,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 116,
-      "launch": 33,
-      "innovation": 30,
-      "functional": 21,
-      "regulatory": 16,
+      "trend": 135,
+      "launch": 25,
       "premium": 14,
-      "carbonated": 13,
-      "competitor": 13,
-      "rtd": 12,
-      "supply_chain": 8
+      "innovation": 12,
+      "regulatory": 11,
+      "carbonated": 10,
+      "functional": 10,
+      "supply_chain": 9,
+      "macro": 8,
+      "competitor": 7
     }
   }
 }
