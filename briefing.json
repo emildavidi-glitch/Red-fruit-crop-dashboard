@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T21:26:17.814225+00:00",
-  "generated_date": "Monday, 21 December 2026",
-  "briefing": "Sales intelligence tracked 235 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; RTD formats expanding. Latest: Eastroc Beverage - BevNET.com.",
+  "generated_at": "2026-12-22T12:22:02.199869+00:00",
+  "generated_date": "Tuesday, 22 December 2026",
+  "briefing": "Sales intelligence tracked 233 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; RTD formats expanding. Latest: Gebietsleiter*in Außendienst NKFH in Baden-Württemberg - about-drinks.com.",
   "signals": {
-    "usa": "Carbonated trending. (50 items)",
+    "usa": "Functional trending. (50 items)",
     "germany": "Rtd trending. (50 items)",
-    "france": "Rtd trending. (29 items)",
-    "spain": "Rtd trending. (28 items)",
+    "france": "Rtd trending. (28 items)",
+    "spain": "Rtd trending. (27 items)",
     "italy": "Rtd trending. (28 items)",
     "austria": "Rtd trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 235,
+    "total_articles_analyzed": 233,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 145,
-      "launch": 31,
-      "rtd": 18,
-      "innovation": 17,
-      "regulatory": 15,
-      "functional": 15,
-      "premium": 14,
-      "carbonated": 12,
-      "competitor": 8,
-      "supply_chain": 8
+      "trend": 147,
+      "launch": 28,
+      "rtd": 17,
+      "macro": 14,
+      "functional": 14,
+      "innovation": 13,
+      "premium": 13,
+      "regulatory": 11,
+      "alcohol_free": 11,
+      "supply_chain": 10
     }
   }
 }
