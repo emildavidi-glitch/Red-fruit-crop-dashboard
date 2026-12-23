@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-22T19:48:17.487302+00:00",
-  "generated_date": "Tuesday, 22 December 2026",
-  "briefing": "Sales intelligence tracked 245 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: PRÉS Protein Coffee Closes $7M Seed Funding Round - BevNET.com.",
+  "generated_at": "2026-12-23T11:57:32.021304+00:00",
+  "generated_date": "Wednesday, 23 December 2026",
+  "briefing": "Sales intelligence tracked 250 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: Splendid Drinks stellt Insolvenzantrag - Getränke News.",
   "signals": {
-    "usa": "Carbonated trending. (50 items)",
+    "usa": "Sugar Free trending. (50 items)",
     "germany": "Premium trending. (50 items)",
-    "france": "Rtd trending. (32 items)",
-    "spain": "Rtd trending. (31 items)",
-    "italy": "Rtd trending. (32 items)",
-    "austria": "Rtd trending. (50 items)"
+    "france": "Rtd trending. (34 items)",
+    "spain": "Rtd trending. (33 items)",
+    "italy": "Rtd trending. (33 items)",
+    "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 245,
+    "total_articles_analyzed": 250,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 146,
-      "launch": 37,
+      "trend": 144,
+      "launch": 35,
+      "innovation": 18,
       "regulatory": 17,
-      "innovation": 17,
-      "rtd": 16,
-      "functional": 12,
+      "supply_chain": 16,
+      "rtd": 14,
       "premium": 12,
-      "supply_chain": 11,
-      "carbonated": 10,
-      "competitor": 8
+      "functional": 12,
+      "competitor": 12,
+      "carbonated": 8
     }
   }
 }
