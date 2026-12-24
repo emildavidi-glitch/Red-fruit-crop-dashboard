@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-24T12:03:12.796270+00:00",
+  "generated_at": "2026-12-24T19:23:01.716707+00:00",
   "generated_date": "Thursday, 24 December 2026",
-  "briefing": "Sales intelligence tracked 256 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com.",
+  "briefing": "Sales intelligence tracked 241 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: From regulatory scrutiny to retail price wars: What’s next for food and beverage? - FoodNavigator.co.",
   "signals": {
-    "usa": "Protein trending. (50 items)",
+    "usa": "Carbonated trending. (50 items)",
     "germany": "Premium trending. (50 items)",
-    "france": "Rtd trending. (36 items)",
-    "spain": "Rtd trending. (35 items)",
-    "italy": "Rtd trending. (35 items)",
+    "france": "Functional trending. (31 items)",
+    "spain": "Functional trending. (30 items)",
+    "italy": "Functional trending. (30 items)",
     "austria": "Premium trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 256,
+    "total_articles_analyzed": 241,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 145,
-      "launch": 40,
-      "regulatory": 21,
-      "supply_chain": 15,
-      "innovation": 15,
-      "rtd": 12,
-      "competitor": 12,
-      "premium": 11,
-      "functional": 10,
-      "macro": 6
+      "trend": 140,
+      "launch": 34,
+      "regulatory": 24,
+      "innovation": 17,
+      "premium": 13,
+      "functional": 11,
+      "rtd": 10,
+      "carbonated": 10,
+      "supply_chain": 9,
+      "macro": 8
     }
   }
 }
