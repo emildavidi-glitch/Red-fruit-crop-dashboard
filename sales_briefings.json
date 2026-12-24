@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:27:21.559379+00:00",
+  "generated_at": "2026-12-24T12:03:12.796270+00:00",
   "window_days": 28,
   "regions": {
     "usa": {
@@ -21,31 +21,47 @@
           "confidence": "medium"
         },
         {
+          "headline": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "detail": "New beverage launches: Ole Smoky, Bijou, Vidrate and more BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "DZN Announces Florida Launch of Its Refrigerated Chocolate Egg White Protein Drink in Early 2027 - BevNET.com",
+          "detail": "DZN Announces Florida Launch of Its Refrigerated Chocolate Egg White Protein Drink in Early 2027 BevNET.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGRmVW5rN0R5bXptRk9KRURwWHZCb1lYdmdRM25jcE5DUi1HdVd6WmVldmNRdzJKUW5NanFpc0c2THZ1S0xWb3RhLVd5dFdJeWxUS3gyWjNpZVoxdTJKYkxNOGFVYXJnSjU5RHQxdTdIbTFianVVOFR5QzExZDNhZG02dDJLUkJIYzZxaERwMTNpR3M2VC1ON05QRzlXUFFYZi1qanRaM19pQ0V6RnFqdEdCTjhrSGFZUTkwLWhFZ3JJdjFlSTNoR3JKUjVPUQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "Hemp THC Federal Ban Now in Effect - Beverage-Digest",
           "detail": "Hemp THC Federal Ban Now in Effect Beverage-Digest",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVdiaHV0ckhYSV83Nm1BN0ZXUnRtbnViaS1jM2l6ekZKMzktRTc5aFRKcGZXQkdmS055X1RSWmh3dTh1SzRZLVN2d2JFZEZTTkhkazNJYVE1YWhFWS04WFNCNG5sOFVsX0dMYU1zODE4ZDZkTFh1Q0ptbUp6c2tTLUdFVFJNMzQ?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-          "detail": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
-          "evidence_urls": [
-            "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Banfi Announces New Distribution Partnership with Manhattan Beer & Beverage Distributors in New York - BevNET.com",
-          "detail": "Banfi Announces New Distribution Partnership with Manhattan Beer & Beverage Distributors in New York BevNET.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlZKTzhCNnJDcVIzUkUxaHlUV3NsLVBCeTBVT21menRTcWg3MjFxRWpHTEQ2OU9YNFJyVGU5X2RMa3htbktPTHo2RUN1QnJ4MEVKLUJvWTRZYWpSaTZoUkdydTBlSlViVVRwYUw2VFhqNkxlLUV6aE04eGpneGtsYjFFU3R3SG0tRnl1Y0ppU2IxRFpmZE5xdEtqT3ZZSDZ0b1FxaWJYTlVBWHNwT0xTVXo5VVAtTnNPc0RENUd6U1pvR1lKQXFSWncyRWxiLUVoWFE?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+          "date": "2026-12-24T07:43:31+00:00"
+        },
+        {
+          "title": "DZN Announces Florida Launch of Its Refrigerated Chocolate Egg White Protein Drink in Early 2027 - BevNET.com",
+          "company": "Unknown",
+          "product": "protein",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGRmVW5rN0R5bXptRk9KRURwWHZCb1lYdmdRM25jcE5DUi1HdVd6WmVldmNRdzJKUW5NanFpc0c2THZ1S0xWb3RhLVd5dFdJeWxUS3gyWjNpZVoxdTJKYkxNOGFVYXJnSjU5RHQxdTdIbTFianVVOFR5QzExZDNhZG02dDJLUkJIYzZxaERwMTNpR3M2VC1ON05QRzlXUFFYZi1qanRaM19pQ0V6RnFqdEdCTjhrSGFZUTkwLWhFZ3JJdjFlSTNoR3JKUjVPUQ?oc=5",
+          "date": "2026-12-24T00:23:28+00:00"
+        },
         {
           "title": "General Mills innovation pays off, but company ‘must do better’",
           "company": "Unknown",
@@ -69,22 +85,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
           "date": "2026-12-18T18:20:58+00:00"
-        },
-        {
-          "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
-          "company": "Coca-Cola",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-          "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Leftovers: General Mills goes big with Shaq | International Delight gets real",
-          "company": "Unknown",
-          "product": "sugar_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://www.fooddive.com/news/leftovers-shaquille-oneal-general-mills-real-international-delight-danone-tru-fru-cherry-truffles/886287/",
-          "date": "2026-12-18T10:06:00-05:00"
         }
       ],
       "competitor_moves": [
@@ -145,13 +145,22 @@
       "pricing_promotions": [
         {
           "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-          "what_changed": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+          "what_changed": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
           "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
           "evidence_url": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
           "date": "2026-12-22T15:19:00-05:00"
         }
       ],
       "signals": [
+        {
+          "signal": "Protein trending in United States",
+          "explanation": "2 articles mention protein in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "protein"
+          ],
+          "confidence": "medium"
+        },
         {
           "signal": "Sugar Free trending in United States",
           "explanation": "2 articles mention sugar free in the last 28 days",
@@ -163,12 +172,12 @@
         },
         {
           "signal": "Hydration trending in United States",
-          "explanation": "2 articles mention hydration in the last 28 days",
-          "support_count": 2,
+          "explanation": "1 articles mention hydration in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
             "hydration"
           ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Premium trending in United States",
@@ -180,20 +189,11 @@
           "confidence": "low"
         },
         {
-          "signal": "Rtd trending in United States",
-          "explanation": "1 articles mention rtd in the last 28 days",
+          "signal": "Energy trending in United States",
+          "explanation": "1 articles mention energy in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "low"
-        },
-        {
-          "signal": "Protein trending in United States",
-          "explanation": "1 articles mention protein in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "protein"
+            "energy"
           ],
           "confidence": "low"
         }
@@ -203,9 +203,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in United States — ask about shelf space for new formats",
           "supporting_evidence_urls": [
-            "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUm5oMlVNWm9kOVFhTVYtSkgzV3A5V0dmUkU2NDh1TEQyUFNyZHpVY0lYLU1QTUVVNllOdVY4Y3ZLdlRaOGtES1NTbUtmZEFlSkxwd01TNE1VY0dpQ2NEeHd6cF9KcER5bGV3X3NEb2xQWVoya19yc1pDMFZYRk9TeUE4eUt0d2lJcFE?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGRmVW5rN0R5bXptRk9KRURwWHZCb1lYdmdRM25jcE5DUi1HdVd6WmVldmNRdzJKUW5NanFpc0c2THZ1S0xWb3RhLVd5dFdJeWxUS3gyWjNpZVoxdTJKYkxNOGFVYXJnSjU5RHQxdTdIbTFianVVOFR5QzExZDNhZG02dDJLUkJIYzZxaERwMTNpR3M2VC1ON05QRzlXUFFYZi1qanRaM19pQ0V6RnFqdEdCTjhrSGFZUTkwLWhFZ3JJdjFlSTNoR3JKUjVPUQ?oc=5",
+            "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/"
           ]
         },
         {
@@ -224,9 +224,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
-            "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUm5oMlVNWm9kOVFhTVYtSkgzV3A5V0dmUkU2NDh1TEQyUFNyZHpVY0lYLU1QTUVVNllOdVY4Y3ZLdlRaOGtES1NTbUtmZEFlSkxwd01TNE1VY0dpQ2NEeHd6cF9KcER5bGV3X3NEb2xQWVoya19yc1pDMFZYRk9TeUE4eUt0d2lJcFE?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGRmVW5rN0R5bXptRk9KRURwWHZCb1lYdmdRM25jcE5DUi1HdVd6WmVldmNRdzJKUW5NanFpc0c2THZ1S0xWb3RhLVd5dFdJeWxUS3gyWjNpZVoxdTJKYkxNOGFVYXJnSjU5RHQxdTdIbTFianVVOFR5QzExZDNhZG02dDJLUkJIYzZxaERwMTNpR3M2VC1ON05QRzlXUFFYZi1qanRaM19pQ0V6RnFqdEdCTjhrSGFZUTkwLWhFZ3JJdjFlSTNoR3JKUjVPUQ?oc=5",
+            "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/"
           ]
         },
         {
@@ -248,6 +248,14 @@
           "detail": "González Byass strikes debt deal with banks Just Drinks",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "detail": "New beverage launches: Ole Smoky, Bijou, Vidrate and more BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5"
           ],
           "confidence": "medium"
         },
@@ -274,17 +282,17 @@
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+          "date": "2026-12-24T07:43:31+00:00"
+        },
         {
           "title": "Zwei Giants, eine Box: Niklas Süle und Gabriel Clemens launchen Limited Edition - about-drinks.com",
           "company": "Unknown",
@@ -316,14 +324,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5",
           "date": "2026-12-15T07:23:03+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
         }
       ],
       "competitor_moves": [
@@ -411,9 +411,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in Germany — ask about shelf space for new formats",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5VTXhSeTJxb293RXFER180bTZpX1QzeG5XQnFwcTM1dExKTF81M0xNYkpjSmVna0xyY084Q085aE90QWl1UzRaYlRyaDJ5OUhITzdsM0NQWHVJREVuUUtCMFFDcEF6TzZsVHRRYzg1QVZfalB3WU1uUFZUd3ctWC1BSzhNcnJaVGFLYXNJZVZrQm1weGJnV2FTVnlybkR2Y2FXelhCcTFIeVU2?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
           ]
         },
         {
@@ -440,9 +440,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5VTXhSeTJxb293RXFER180bTZpX1QzeG5XQnFwcTM1dExKTF81M0xNYkpjSmVna0xyY084Q085aE90QWl1UzRaYlRyaDJ5OUhITzdsM0NQWHVJREVuUUtCMFFDcEF6TzZsVHRRYzg1QVZfalB3WU1uUFZUd3ctWC1BSzhNcnJaVGFLYXNJZVZrQm1weGJnV2FTVnlybkR2Y2FXelhCcTFIeVU2?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
           ]
         },
         {
@@ -464,6 +464,14 @@
           "detail": "González Byass strikes debt deal with banks Just Drinks",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "detail": "New beverage launches: Ole Smoky, Bijou, Vidrate and more BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5"
           ],
           "confidence": "medium"
         },
@@ -490,17 +498,17 @@
             "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+          "date": "2026-12-24T07:43:31+00:00"
+        },
         {
           "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
           "company": "Unknown",
@@ -518,20 +526,20 @@
           "date": "2026-12-18T16:32:43+00:00"
         },
         {
+          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
+          "date": "2026-12-09T08:00:00+00:00"
+        },
+        {
           "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
           "company": "Unknown",
           "product": "functional, premium",
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
           "date": "2026-12-04T11:39:47+00:00"
-        },
-        {
-          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "rtd, alcohol_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
       "competitor_moves": [
@@ -626,11 +634,11 @@
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "4 new product launches in France — ask about shelf space for new formats",
+          "pitch": "5 new product launches in France — ask about shelf space for new formats",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -654,12 +662,12 @@
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 4 new launches for competitive overlap",
+          "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -681,6 +689,14 @@
           "detail": "González Byass strikes debt deal with banks Just Drinks",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "detail": "New beverage launches: Ole Smoky, Bijou, Vidrate and more BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5"
           ],
           "confidence": "medium"
         },
@@ -707,17 +723,17 @@
             "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+          "date": "2026-12-24T07:43:31+00:00"
+        },
         {
           "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
           "company": "Unknown",
@@ -735,20 +751,20 @@
           "date": "2026-12-18T16:32:43+00:00"
         },
         {
+          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
+          "date": "2026-12-09T08:00:00+00:00"
+        },
+        {
           "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
           "company": "Unknown",
           "product": "functional, premium",
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
           "date": "2026-12-04T11:39:47+00:00"
-        },
-        {
-          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "rtd, alcohol_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
       "competitor_moves": [
@@ -843,11 +859,11 @@
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "4 new product launches in Spain — ask about shelf space for new formats",
+          "pitch": "5 new product launches in Spain — ask about shelf space for new formats",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -871,12 +887,12 @@
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 4 new launches for competitive overlap",
+          "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -898,6 +914,14 @@
           "detail": "González Byass strikes debt deal with banks Just Drinks",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "detail": "New beverage launches: Ole Smoky, Bijou, Vidrate and more BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5"
           ],
           "confidence": "medium"
         },
@@ -924,17 +948,17 @@
             "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+          "date": "2026-12-24T07:43:31+00:00"
+        },
         {
           "title": "Cobblestone to launch Indian single malt brand Akasha - Just Drinks",
           "company": "Unknown",
@@ -952,20 +976,20 @@
           "date": "2026-12-18T16:32:43+00:00"
         },
         {
+          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
+          "date": "2026-12-09T08:00:00+00:00"
+        },
+        {
           "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
           "company": "Unknown",
           "product": "functional, premium",
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
           "date": "2026-12-04T11:39:47+00:00"
-        },
-        {
-          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "rtd, alcohol_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
       "competitor_moves": [
@@ -1060,11 +1084,11 @@
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "4 new product launches in Italy — ask about shelf space for new formats",
+          "pitch": "5 new product launches in Italy — ask about shelf space for new formats",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -1088,12 +1112,12 @@
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 4 new launches for competitive overlap",
+          "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -1115,6 +1139,14 @@
           "detail": "González Byass strikes debt deal with banks Just Drinks",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "detail": "New beverage launches: Ole Smoky, Bijou, Vidrate and more BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5"
           ],
           "confidence": "medium"
         },
@@ -1141,17 +1173,17 @@
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
           ],
           "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
-          ],
-          "confidence": "medium"
         }
       ],
       "key_launches": [
+        {
+          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
+          "date": "2026-12-24T07:43:31+00:00"
+        },
         {
           "title": "Zwei Giants, eine Box: Niklas Süle und Gabriel Clemens launchen Limited Edition - about-drinks.com",
           "company": "Unknown",
@@ -1183,14 +1215,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JTS05pY1hzN3JfYjJ4QldEb2UtUGQ0aG1RcjdHQ19BNTkyT1VGXzJPbnZyM3ZscGY3c2dqRmI4SE9PeW4zamlOT2duaTFBYy1ZWHU0V1lxR3pLRUtmT3dZLVdnSDBzN0R1SmZkYjN2ZTVTSEZ0TVNMUm0zNGFTWUNxT1FaZWk2ZllmUG1DZVBFX2Iy?oc=5",
           "date": "2026-12-15T07:23:03+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
         }
       ],
       "competitor_moves": [
@@ -1255,20 +1279,20 @@
           "confidence": "medium"
         },
         {
-          "signal": "Carbonated trending in Austria",
-          "explanation": "2 articles mention carbonated in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "carbonated"
-          ],
-          "confidence": "medium"
-        },
-        {
           "signal": "Rtd trending in Austria",
           "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
             "rtd"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Carbonated trending in Austria",
+          "explanation": "1 articles mention carbonated in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "carbonated"
           ],
           "confidence": "low"
         }
@@ -1278,9 +1302,9 @@
           "customer_type": "retail",
           "pitch": "5 new product launches in Austria — ask about shelf space for new formats",
           "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5VTXhSeTJxb293RXFER180bTZpX1QzeG5XQnFwcTM1dExKTF81M0xNYkpjSmVna0xyY084Q085aE90QWl1UzRaYlRyaDJ5OUhITzdsM0NQWHVJREVuUUtCMFFDcEF6TzZsVHRRYzg1QVZfalB3WU1uUFZUd3ctWC1BSzhNcnJaVGFLYXNJZVZrQm1weGJnV2FTVnlybkR2Y2FXelhCcTFIeVU2?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
           ]
         },
         {
@@ -1307,9 +1331,9 @@
           "action": "Review 5 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5VTXhSeTJxb293RXFER180bTZpX1QzeG5XQnFwcTM1dExKTF81M0xNYkpjSmVna0xyY084Q085aE90QWl1UzRaYlRyaDJ5OUhITzdsM0NQWHVJREVuUUtCMFFDcEF6TzZsVHRRYzg1QVZfalB3WU1uUFZUd3ctWC1BSzhNcnJaVGFLYXNJZVZrQm1weGJnV2FTVnlybkR2Y2FXelhCcTFIeVU2?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHltSzhYQkNxdjlaT1ZiTU50ZnJzQjhRZG10ODE4SXNzNHkxNXFHQWVHMGQwdzFGVnR2MG5pQnFwRkIxRHRGMFNNcXpOdkFQOTFqVEsxbWJBU0hOTm5hOHRYdVlGVjJNdUZ2UGpOYlNKRGNGRC1rYWdkRlBoaW16TFJfN3FhWS0xQWR1WU9RVy0?oc=5"
           ]
         },
         {
