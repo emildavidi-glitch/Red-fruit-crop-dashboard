@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:23:01.716707+00:00",
+  "generated_at": "2026-12-25T11:54:09.685604+00:00",
   "window_days": 28,
   "regions": {
     "usa": {
@@ -180,20 +180,20 @@
           "confidence": "medium"
         },
         {
+          "signal": "Functional trending in United States",
+          "explanation": "2 articles mention functional in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "functional"
+          ],
+          "confidence": "medium"
+        },
+        {
           "signal": "Rtd trending in United States",
           "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
             "rtd"
-          ],
-          "confidence": "low"
-        },
-        {
-          "signal": "Hydration trending in United States",
-          "explanation": "1 articles mention hydration in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "hydration"
           ],
           "confidence": "low"
         }
@@ -215,6 +215,14 @@
             "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRDNwR1Z2R1NmVFdKTUI0UTNzZnhZcXNxTkU5VkgwTGEwaTc1am1UdG1Oaksxd1ZNR004MGNfU1puZERJakMwZ3FDQktCVE1GRDFkQmRjNXpNZUdHdjNFdEgtZjAtTERsRFFHRHotYVRDWWhFdHQzbg?oc=5",
             "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW1FNmJaVGlqcWVidWpRZ2tKMmV5MGktcl85VEtTc3lkMU5NemNFbUEzN3N0NU9vOUNFNlBNU1FqX2NtYV9BRzEta2g0UXNZRUJtUnBWanV5M3JaZlkwcnpnT2hJTEZtM0VxV2VMaV84aG9SazZlTkU4SEtXMlZ5RmZpM1RqNXZqNHEwQVJRYS1ybmZhUzVKclFQRlowR1pTV18w?oc=5",
             "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVdiaHV0ckhYSV83Nm1BN0ZXUnRtbnViaS1jM2l6ekZKMzktRTc5aFRKcGZXQkdmS055X1RSWmh3dTh1SzRZLVN2d2JFZEZTTkhkazNJYVE1YWhFWS04WFNCNG5sOFVsX0dMYU1zODE4ZDZkTFh1Q0ptbUp6c2tTLUdFVFJNMzQ?oc=5"
+          ]
+        },
+        {
+          "customer_type": "distributor",
+          "pitch": "Functional beverage demand rising in United States — expand functional SKU range in next order",
+          "supporting_evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
           ]
         }
       ],
@@ -260,6 +268,14 @@
           "confidence": "medium"
         },
         {
+          "headline": "The next protein opportunity: Can brands make protein refreshing? - BeverageDaily.com",
+          "detail": "The next protein opportunity: Can brands make protein refreshing? BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3RWdVMxanJSU3RzakNRZFZuX2p3a3lCWVBwcHdtQzdNWXM5Q295aUMxbmU0S3BCbmYxU1pQOUhBUklraHJLMV90Wk1DZkZfeEJscldNZFZEMDZCOXp6SFhWOG81VTVZU1ZJXzVrNXlLTTBTVG5HRVNGR1QzZFBxanRLTkpDT3BuZjdJUV91bHctam5LUHNNeHpmbS12c3NHYnZUTzlmdGJTVmFIcE80NXUxSQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "Zwei Giants, eine Box: Niklas Süle und Gabriel Clemens launchen Limited Edition - about-drinks.com",
           "detail": "Zwei Giants, eine Box: Niklas Süle und Gabriel Clemens launchen Limited Edition about-drinks.com",
           "evidence_urls": [
@@ -268,18 +284,10 @@
           "confidence": "medium"
         },
         {
-          "headline": "2027 will be a tough year for food and beverage - FoodNavigator.com",
-          "detail": "2027 will be a tough year for food and beverage FoodNavigator.com",
+          "headline": "Varun Beverages pulls out of Dairibord deal - Just Drinks",
+          "detail": "Varun Beverages pulls out of Dairibord deal Just Drinks",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTd6VEZCbm9pNlF2U29Xb08wZjViS3ZxNC1EU21yRGozYm5RX3FFcU9jaUlqMGNjQUwwcVBQMDBQMGdPTkdfNFdHMHZFMXZ5dWJMQWdnNk1McW9qUHMyV3BzcTVuV3Z3TkNzb3BVNld0Y3IwbGljVHJmZ1Z3RDJJMzVnaw?oc=5"
           ],
           "confidence": "medium"
         }
@@ -308,22 +316,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-          "date": "2026-12-09T08:00:00+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
         }
       ],
       "competitor_moves": [
@@ -369,15 +361,6 @@
       "pricing_promotions": [],
       "signals": [
         {
-          "signal": "Premium trending in Germany",
-          "explanation": "3 articles mention premium in the last 28 days",
-          "support_count": 3,
-          "top_keywords": [
-            "premium"
-          ],
-          "confidence": "medium"
-        },
-        {
           "signal": "Functional trending in Germany",
           "explanation": "2 articles mention functional in the last 28 days",
           "support_count": 2,
@@ -396,15 +379,6 @@
           "confidence": "medium"
         },
         {
-          "signal": "Rtd trending in Germany",
-          "explanation": "1 articles mention rtd in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "low"
-        },
-        {
           "signal": "Alcohol Free trending in Germany",
           "explanation": "1 articles mention alcohol free in the last 28 days",
           "support_count": 1,
@@ -412,12 +386,30 @@
             "alcohol_free"
           ],
           "confidence": "low"
+        },
+        {
+          "signal": "Premium trending in Germany",
+          "explanation": "1 articles mention premium in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "premium"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Rtd trending in Germany",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
         }
       ],
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in Germany — ask about shelf space for new formats",
+          "pitch": "3 new product launches in Germany — ask about shelf space for new formats",
           "supporting_evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5VTXhSeTJxb293RXFER180bTZpX1QzeG5XQnFwcTM1dExKTF81M0xNYkpjSmVna0xyY084Q085aE90QWl1UzRaYlRyaDJ5OUhITzdsM0NQWHVJREVuUUtCMFFDcEF6TzZsVHRRYzg1QVZfalB3WU1uUFZUd3ctWC1BSzhNcnJaVGFLYXNJZVZrQm1weGJnV2FTVnlybkR2Y2FXelhCcTFIeVU2?oc=5",
@@ -437,15 +429,15 @@
           "customer_type": "distributor",
           "pitch": "Functional beverage demand rising in Germany — expand functional SKU range in next order",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
           ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 3 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
@@ -484,26 +476,26 @@
           "confidence": "medium"
         },
         {
+          "headline": "The next protein opportunity: Can brands make protein refreshing? - BeverageDaily.com",
+          "detail": "The next protein opportunity: Can brands make protein refreshing? BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3RWdVMxanJSU3RzakNRZFZuX2p3a3lCWVBwcHdtQzdNWXM5Q295aUMxbmU0S3BCbmYxU1pQOUhBUklraHJLMV90Wk1DZkZfeEJscldNZFZEMDZCOXp6SFhWOG81VTVZU1ZJXzVrNXlLTTBTVG5HRVNGR1QzZFBxanRLTkpDT3BuZjdJUV91bHctam5LUHNNeHpmbS12c3NHYnZUTzlmdGJTVmFIcE80NXUxSQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Varun Beverages pulls out of Dairibord deal - Just Drinks",
+          "detail": "Varun Beverages pulls out of Dairibord deal Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTd6VEZCbm9pNlF2U29Xb08wZjViS3ZxNC1EU21yRGozYm5RX3FFcU9jaUlqMGNjQUwwcVBQMDBQMGdPTkdfNFdHMHZFMXZ5dWJMQWdnNk1McW9qUHMyV3BzcTVuV3Z3TkNzb3BVNld0Y3IwbGljVHJmZ1Z3RDJJMzVnaw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "2027 will be a tough year for food and beverage - FoodNavigator.com",
           "detail": "2027 will be a tough year for food and beverage FoodNavigator.com",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
           ],
           "confidence": "medium"
         }
@@ -524,30 +516,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-          "date": "2026-12-09T08:00:00+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
-        },
-        {
-          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "rtd, alcohol_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
       "competitor_moves": [
@@ -595,22 +563,13 @@
           "confidence": "medium"
         },
         {
-          "signal": "Premium trending in France",
-          "explanation": "2 articles mention premium in the last 28 days",
-          "support_count": 2,
+          "signal": "Alcohol Free trending in France",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
-            "premium"
+            "alcohol_free"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in France",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Carbonated trending in France",
@@ -622,11 +581,20 @@
           "confidence": "low"
         },
         {
-          "signal": "Alcohol Free trending in France",
-          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "signal": "Rtd trending in France",
+          "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "alcohol_free"
+            "rtd"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Energy trending in France",
+          "explanation": "1 articles mention energy in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "energy"
           ],
           "confidence": "low"
         }
@@ -634,11 +602,10 @@
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in France — ask about shelf space for new formats",
+          "pitch": "2 new product launches in France — ask about shelf space for new formats",
           "supporting_evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -654,20 +621,19 @@
           "customer_type": "distributor",
           "pitch": "Functional beverage demand rising in France — expand functional SKU range in next order",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
           ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 2 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -701,26 +667,26 @@
           "confidence": "medium"
         },
         {
+          "headline": "The next protein opportunity: Can brands make protein refreshing? - BeverageDaily.com",
+          "detail": "The next protein opportunity: Can brands make protein refreshing? BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3RWdVMxanJSU3RzakNRZFZuX2p3a3lCWVBwcHdtQzdNWXM5Q295aUMxbmU0S3BCbmYxU1pQOUhBUklraHJLMV90Wk1DZkZfeEJscldNZFZEMDZCOXp6SFhWOG81VTVZU1ZJXzVrNXlLTTBTVG5HRVNGR1QzZFBxanRLTkpDT3BuZjdJUV91bHctam5LUHNNeHpmbS12c3NHYnZUTzlmdGJTVmFIcE80NXUxSQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Varun Beverages pulls out of Dairibord deal - Just Drinks",
+          "detail": "Varun Beverages pulls out of Dairibord deal Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTd6VEZCbm9pNlF2U29Xb08wZjViS3ZxNC1EU21yRGozYm5RX3FFcU9jaUlqMGNjQUwwcVBQMDBQMGdPTkdfNFdHMHZFMXZ5dWJMQWdnNk1McW9qUHMyV3BzcTVuV3Z3TkNzb3BVNld0Y3IwbGljVHJmZ1Z3RDJJMzVnaw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "2027 will be a tough year for food and beverage - FoodNavigator.com",
           "detail": "2027 will be a tough year for food and beverage FoodNavigator.com",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
           ],
           "confidence": "medium"
         }
@@ -741,30 +707,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-          "date": "2026-12-09T08:00:00+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
-        },
-        {
-          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "rtd, alcohol_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
       "competitor_moves": [
@@ -812,22 +754,13 @@
           "confidence": "medium"
         },
         {
-          "signal": "Premium trending in Spain",
-          "explanation": "2 articles mention premium in the last 28 days",
-          "support_count": 2,
+          "signal": "Alcohol Free trending in Spain",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
-            "premium"
+            "alcohol_free"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in Spain",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Carbonated trending in Spain",
@@ -839,11 +772,20 @@
           "confidence": "low"
         },
         {
-          "signal": "Alcohol Free trending in Spain",
-          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "signal": "Rtd trending in Spain",
+          "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "alcohol_free"
+            "rtd"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Energy trending in Spain",
+          "explanation": "1 articles mention energy in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "energy"
           ],
           "confidence": "low"
         }
@@ -851,11 +793,10 @@
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in Spain — ask about shelf space for new formats",
+          "pitch": "2 new product launches in Spain — ask about shelf space for new formats",
           "supporting_evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -871,20 +812,19 @@
           "customer_type": "distributor",
           "pitch": "Functional beverage demand rising in Spain — expand functional SKU range in next order",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
           ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 2 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -918,26 +858,26 @@
           "confidence": "medium"
         },
         {
+          "headline": "The next protein opportunity: Can brands make protein refreshing? - BeverageDaily.com",
+          "detail": "The next protein opportunity: Can brands make protein refreshing? BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3RWdVMxanJSU3RzakNRZFZuX2p3a3lCWVBwcHdtQzdNWXM5Q295aUMxbmU0S3BCbmYxU1pQOUhBUklraHJLMV90Wk1DZkZfeEJscldNZFZEMDZCOXp6SFhWOG81VTVZU1ZJXzVrNXlLTTBTVG5HRVNGR1QzZFBxanRLTkpDT3BuZjdJUV91bHctam5LUHNNeHpmbS12c3NHYnZUTzlmdGJTVmFIcE80NXUxSQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Varun Beverages pulls out of Dairibord deal - Just Drinks",
+          "detail": "Varun Beverages pulls out of Dairibord deal Just Drinks",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTd6VEZCbm9pNlF2U29Xb08wZjViS3ZxNC1EU21yRGozYm5RX3FFcU9jaUlqMGNjQUwwcVBQMDBQMGdPTkdfNFdHMHZFMXZ5dWJMQWdnNk1McW9qUHMyV3BzcTVuV3Z3TkNzb3BVNld0Y3IwbGljVHJmZ1Z3RDJJMzVnaw?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "2027 will be a tough year for food and beverage - FoodNavigator.com",
           "detail": "2027 will be a tough year for food and beverage FoodNavigator.com",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
           ],
           "confidence": "medium"
         }
@@ -958,30 +898,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-          "date": "2026-12-09T08:00:00+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
-        },
-        {
-          "title": "New beverage launches: From premium whisky to alcohol-free RTDs - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "rtd, alcohol_free",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEhMamFCOXhKS0UtYW9wVTRhWjlQMmpUSVlGajUzOTYxazl4SkJRU3NTY3FXZUFycTF5blJsamd5X1VZZWZqYUhsTHAyYVpSVGE0ZUR1eC1XbzRuZUNYcW12OE0xcEgtNkQyS2llZ1JpdlAxdjNqQ2F4bWt2dkM4R2MtT2V1OG9RWGRLZm9iTjd5NWhESHNxY2dsSm1NcUZPNkdEemc5OWd0dw?oc=5",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
       "competitor_moves": [
@@ -1029,22 +945,13 @@
           "confidence": "medium"
         },
         {
-          "signal": "Premium trending in Italy",
-          "explanation": "2 articles mention premium in the last 28 days",
-          "support_count": 2,
+          "signal": "Alcohol Free trending in Italy",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
           "top_keywords": [
-            "premium"
+            "alcohol_free"
           ],
-          "confidence": "medium"
-        },
-        {
-          "signal": "Rtd trending in Italy",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
+          "confidence": "low"
         },
         {
           "signal": "Carbonated trending in Italy",
@@ -1056,11 +963,20 @@
           "confidence": "low"
         },
         {
-          "signal": "Alcohol Free trending in Italy",
-          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "signal": "Rtd trending in Italy",
+          "explanation": "1 articles mention rtd in the last 28 days",
           "support_count": 1,
           "top_keywords": [
-            "alcohol_free"
+            "rtd"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Energy trending in Italy",
+          "explanation": "1 articles mention energy in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "energy"
           ],
           "confidence": "low"
         }
@@ -1068,11 +984,10 @@
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in Italy — ask about shelf space for new formats",
+          "pitch": "2 new product launches in Italy — ask about shelf space for new formats",
           "supporting_evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -1088,20 +1003,19 @@
           "customer_type": "distributor",
           "pitch": "Functional beverage demand rising in Italy — expand functional SKU range in next order",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
           ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 2 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ]
         },
         {
@@ -1135,6 +1049,14 @@
           "confidence": "medium"
         },
         {
+          "headline": "The next protein opportunity: Can brands make protein refreshing? - BeverageDaily.com",
+          "detail": "The next protein opportunity: Can brands make protein refreshing? BeverageDaily.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3RWdVMxanJSU3RzakNRZFZuX2p3a3lCWVBwcHdtQzdNWXM5Q295aUMxbmU0S3BCbmYxU1pQOUhBUklraHJLMV90Wk1DZkZfeEJscldNZFZEMDZCOXp6SFhWOG81VTVZU1ZJXzVrNXlLTTBTVG5HRVNGR1QzZFBxanRLTkpDT3BuZjdJUV91bHctam5LUHNNeHpmbS12c3NHYnZUTzlmdGJTVmFIcE80NXUxSQ?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
           "headline": "Zwei Giants, eine Box: Niklas Süle und Gabriel Clemens launchen Limited Edition - about-drinks.com",
           "detail": "Zwei Giants, eine Box: Niklas Süle und Gabriel Clemens launchen Limited Edition about-drinks.com",
           "evidence_urls": [
@@ -1143,18 +1065,10 @@
           "confidence": "medium"
         },
         {
-          "headline": "2027 will be a tough year for food and beverage - FoodNavigator.com",
-          "detail": "2027 will be a tough year for food and beverage FoodNavigator.com",
+          "headline": "Varun Beverages pulls out of Dairibord deal - Just Drinks",
+          "detail": "Varun Beverages pulls out of Dairibord deal Just Drinks",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2U1WXowZzN3S1RwOVBuWldFLWktSmdwRURKRkdaUkdfazRUMHRVaTNMRm1oVzdpTXBHTnNSQ3Nrb09sTFJiSVY4Y1BiYmFMR1Q5cFVDcWJXZzhJNmdhSGpHRDVCQXVXZFhfX1pld2lleDVNMmdTWEhPOHRFUDNBNzNINWJaTW9Cb2pMYTk5OUVrQQ?oc=5"
-          ],
-          "confidence": "medium"
-        },
-        {
-          "headline": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition - Just Drinks",
-          "detail": "US DOJ urged to probe brewers over alleged push to restrict THC drinks competition Just Drinks",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWVubE5sYUh1WXpMV2pOM2NiWnllZVR4b3hvLXdfU3JtdFdMUm41T2VXdWpEYlpaZGN5QjEtWF9qbDVkWWFRalRDMkJuVWRnLW9EQzdkVElyREVUOUFRbGtpaDUtX2NIRjVMTjcwZ3ptWVItZEVOb2lwaFRTZDV0cm9BRm4xaGhuc0NwQlR3TVM5Mmp1ZnVBWF9GeXp1TUR1WVRtbHFKZXZta0RhbTQ2dlNIUWM5a3M?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTd6VEZCbm9pNlF2U29Xb08wZjViS3ZxNC1EU21yRGozYm5RX3FFcU9jaUlqMGNjQUwwcVBQMDBQMGdPTkdfNFdHMHZFMXZ5dWJMQWdnNk1McW9qUHMyV3BzcTVuV3Z3TkNzb3BVNld0Y3IwbGljVHJmZ1Z3RDJJMzVnaw?oc=5"
           ],
           "confidence": "medium"
         }
@@ -1183,22 +1097,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5",
           "date": "2026-12-18T16:32:43+00:00"
-        },
-        {
-          "title": "Christmas beverage launches: Dessert flavours and festive twists - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanl6TlVqNElVQXVLZ2FLUW1yMzRwbm44d2FoVHJzMmhBQ21ZTFppSUFHTUZNeHVSbW1Jc05yMDBqVFNJX0VlY09GQkdWeFBPRXBZWUY5N3M3WHc2dGtyYjNMU0R6XzVsSHdyczJOYVVYek9FNmdOeHoxU0RUTi1ueFBValRNcTl5M1VEb1hMbjhQNjNwaWI5VmFPTXAwWkhDOTJtaV9uR1NHQ2c?oc=5",
-          "date": "2026-12-09T08:00:00+00:00"
-        },
-        {
-          "title": "New beverage launches: Luxury Champagne to functional energy - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "functional, premium",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5",
-          "date": "2026-12-04T11:39:47+00:00"
         }
       ],
       "competitor_moves": [
@@ -1244,15 +1142,6 @@
       "pricing_promotions": [],
       "signals": [
         {
-          "signal": "Premium trending in Austria",
-          "explanation": "3 articles mention premium in the last 28 days",
-          "support_count": 3,
-          "top_keywords": [
-            "premium"
-          ],
-          "confidence": "medium"
-        },
-        {
           "signal": "Functional trending in Austria",
           "explanation": "2 articles mention functional in the last 28 days",
           "support_count": 2,
@@ -1271,15 +1160,6 @@
           "confidence": "medium"
         },
         {
-          "signal": "Rtd trending in Austria",
-          "explanation": "2 articles mention rtd in the last 28 days",
-          "support_count": 2,
-          "top_keywords": [
-            "rtd"
-          ],
-          "confidence": "medium"
-        },
-        {
           "signal": "Alcohol Free trending in Austria",
           "explanation": "1 articles mention alcohol free in the last 28 days",
           "support_count": 1,
@@ -1287,12 +1167,30 @@
             "alcohol_free"
           ],
           "confidence": "low"
+        },
+        {
+          "signal": "Premium trending in Austria",
+          "explanation": "1 articles mention premium in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "premium"
+          ],
+          "confidence": "low"
+        },
+        {
+          "signal": "Rtd trending in Austria",
+          "explanation": "1 articles mention rtd in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "rtd"
+          ],
+          "confidence": "low"
         }
       ],
       "talking_points": [
         {
           "customer_type": "retail",
-          "pitch": "5 new product launches in Austria — ask about shelf space for new formats",
+          "pitch": "3 new product launches in Austria — ask about shelf space for new formats",
           "supporting_evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
             "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5VTXhSeTJxb293RXFER180bTZpX1QzeG5XQnFwcTM1dExKTF81M0xNYkpjSmVna0xyY084Q085aE90QWl1UzRaYlRyaDJ5OUhITzdsM0NQWHVJREVuUUtCMFFDcEF6TzZsVHRRYzg1QVZfalB3WU1uUFZUd3ctWC1BSzhNcnJaVGFLYXNJZVZrQm1weGJnV2FTVnlybkR2Y2FXelhCcTFIeVU2?oc=5",
@@ -1312,15 +1210,15 @@
           "customer_type": "distributor",
           "pitch": "Functional beverage demand rising in Austria — expand functional SKU range in next order",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRk9JSGszczdJcEJzdmx1UXFwVnhYOFhiNVBxX2FxRC01VVZNVGxkR01NdTR2NVhmcERBSFVJa3lyc21pRmF5aGNDdkUyc1hxR0hfaHAzWko5OHpCc0pQX1FCckNkT1hhdHdhVXhhMWRhTzVHMW41aGVRM0ZSLU9OcXlSNUc1SFEzSk9SZGRrd21uZTdHbHdmWk15NXYwbFd1?oc=5"
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxvaEo4QkxTdlhiVXRNTzlFaDFCU2t1UV9nUWs1TlpmZ0N0ME1PR3ZUY0xWRGY0Q2ppRjgzUkowNzNzQnpvSjhnSEZXdTlvVEdyaWE3QVRxQ1g1SlFyYjBJZVU0ZjhjNmk0azIwdndUZUp4cjZCNjZXWTJCMEhxb2xEZkJFaS1RcGN4aHhoN1VxektxZHM2ajBMeGE?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJ0MUtHenNNNG5WajhMNFFoVEZhWHZtTkE0eXZJbGtvUDBWRmRRcGRJTEdTdVpaM1VJQllQSk9vWnlxbEE0RWJUdVJqOU4wM1IzdHB4YUljX001U0VpUEUxUTJ4N1ZpSDR5VWxvRmoyLUJoZTRZajhONjliLTVwRzltWjlDdlZDeVpZQjlTdE9WSXV6cU50aWw2R1R0VkNyekx4XzU0dlpoSHBQLXc?oc=5"
           ]
         }
       ],
       "recommended_actions": [
         {
           "owner": "sales",
-          "action": "Review 5 new launches for competitive overlap",
+          "action": "Review 3 new launches for competitive overlap",
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
