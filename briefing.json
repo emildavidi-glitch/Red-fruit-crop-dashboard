@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-25T11:54:09.685604+00:00",
+  "generated_at": "2026-12-25T19:11:38.833105+00:00",
   "generated_date": "Friday, 25 December 2026",
-  "briefing": "Sales intelligence tracked 247 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; regulatory changes reshaping strategies; innovation trending. Latest: From regulatory scrutiny to retail price wars: What’s next for food and beverage? - FoodNavigator.co.",
+  "briefing": "Sales intelligence tracked 250 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; regulatory changes reshaping strategies; innovation trending. Latest: From regulatory scrutiny to retail price wars: What’s next for food and beverage? - FoodNavigator.co.",
   "signals": {
     "usa": "Carbonated trending. (50 items)",
     "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (33 items)",
-    "spain": "Functional trending. (32 items)",
-    "italy": "Functional trending. (32 items)",
+    "france": "Functional trending. (34 items)",
+    "spain": "Functional trending. (33 items)",
+    "italy": "Functional trending. (33 items)",
     "austria": "Functional trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 247,
+    "total_articles_analyzed": 250,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 154,
-      "regulatory": 24,
-      "innovation": 23,
-      "launch": 18,
+      "trend": 146,
+      "regulatory": 29,
+      "innovation": 28,
+      "launch": 19,
       "supply_chain": 13,
-      "functional": 12,
+      "functional": 13,
       "carbonated": 10,
-      "competitor": 7,
       "rtd": 6,
-      "alcohol_free": 6
+      "alcohol_free": 6,
+      "competitor": 6
     }
   }
 }
