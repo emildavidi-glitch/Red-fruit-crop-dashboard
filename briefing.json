@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-25T19:11:38.833105+00:00",
-  "generated_date": "Friday, 25 December 2026",
-  "briefing": "Sales intelligence tracked 250 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; regulatory changes reshaping strategies; innovation trending. Latest: From regulatory scrutiny to retail price wars: What’s next for food and beverage? - FoodNavigator.co.",
+  "generated_at": "2026-12-26T11:24:33.765037+00:00",
+  "generated_date": "Saturday, 26 December 2026",
+  "briefing": "Sales intelligence tracked 235 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; regulatory changes reshaping strategies; new product launches intensifying. Latest: Sponsored Workshop: Map the Feeling, Build the Beverage - A Hands-On Functional RTD Workshop - BevNE.",
   "signals": {
-    "usa": "Carbonated trending. (50 items)",
-    "germany": "Functional trending. (50 items)",
-    "france": "Functional trending. (34 items)",
-    "spain": "Functional trending. (33 items)",
-    "italy": "Functional trending. (33 items)",
-    "austria": "Functional trending. (50 items)"
+    "usa": "Functional trending. (50 items)",
+    "germany": "Carbonated trending. (50 items)",
+    "france": "Functional trending. (29 items)",
+    "spain": "Functional trending. (28 items)",
+    "italy": "Functional trending. (28 items)",
+    "austria": "Carbonated trending. (50 items)"
   },
   "meta": {
-    "total_articles_analyzed": 250,
+    "total_articles_analyzed": 235,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 146,
-      "regulatory": 29,
-      "innovation": 28,
-      "launch": 19,
-      "supply_chain": 13,
-      "functional": 13,
+      "trend": 151,
+      "regulatory": 23,
+      "launch": 20,
+      "innovation": 19,
       "carbonated": 10,
-      "rtd": 6,
-      "alcohol_free": 6,
-      "competitor": 6
+      "functional": 9,
+      "rtd": 7,
+      "supply_chain": 7,
+      "competitor": 6,
+      "macro": 6
     }
   }
 }
