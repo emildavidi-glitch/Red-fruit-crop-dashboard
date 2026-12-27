@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-26T17:55:09.691016+00:00",
-  "generated_date": "Saturday, 26 December 2026",
-  "briefing": "Sales intelligence tracked 238 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: Sponsored Workshop: Map the Feeling, Build the Beverage - A Hands-On Functional RTD Workshop - BevNE.",
+  "generated_at": "2026-12-27T11:32:33.712748+00:00",
+  "generated_date": "Sunday, 27 December 2026",
+  "briefing": "Sales intelligence tracked 224 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; innovation trending. Latest: Peach Lemonade THC Seltzer 30 mg (Tennessee Only) — Legally Highest THC Seltzer - BevNET.com.",
   "signals": {
-    "usa": "Functional trending. (50 items)",
-    "germany": "Carbonated trending. (50 items)",
-    "france": "Functional trending. (30 items)",
-    "spain": "Functional trending. (29 items)",
-    "italy": "Functional trending. (29 items)",
-    "austria": "Carbonated trending. (50 items)"
+    "usa": "Carbonated trending. (50 items)",
+    "germany": "Carbonated trending. (48 items)",
+    "france": "Functional trending. (27 items)",
+    "spain": "Functional trending. (26 items)",
+    "italy": "Functional trending. (26 items)",
+    "austria": "Carbonated trending. (47 items)"
   },
   "meta": {
-    "total_articles_analyzed": 238,
+    "total_articles_analyzed": 224,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 136,
+      "trend": 133,
       "launch": 26,
-      "innovation": 25,
-      "regulatory": 23,
+      "innovation": 19,
+      "regulatory": 18,
+      "carbonated": 13,
       "supply_chain": 13,
-      "carbonated": 10,
-      "functional": 9,
-      "rtd": 7,
+      "functional": 8,
       "competitor": 6,
-      "macro": 6
+      "macro": 6,
+      "rtd": 5
     }
   }
 }
