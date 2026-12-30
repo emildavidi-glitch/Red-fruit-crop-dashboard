@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T20:37:21.317300+00:00",
-  "generated_date": "Tuesday, 29 December 2026",
-  "briefing": "Sales intelligence tracked 227 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: St. Louis, It's Time to Pop Off: Vita Pop Launches with Keg1 and Robert “Chick” Fritz in Schnucks St.",
+  "generated_at": "2026-12-30T12:29:21.340606+00:00",
+  "generated_date": "Wednesday, 30 December 2026",
+  "briefing": "Sales intelligence tracked 232 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: The drinks industry stories that defined 2026 - Just Drinks.",
   "signals": {
     "usa": "Carbonated trending. (50 items)",
-    "germany": "Carbonated trending. (47 items)",
-    "france": "Functional trending. (29 items)",
-    "spain": "Functional trending. (28 items)",
-    "italy": "Functional trending. (28 items)",
-    "austria": "Carbonated trending. (45 items)"
+    "germany": "Premium trending. (46 items)",
+    "france": "Functional trending. (31 items)",
+    "spain": "Functional trending. (30 items)",
+    "italy": "Functional trending. (30 items)",
+    "austria": "Premium trending. (45 items)"
   },
   "meta": {
-    "total_articles_analyzed": 227,
+    "total_articles_analyzed": 232,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 144,
-      "launch": 26,
+      "trend": 134,
+      "launch": 35,
       "regulatory": 18,
+      "macro": 14,
       "innovation": 13,
-      "carbonated": 11,
-      "macro": 8,
+      "functional": 13,
+      "carbonated": 10,
       "supply_chain": 8,
-      "functional": 8,
-      "rtd": 6,
-      "competitor": 6
+      "premium": 8,
+      "rtd": 6
     }
   }
 }
