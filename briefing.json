@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30T12:29:21.340606+00:00",
+  "generated_at": "2026-12-30T20:02:54.715935+00:00",
   "generated_date": "Wednesday, 30 December 2026",
-  "briefing": "Sales intelligence tracked 232 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: The drinks industry stories that defined 2026 - Just Drinks.",
+  "briefing": "Sales intelligence tracked 230 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: Saffronate Expands Wholesale Availability Through UNFI Endless Aisle, Introducing Saffron-Infused Co.",
   "signals": {
-    "usa": "Carbonated trending. (50 items)",
-    "germany": "Premium trending. (46 items)",
+    "usa": "Rtd trending. (50 items)",
+    "germany": "Premium trending. (45 items)",
     "france": "Functional trending. (31 items)",
     "spain": "Functional trending. (30 items)",
     "italy": "Functional trending. (30 items)",
-    "austria": "Premium trending. (45 items)"
+    "austria": "Premium trending. (44 items)"
   },
   "meta": {
-    "total_articles_analyzed": 232,
+    "total_articles_analyzed": 230,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 134,
-      "launch": 35,
+      "trend": 127,
+      "launch": 40,
       "regulatory": 18,
-      "macro": 14,
+      "macro": 13,
       "innovation": 13,
       "functional": 13,
       "carbonated": 10,
+      "rtd": 8,
       "supply_chain": 8,
-      "premium": 8,
-      "rtd": 6
+      "premium": 8
     }
   }
 }
