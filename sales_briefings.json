@@ -1,17 +1,9 @@
 {
-  "generated_at": "2027-01-01T20:39:57.045831+00:00",
+  "generated_at": "2027-01-02T11:54:31.524276+00:00",
   "window_days": 28,
   "regions": {
     "usa": {
       "executive_summary": [
-        {
-          "headline": "SipScale Opens Beta to Help Independent Beverage Brands Plan Sales, Price Deals and Track State Compliance - BevNET.com",
-          "detail": "SipScale Opens Beta to Help Independent Beverage Brands Plan Sales, Price Deals and Track State Compliance BevNET.com",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2dqODJ5Y2VMbHVoWm01eVVzT3B5SHFQTXFlTmo5a2hFOVdJaFRvT2ZGRDN0dHBkdmt2dE80aGkzbW1RcHpNN202TmNJbzkyOVgyVDhXQ2hJcmlWUEZmNGNCenE5VkdIOVZQUDJmSDVZM0hCNlBVWTBaRjlQaW9qRjdrWDJDYnR1YVd0Y1pSR0JwRFd1cUNPaHYzdFdYSWNwRXNnNG9ic2ktY25GS3NfcEVYbkFidU9ReHZBUDhvS2NpbDEwTDE0T05jM2xWcnBJWW52R0E2N1h4dw?oc=5"
-          ],
-          "confidence": "medium"
-        },
         {
           "headline": "Brella Beverage Inc. Announces Acquisition of Zest - BevNET.com",
           "detail": "Brella Beverage Inc. Announces Acquisition of Zest BevNET.com",
@@ -25,6 +17,14 @@
           "detail": "Sap's Launches Natural Grocers across the Mountain West BevNET.com",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGFTWk8ybzc2SEFHZXluXy1EVldwSzE3WkFxMzZmRVJFN01JYURfSFBkQnVobjEyUk1lOUhuanBtak80ajNFNVBIdjlWOFFLNlNxbmwtdUhfdUtCcTlNSkhGcl9qczUyVFB2Y3R6eVZIYjFMVXoyeXd4SUY0YWJ0QTBjRVRFQzZKSlc0ZTcxZ3VpNUQtWUE?oc=5"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "headline": "Saffronate Expands Wholesale Availability Through UNFI Endless Aisle, Introducing Saffron-Infused Coffee to Retailers - BevNET.com",
+          "detail": "Saffronate Expands Wholesale Availability Through UNFI Endless Aisle, Introducing Saffron-Infused Coffee to Retailers BevNET.com",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFpxV2FxT2VKdHNfd2xkWk1TcHJEcGplUEtXMXNiQlRVc3doUlg2TmpQTXdqSXBvNk5aRUFJcU5oSVNRUVVoM0dFVU42MTFLUThsSWFOQ2tESll1TmlCeERRUUZlMUNaLVN1QUFLTS11aThGbk1SMnpXMjU5TWsyUVJzbk52dFpMdHJ5WmIwbjFhOXBTZ3dPTjJ3YVM2RE1sX3A4QUthVW5NcXBNNFdhYUxJX2tndmVRQWVaLW9sOVZtUDhEa3dhX2JhRzNmaEpXWGFqT3YwZ2tyR3dDM1ljc0tBZTB4cHM?oc=5"
           ],
           "confidence": "medium"
         },
@@ -55,6 +55,14 @@
           "date": "2026-12-30T18:36:53+00:00"
         },
         {
+          "title": "Saffronate Expands Wholesale Availability Through UNFI Endless Aisle, Introducing Saffron-Infused Coffee to Retailers - BevNET.com",
+          "company": "Unknown",
+          "product": "beverage",
+          "angle": "Map against our portfolio for overlap",
+          "evidence_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFpxV2FxT2VKdHNfd2xkWk1TcHJEcGplUEtXMXNiQlRVc3doUlg2TmpQTXdqSXBvNk5aRUFJcU5oSVNRUVVoM0dFVU42MTFLUThsSWFOQ2tESll1TmlCeERRUUZlMUNaLVN1QUFLTS11aThGbk1SMnpXMjU5TWsyUVJzbk52dFpMdHJ5WmIwbjFhOXBTZ3dPTjJ3YVM2RE1sX3A4QUthVW5NcXBNNFdhYUxJX2tndmVRQWVaLW9sOVZtUDhEa3dhX2JhRzNmaEpXWGFqT3YwZ2tyR3dDM1ljc0tBZTB4cHM?oc=5",
+          "date": "2026-12-30T16:13:13+00:00"
+        },
+        {
           "title": "noVice Launches Sparkling Non-Alcoholic Canned Cocktails With Berry Hibiscus Margarita - BevNET.com",
           "company": "Unknown",
           "product": "rtd, carbonated",
@@ -77,14 +85,6 @@
           "angle": "Map against our portfolio for overlap",
           "evidence_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTDJHREkyYm5seWRVZjZKQkFVeUZXdUhCZHlpSURJcjl2TTdrZ0Q1ajNyQ1BpM29kTHIxQzNxNVdDeGRLSDkxZEVFQjljelI3QTRDZlVJTDg5SUx2OU5OMmk3V3lfSFRYbkNkX0FOQ3lwM1BDUGsydkxoYmc1Ynp2M09VVzB1WkVBS3BXNEtQUldaUFNwUHJnZmtYWF9rOXk0R0NmS0VLcGdmUzhCTm9TTklIV3dTNElUUFphMTJRNk4xZmdZczFVa0lqeHNRSDVu?oc=5",
           "date": "2026-12-29T13:15:44+00:00"
-        },
-        {
-          "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more - BeverageDaily.com",
-          "company": "Unknown",
-          "product": "beverage",
-          "angle": "Map against our portfolio for overlap",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xXTjcwU1A0V1ZZbUxuRF9yQ1d3RWgtYS1vSXJ3cjFRdkI5OGFHdjBwLWxFRGhRTXZVeU5PRjVvMFctMmJxd2xUNzNjbXg1YkZRMVlfQ0hFM0QxRldWWEFXMTdfOGJyVFR1elM4czdKY1N1UVA1Vm1JY1lnVEpTNlk0S2RYRHR0d2U2M0RvdEZNZ0Fwa1lkY09rT3B3OW9mWmdkWmsyVThpTFk?oc=5",
-          "date": "2026-12-24T07:43:31+00:00"
         }
       ],
       "competitor_moves": [
@@ -106,13 +106,6 @@
         }
       ],
       "regulatory_watch": [
-        {
-          "title": "SipScale Opens Beta to Help Independent Beverage Brands Plan Sales, Price Deals and Track State Compliance - BevNET.com",
-          "topic": "regulation",
-          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
-          "evidence_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2dqODJ5Y2VMbHVoWm01eVVzT3B5SHFQTXFlTmo5a2hFOVdJaFRvT2ZGRDN0dHBkdmt2dE80aGkzbW1RcHpNN202TmNJbzkyOVgyVDhXQ2hJcmlWUEZmNGNCenE5VkdIOVZQUDJmSDVZM0hCNlBVWTBaRjlQaW9qRjdrWDJDYnR1YVd0Y1pSR0JwRFd1cUNPaHYzdFdYSWNwRXNnNG9ic2ktY25GS3NfcEVYbkFidU9ReHZBUDhvS2NpbDEwTDE0T05jM2xWcnBJWW52R0E2N1h4dw?oc=5",
-          "date": "2026-12-30T18:00:45+00:00"
-        },
         {
           "title": "Briefs: Power Brands+Pepsi System. U.S. Population Growth Slows. ISBT Weighs UPF Definition. Putin Spared Coke? New Jersey Lawmaker Pitches Energy Ban for U16. Cash Estate Drops Coke Lawsuit - Beverage-Digest",
           "topic": "regulation",
@@ -140,12 +133,19 @@
           "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
           "evidence_url": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
           "date": "2026-12-17T12:23:00-05:00"
+        },
+        {
+          "title": "US hemp ban won’t stop THC drinks growth, industry expert predicts - BeverageDaily.com",
+          "topic": "regulation",
+          "impact_on_sales": "Regulatory change may require product reformulation, relabeling, or pricing adjustments. Monitor compliance timelines.",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2ZCNzQwZVU3NURwcXoySy0zb2xVZDdOZ3VMY2owblVZRE9SeW5UbHFEX20zaVN3d2pEUHlTVEIzOWNfNjNuWFBJRW9JT2trekwzemRYNkY1LXlURUltSjNpSlE0Yk1ycTk4c3lRNWFySmNqbmpHNzZteldlRlJaRGR1dVBsSHR4OVRYaVdSdXA5V3doQ0tHMFVWY3lYTzlpNktvMFhRUFVKN1NZ?oc=5",
+          "date": "2026-12-10T08:00:00+00:00"
         }
       ],
       "pricing_promotions": [
         {
           "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-          "what_changed": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+          "what_changed": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
           "sales_risk_or_opportunity": "Pricing shift affects margins and competitive positioning. Review impact on current contracts and shelf price strategy.",
           "evidence_url": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
           "date": "2026-12-22T15:19:00-05:00"
@@ -171,6 +171,15 @@
           "confidence": "medium"
         },
         {
+          "signal": "Alcohol Free trending in United States",
+          "explanation": "2 articles mention alcohol free in the last 28 days",
+          "support_count": 2,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "medium"
+        },
+        {
           "signal": "Sugar Free trending in United States",
           "explanation": "2 articles mention sugar free in the last 28 days",
           "support_count": 2,
@@ -187,15 +196,6 @@
             "protein"
           ],
           "confidence": "medium"
-        },
-        {
-          "signal": "Alcohol Free trending in United States",
-          "explanation": "1 articles mention alcohol free in the last 28 days",
-          "support_count": 1,
-          "top_keywords": [
-            "alcohol_free"
-          ],
-          "confidence": "low"
         }
       ],
       "talking_points": [
@@ -204,17 +204,17 @@
           "pitch": "5 new product launches in United States — ask about shelf space for new formats",
           "supporting_evidence_urls": [
             "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGFTWk8ybzc2SEFHZXluXy1EVldwSzE3WkFxMzZmRVJFN01JYURfSFBkQnVobjEyUk1lOUhuanBtak80ajNFNVBIdjlWOFFLNlNxbmwtdUhfdUtCcTlNSkhGcl9qczUyVFB2Y3R6eVZIYjFMVXoyeXd4SUY0YWJ0QTBjRVRFQzZKSlc0ZTcxZ3VpNUQtWUE?oc=5",
-            "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzd5UkNybzZWNHh5MUZXUG1qbjdvalM3ZjRKbGJnd0pCTURJekJuVEZ6Tjd1Nk1FeENjTFZlczFEbkVqWEtMMmJnckhiZ2Vaek1xYTltYk9GSXBxS2hLeHc0NDQ3Q2t3V0dfczBINHVQd0ZQOWl4UUZyeXhoVV9rUFRsT1dVWGtuZDZxaENJdlZMY1gzNWRfRDlaTThERW9zMGFKX0hMaFhDazUzS0JWcDdmazFOWlpmc2tMYzhVYw?oc=5",
-            "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlRlMWxLNmhHN1JMQmg1NFVnUEhQc3NCeWJxVlotbEVqaUs1bjlLTjNEbHBYRzZ4Rm85Qk5tc25GS19wZEMtVmpRMmNGb05TRnBiYnRfcUlZYmpsWjRKazVBc3hMR2JWdXhpSzRUYlhuSUE3S2RldTFUUzhyNXF5bDBTYTk0SWJyejA5UFA0cGdpbnpsdFE3eUlvbTI5QXRxeDZVZ1ZYZHR6WVZVMjJYcHZSWmI3UkRYNmtz?oc=5"
+            "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFpxV2FxT2VKdHNfd2xkWk1TcHJEcGplUEtXMXNiQlRVc3doUlg2TmpQTXdqSXBvNk5aRUFJcU5oSVNRUVVoM0dFVU42MTFLUThsSWFOQ2tESll1TmlCeERRUUZlMUNaLVN1QUFLTS11aThGbk1SMnpXMjU5TWsyUVJzbk52dFpMdHJ5WmIwbjFhOXBTZ3dPTjJ3YVM2RE1sX3A4QUthVW5NcXBNNFdhYUxJX2tndmVRQWVaLW9sOVZtUDhEa3dhX2JhRzNmaEpXWGFqT3YwZ2tyR3dDM1ljc0tBZTB4cHM?oc=5",
+            "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzd5UkNybzZWNHh5MUZXUG1qbjdvalM3ZjRKbGJnd0pCTURJekJuVEZ6Tjd1Nk1FeENjTFZlczFEbkVqWEtMMmJnckhiZ2Vaek1xYTltYk9GSXBxS2hLeHc0NDQ3Q2t3V0dfczBINHVQd0ZQOWl4UUZyeXhoVV9rUFRsT1dVWGtuZDZxaENJdlZMY1gzNWRfRDlaTThERW9zMGFKX0hMaFhDazUzS0JWcDdmazFOWlpmc2tMYzhVYw?oc=5"
           ]
         },
         {
           "customer_type": "key_account",
           "pitch": "Regulatory changes in United States may affect product specs — position as proactive compliance partner",
           "supporting_evidence_urls": [
-            "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2dqODJ5Y2VMbHVoWm01eVVzT3B5SHFQTXFlTmo5a2hFOVdJaFRvT2ZGRDN0dHBkdmt2dE80aGkzbW1RcHpNN202TmNJbzkyOVgyVDhXQ2hJcmlWUEZmNGNCenE5VkdIOVZQUDJmSDVZM0hCNlBVWTBaRjlQaW9qRjdrWDJDYnR1YVd0Y1pSR0JwRFd1cUNPaHYzdFdYSWNwRXNnNG9ic2ktY25GS3NfcEVYbkFidU9ReHZBUDhvS2NpbDEwTDE0T05jM2xWcnBJWW52R0E2N1h4dw?oc=5",
             "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRDNwR1Z2R1NmVFdKTUI0UTNzZnhZcXNxTkU5VkgwTGEwaTc1am1UdG1Oaksxd1ZNR004MGNfU1puZERJakMwZ3FDQktCVE1GRDFkQmRjNXpNZUdHdjNFdEgtZjAtTERsRFFHRHotYVRDWWhFdHQzbg?oc=5",
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5",
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVdiaHV0ckhYSV83Nm1BN0ZXUnRtbnViaS1jM2l6ekZKMzktRTc5aFRKcGZXQkdmS055X1RSWmh3dTh1SzRZLVN2d2JFZEZTTkhkazNJYVE1YWhFWS04WFNCNG5sOFVsX0dMYU1zODE4ZDZkTFh1Q0ptbUp6c2tTLUdFVFJNMzQ?oc=5"
           ]
         }
       ],
@@ -225,8 +225,8 @@
           "why_now": "New products entering market require positioning response",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGFTWk8ybzc2SEFHZXluXy1EVldwSzE3WkFxMzZmRVJFN01JYURfSFBkQnVobjEyUk1lOUhuanBtak80ajNFNVBIdjlWOFFLNlNxbmwtdUhfdUtCcTlNSkhGcl9qczUyVFB2Y3R6eVZIYjFMVXoyeXd4SUY0YWJ0QTBjRVRFQzZKSlc0ZTcxZ3VpNUQtWUE?oc=5",
-            "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzd5UkNybzZWNHh5MUZXUG1qbjdvalM3ZjRKbGJnd0pCTURJekJuVEZ6Tjd1Nk1FeENjTFZlczFEbkVqWEtMMmJnckhiZ2Vaek1xYTltYk9GSXBxS2hLeHc0NDQ3Q2t3V0dfczBINHVQd0ZQOWl4UUZyeXhoVV9rUFRsT1dVWGtuZDZxaENJdlZMY1gzNWRfRDlaTThERW9zMGFKX0hMaFhDazUzS0JWcDdmazFOWlpmc2tMYzhVYw?oc=5",
-            "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlRlMWxLNmhHN1JMQmg1NFVnUEhQc3NCeWJxVlotbEVqaUs1bjlLTjNEbHBYRzZ4Rm85Qk5tc25GS19wZEMtVmpRMmNGb05TRnBiYnRfcUlZYmpsWjRKazVBc3hMR2JWdXhpSzRUYlhuSUE3S2RldTFUUzhyNXF5bDBTYTk0SWJyejA5UFA0cGdpbnpsdFE3eUlvbTI5QXRxeDZVZ1ZYZHR6WVZVMjJYcHZSWmI3UkRYNmtz?oc=5"
+            "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFpxV2FxT2VKdHNfd2xkWk1TcHJEcGplUEtXMXNiQlRVc3doUlg2TmpQTXdqSXBvNk5aRUFJcU5oSVNRUVVoM0dFVU42MTFLUThsSWFOQ2tESll1TmlCeERRUUZlMUNaLVN1QUFLTS11aThGbk1SMnpXMjU5TWsyUVJzbk52dFpMdHJ5WmIwbjFhOXBTZ3dPTjJ3YVM2RE1sX3A4QUthVW5NcXBNNFdhYUxJX2tndmVRQWVaLW9sOVZtUDhEa3dhX2JhRzNmaEpXWGFqT3YwZ2tyR3dDM1ljc0tBZTB4cHM?oc=5",
+            "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzd5UkNybzZWNHh5MUZXUG1qbjdvalM3ZjRKbGJnd0pCTURJekJuVEZ6Tjd1Nk1FeENjTFZlczFEbkVqWEtMMmJnckhiZ2Vaek1xYTltYk9GSXBxS2hLeHc0NDQ3Q2t3V0dfczBINHVQd0ZQOWl4UUZyeXhoVV9rUFRsT1dVWGtuZDZxaENJdlZMY1gzNWRfRDlaTThERW9zMGFKX0hMaFhDazUzS0JWcDdmazFOWlpmc2tMYzhVYw?oc=5"
           ]
         },
         {
@@ -234,9 +234,9 @@
           "action": "Brief quality team on regulatory developments",
           "why_now": "Compliance deadlines may affect product specifications",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2dqODJ5Y2VMbHVoWm01eVVzT3B5SHFQTXFlTmo5a2hFOVdJaFRvT2ZGRDN0dHBkdmt2dE80aGkzbW1RcHpNN202TmNJbzkyOVgyVDhXQ2hJcmlWUEZmNGNCenE5VkdIOVZQUDJmSDVZM0hCNlBVWTBaRjlQaW9qRjdrWDJDYnR1YVd0Y1pSR0JwRFd1cUNPaHYzdFdYSWNwRXNnNG9ic2ktY25GS3NfcEVYbkFidU9ReHZBUDhvS2NpbDEwTDE0T05jM2xWcnBJWW52R0E2N1h4dw?oc=5",
             "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRDNwR1Z2R1NmVFdKTUI0UTNzZnhZcXNxTkU5VkgwTGEwaTc1am1UdG1Oaksxd1ZNR004MGNfU1puZERJakMwZ3FDQktCVE1GRDFkQmRjNXpNZUdHdjNFdEgtZjAtTERsRFFHRHotYVRDWWhFdHQzbg?oc=5",
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0N3WlEtYzlOX0JHRjhEZDM1cXpsRDc1NlhMOE5XaGgzT0FCQUNWdV9iVUg1X3VMTDNNb241UnJuSHFSMEVvTkNRRjBLRnRRUF9rRHZVX242SDRHSzhueG14ZEV6MzlKUUtrRXZwRnQxS1BQVEM1d09nWXpUVl82RmNrcw?oc=5",
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVdiaHV0ckhYSV83Nm1BN0ZXUnRtbnViaS1jM2l6ekZKMzktRTc5aFRKcGZXQkdmS055X1RSWmh3dTh1SzRZLVN2d2JFZEZTTkhkazNJYVE1YWhFWS04WFNCNG5sOFVsX0dMYU1zODE4ZDZkTFh1Q0ptbUp6c2tTLUdFVFJNMzQ?oc=5"
           ]
         }
       ]
@@ -363,6 +363,15 @@
           "confidence": "medium"
         },
         {
+          "signal": "Alcohol Free trending in Germany",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "low"
+        },
+        {
           "signal": "Protein trending in Germany",
           "explanation": "1 articles mention protein in the last 28 days",
           "support_count": 1,
@@ -468,10 +477,10 @@
           "confidence": "medium"
         },
         {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
+          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ],
           "confidence": "medium"
         }
@@ -538,6 +547,15 @@
       ],
       "pricing_promotions": [],
       "signals": [
+        {
+          "signal": "Alcohol Free trending in France",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "low"
+        },
         {
           "signal": "Protein trending in France",
           "explanation": "1 articles mention protein in the last 28 days",
@@ -642,10 +660,10 @@
           "confidence": "medium"
         },
         {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
+          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ],
           "confidence": "medium"
         }
@@ -712,6 +730,15 @@
       ],
       "pricing_promotions": [],
       "signals": [
+        {
+          "signal": "Alcohol Free trending in Spain",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "low"
+        },
         {
           "signal": "Protein trending in Spain",
           "explanation": "1 articles mention protein in the last 28 days",
@@ -816,10 +843,10 @@
           "confidence": "medium"
         },
         {
-          "headline": "Inside the boardroom: the drinks interviews you read most in 2026 - Just Drinks",
-          "detail": "Inside the boardroom: the drinks interviews you read most in 2026 Just Drinks",
+          "headline": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola - BeverageDaily.com",
+          "detail": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola BeverageDaily.com",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNtZ3ZlWUlNVExPQUptbXI4T0tyX3pFZTYzSU1WT21sZGZ4czY2ajhhU21zWEhtaHpIQ25SRnBnbFZEYWo0dThuUnF2M3VBcXlyQ0xzc0toSTVOTUhDaHo2S0xpVGk5VzJKa0hsdzYtVTNMUjhxMVI1TjhwVkFUWldzVnMyR2Qx?oc=5"
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1IxSVFWN0M4TE8tWlpTM2JWWTcwdWZhaTdfMVRCZExTSFJLc1pncGdqbXM2R2dwMmRveVVEbFVydmlSRGRqdDdPZ3BnVjZYdXV6emRKd05scThXbF94SlloQ3QzRWpYWU11cGhKR3hBWnplZUNSOTBZNktCNXowRVVRUE1nQlVRYi1oNW9LcHNwbG9jb3BGOXMwbnVaN3pH?oc=5"
           ],
           "confidence": "medium"
         }
@@ -886,6 +913,15 @@
       ],
       "pricing_promotions": [],
       "signals": [
+        {
+          "signal": "Alcohol Free trending in Italy",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "low"
+        },
         {
           "signal": "Protein trending in Italy",
           "explanation": "1 articles mention protein in the last 28 days",
@@ -1075,6 +1111,15 @@
             "carbonated"
           ],
           "confidence": "medium"
+        },
+        {
+          "signal": "Alcohol Free trending in Austria",
+          "explanation": "1 articles mention alcohol free in the last 28 days",
+          "support_count": 1,
+          "top_keywords": [
+            "alcohol_free"
+          ],
+          "confidence": "low"
         },
         {
           "signal": "Protein trending in Austria",

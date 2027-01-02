@@ -1,29 +1,29 @@
 {
-  "generated_at": "2027-01-01T20:39:57.045831+00:00",
-  "generated_date": "Friday, 01 January 2027",
-  "briefing": "Sales intelligence tracked 215 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: Brella Beverage Inc. Announces Acquisition of Zest - BevNET.com.",
+  "generated_at": "2027-01-02T11:54:31.524276+00:00",
+  "generated_date": "Saturday, 02 January 2027",
+  "briefing": "Sales intelligence tracked 230 items across 6 regions in the past 28 days. Key themes: consumer trends shifting; new product launches intensifying; regulatory changes reshaping strategies. Latest: Brella Beverage Inc. Announces Acquisition of Zest - BevNET.com.",
   "signals": {
-    "usa": "Carbonated trending. (49 items)",
-    "germany": "Carbonated trending. (41 items)",
-    "france": "Protein trending. (29 items)",
-    "spain": "Protein trending. (28 items)",
-    "italy": "Protein trending. (28 items)",
-    "austria": "Carbonated trending. (40 items)"
+    "usa": "Carbonated trending. (50 items)",
+    "germany": "Carbonated trending. (43 items)",
+    "france": "Alcohol Free trending. (32 items)",
+    "spain": "Alcohol Free trending. (31 items)",
+    "italy": "Alcohol Free trending. (31 items)",
+    "austria": "Carbonated trending. (43 items)"
   },
   "meta": {
-    "total_articles_analyzed": 215,
+    "total_articles_analyzed": 230,
     "method": "rss-analysis",
     "top_topics": {
-      "trend": 123,
-      "launch": 31,
-      "regulatory": 18,
+      "trend": 139,
+      "launch": 32,
+      "regulatory": 17,
       "innovation": 13,
       "macro": 12,
       "carbonated": 10,
-      "supply_chain": 9,
+      "supply_chain": 8,
       "competitor": 7,
-      "protein": 7,
-      "functional": 6
+      "alcohol_free": 7,
+      "protein": 7
     }
   }
 }
